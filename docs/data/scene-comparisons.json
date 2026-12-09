@@ -1,7 +1,7 @@
 {
   "version": 1,
   "reviewedOn": "2026-12-09",
-  "coverage": "15편의 MI 장면 요약 재검토 · 관점별 대표 캡처 60장 대조",
+  "coverage": "15편의 NAVER MI 장면 요약을 도입·전개·강조·마무리로 비교",
   "cases": [
     {
       "videoId": "ZW6yxa1uVLw",
@@ -24,15 +24,7 @@
                   "startMs": 0,
                   "endMs": 20959
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-opening.jpg",
-                "column": 0,
-                "atMs": 8000,
-                "width": 384,
-                "height": 216,
-                "alt": "두 여성의 일상에 전쟁의 기억 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "ZW6yxa1uVLw",
@@ -44,15 +36,7 @@
                   "startMs": 0,
                   "endMs": 21250
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-opening.jpg",
-                "column": 1,
-                "atMs": 8000,
-                "width": 384,
-                "height": 216,
-                "alt": "아기에서 소년까지, 가족의 시간 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "GnV15X47K3Q",
@@ -69,15 +53,7 @@
                   "startMs": 19125,
                   "endMs": 30750
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-opening.jpg",
-                "column": 2,
-                "atMs": 8000,
-                "width": 384,
-                "height": 216,
-                "alt": "침실에서 식탁으로, 같은 관계 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -107,15 +83,7 @@
                   "startMs": 84167,
                   "endMs": 102334
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-development.jpg",
-                "column": 0,
-                "atMs": 75000,
-                "width": 384,
-                "height": 216,
-                "alt": "일상 → 점령 → 저항 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "ZW6yxa1uVLw",
@@ -137,15 +105,7 @@
                   "startMs": 51875,
                   "endMs": 66209
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-development.jpg",
-                "column": 1,
-                "atMs": 45000,
-                "width": 384,
-                "height": 216,
-                "alt": "아버지 구출 → 세계의 위기 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "GnV15X47K3Q",
@@ -172,15 +132,7 @@
                   "startMs": 86625,
                   "endMs": 102334
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-development.jpg",
-                "column": 2,
-                "atMs": 76000,
-                "width": 384,
-                "height": 216,
-                "alt": "같은 위협과 같은 선택의 축 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -205,15 +157,7 @@
                   "startMs": 113542,
                   "endMs": 125375
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-emphasis.jpg",
-                "column": 0,
-                "atMs": 108000,
-                "width": 384,
-                "height": 216,
-                "alt": "표정과 행동으로 드러내는 결심 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "ZW6yxa1uVLw",
@@ -235,15 +179,7 @@
                   "startMs": 124334,
                   "endMs": 145500
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-emphasis.jpg",
-                "column": 1,
-                "atMs": 115000,
-                "width": 384,
-                "height": 216,
-                "alt": "색과 화풍이 바뀌는 이동·추격 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "GnV15X47K3Q",
@@ -260,15 +196,7 @@
                   "startMs": 113542,
                   "endMs": 125375
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-emphasis.jpg",
-                "column": 2,
-                "atMs": 108000,
-                "width": 384,
-                "height": 216,
-                "alt": "대박 사례와 겹치는 결심 장면 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -288,15 +216,7 @@
                   "startMs": 125375,
                   "endMs": 144000
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-ending.jpg",
-                "column": 0,
-                "atMs": 132000,
-                "width": 384,
-                "height": 216,
-                "alt": "생존과 가족의 장면을 모아 닫기 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "ZW6yxa1uVLw",
@@ -308,15 +228,7 @@
                   "startMs": 145500,
                   "endMs": 164167
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-ending.jpg",
-                "column": 1,
-                "atMs": 151000,
-                "width": 384,
-                "height": 216,
-                "alt": "큰 액션 뒤에 짧은 안부 대화 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "GnV15X47K3Q",
@@ -328,15 +240,7 @@
                   "startMs": 125375,
                   "endMs": 144000
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/ZW6yxa1uVLw-ending.jpg",
-                "column": 2,
-                "atMs": 132000,
-                "width": 384,
-                "height": 216,
-                "alt": "유사한 장면 묶음과 개봉 안내 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         }
@@ -368,15 +272,7 @@
                   "startMs": 11262,
                   "endMs": 23649
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-opening.jpg",
-                "column": 0,
-                "atMs": 5000,
-                "width": 384,
-                "height": 216,
-                "alt": "가면과 카메라를 향한 경고 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "dqxmkJU2FA8",
@@ -393,15 +289,7 @@
                   "startMs": 17059,
                   "endMs": 33451
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-opening.jpg",
-                "column": 1,
-                "atMs": 30000,
-                "width": 384,
-                "height": 216,
-                "alt": "파괴된 도시와 쓰러진 콩 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "81sBNSXhC1M",
@@ -418,15 +306,7 @@
                   "startMs": 12805,
                   "endMs": 29238
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-opening.jpg",
-                "column": 2,
-                "atMs": 6000,
-                "width": 384,
-                "height": 216,
-                "alt": "내 집에 있는 낯선 여성 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -456,15 +336,7 @@
                   "startMs": 70112,
                   "endMs": 82416
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-development.jpg",
-                "column": 0,
-                "atMs": 58000,
-                "width": 384,
-                "height": 216,
-                "alt": "한 사람의 가면 → 여러 장소의 집단 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "dqxmkJU2FA8",
@@ -481,15 +353,7 @@
                   "startMs": 44336,
                   "endMs": 65649
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-development.jpg",
-                "column": 1,
-                "atMs": 38000,
-                "width": 384,
-                "height": 216,
-                "alt": "고질라 부재 → 구조와 감염 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "81sBNSXhC1M",
@@ -511,15 +375,7 @@
                   "startMs": 87797,
                   "endMs": 104480
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-development.jpg",
-                "column": 2,
-                "atMs": 50000,
-                "width": 384,
-                "height": 216,
-                "alt": "친밀한 대화 → 밤의 이상 현상 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -544,15 +400,7 @@
                   "startMs": 95805,
                   "endMs": 105022
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-emphasis.jpg",
-                "column": 0,
-                "atMs": 75000,
-                "width": 384,
-                "height": 216,
-                "alt": "가면 무리와 큰 공간의 불안 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "dqxmkJU2FA8",
@@ -569,15 +417,7 @@
                   "startMs": 137930,
                   "endMs": 152069
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-emphasis.jpg",
-                "column": 1,
-                "atMs": 82000,
-                "width": 384,
-                "height": 216,
-                "alt": "결정체가 박힌 괴수의 변형 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "81sBNSXhC1M",
@@ -599,15 +439,7 @@
                   "startMs": 87797,
                   "endMs": 104480
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-emphasis.jpg",
-                "column": 2,
-                "atMs": 92000,
-                "width": 384,
-                "height": 216,
-                "alt": "낮의 친밀함과 밤의 욕실 대비 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -627,15 +459,7 @@
                   "startMs": 117201,
                   "endMs": 143644
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-ending.jpg",
-                "column": 0,
-                "atMs": 132000,
-                "width": 384,
-                "height": 216,
-                "alt": "혼란 뒤에도 남는 의도의 질문 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "dqxmkJU2FA8",
@@ -652,15 +476,7 @@
                   "startMs": 152069,
                   "endMs": 175342
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-ending.jpg",
-                "column": 1,
-                "atMs": 145000,
-                "width": 384,
-                "height": 216,
-                "alt": "변형된 콩 뒤에 이어지는 위협 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "81sBNSXhC1M",
@@ -677,15 +493,7 @@
                   "startMs": 129338,
                   "endMs": 153153
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/dqxmkJU2FA8-ending.jpg",
-                "column": 2,
-                "atMs": 140000,
-                "width": 384,
-                "height": 216,
-                "alt": "공포 뒤에도 남는 두 사람의 관계 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         }
@@ -712,15 +520,7 @@
                   "startMs": 0,
                   "endMs": 20312
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-opening.jpg",
-                "column": 0,
-                "atMs": 5000,
-                "width": 384,
-                "height": 216,
-                "alt": "한 공간, 망치를 든 토르의 경계 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "iUmHyeNfcXo",
@@ -732,15 +532,7 @@
                   "startMs": 0,
                   "endMs": 18167
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-opening.jpg",
-                "column": 1,
-                "atMs": 5000,
-                "width": 384,
-                "height": 216,
-                "alt": "여러 인물과 번개를 바로 제시 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "zilOvePz6wI",
@@ -752,15 +544,7 @@
                   "startMs": 0,
                   "endMs": 22982
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-opening.jpg",
-                "column": 2,
-                "atMs": 5000,
-                "width": 384,
-                "height": 216,
-                "alt": "누구를 더 모을지 의논하는 대화 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -785,15 +569,7 @@
                   "startMs": 31824,
                   "endMs": 47298
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-development.jpg",
-                "column": 0,
-                "atMs": 24000,
-                "width": 384,
-                "height": 216,
-                "alt": "대치 → 손짓 → 미소 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "iUmHyeNfcXo",
@@ -810,15 +586,7 @@
                   "startMs": 29084,
                   "endMs": 43292
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-development.jpg",
-                "column": 1,
-                "atMs": 22000,
-                "width": 384,
-                "height": 216,
-                "alt": "여러 팀 → 하나의 전장 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "zilOvePz6wI",
@@ -840,15 +608,7 @@
                   "startMs": 43085,
                   "endMs": 53262
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-development.jpg",
-                "column": 2,
-                "atMs": 25000,
-                "width": 384,
-                "height": 216,
-                "alt": "영웅 명단 → 선수와 팬으로 확대 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -878,15 +638,7 @@
                   "startMs": 31824,
                   "endMs": 47298
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-emphasis.jpg",
-                "column": 0,
-                "atMs": 34000,
-                "width": 384,
-                "height": 216,
-                "alt": "얼굴과 망치를 붙잡는 구도 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "iUmHyeNfcXo",
@@ -898,15 +650,7 @@
                   "startMs": 43292,
                   "endMs": 60000
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-emphasis.jpg",
-                "column": 1,
-                "atMs": 47000,
-                "width": 384,
-                "height": 216,
-                "alt": "방패·고리·번개·광선의 연속 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "zilOvePz6wI",
@@ -928,15 +672,7 @@
                   "startMs": 43085,
                   "endMs": 53262
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-emphasis.jpg",
-                "column": 2,
-                "atMs": 45000,
-                "width": 384,
-                "height": 216,
-                "alt": "공·유니폼·반지로 스포츠를 강조 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -956,15 +692,7 @@
                   "startMs": 31824,
                   "endMs": 47298
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-ending.jpg",
-                "column": 0,
-                "atMs": 44000,
-                "width": 384,
-                "height": 216,
-                "alt": "만남의 반응 뒤 예매 안내 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "iUmHyeNfcXo",
@@ -976,15 +704,7 @@
                   "startMs": 43292,
                   "endMs": 60000
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-ending.jpg",
-                "column": 1,
-                "atMs": 56000,
-                "width": 384,
-                "height": 216,
-                "alt": "광선과 전투 뒤 예매 안내 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "zilOvePz6wI",
@@ -1001,15 +721,7 @@
                   "startMs": 67485,
                   "endMs": 86086
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/iUmHyeNfcXo-ending.jpg",
-                "column": 2,
-                "atMs": 78000,
-                "width": 384,
-                "height": 216,
-                "alt": "농담 뒤 스포츠 방송의 독점 공개 예고 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         }
@@ -1041,15 +753,7 @@
                   "startMs": 19754,
                   "endMs": 29497
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-opening.jpg",
-                "column": 0,
-                "atMs": 8000,
-                "width": 384,
-                "height": 216,
-                "alt": "곡명과 가수의 등장 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "EOuNoYhI-7g",
@@ -1061,15 +765,7 @@
                   "startMs": 167,
                   "endMs": 19959
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-opening.jpg",
-                "column": 1,
-                "atMs": 8000,
-                "width": 384,
-                "height": 216,
-                "alt": "배우들 앞에서 괜찮겠냐는 농담 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "qdzO_WgqH5E",
@@ -1081,15 +777,7 @@
                   "startMs": 0,
                   "endMs": 21422
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-opening.jpg",
-                "column": 2,
-                "atMs": 8000,
-                "width": 384,
-                "height": 216,
-                "alt": "노란 배경과 곡명·가사 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -1114,15 +802,7 @@
                   "startMs": 117117,
                   "endMs": 136604
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-development.jpg",
-                "column": 0,
-                "atMs": 73000,
-                "width": 384,
-                "height": 216,
-                "alt": "한 가수의 노래와 감정 지속 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "EOuNoYhI-7g",
@@ -1144,15 +824,7 @@
                   "startMs": 145042,
                   "endMs": 162834
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-development.jpg",
-                "column": 1,
-                "atMs": 105000,
-                "width": 384,
-                "height": 216,
-                "alt": "신부 입장 → 신랑 공연 → 합창 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "qdzO_WgqH5E",
@@ -1174,15 +846,7 @@
                   "startMs": 157625,
                   "endMs": 167501
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-development.jpg",
-                "column": 2,
-                "atMs": 94000,
-                "width": 384,
-                "height": 216,
-                "alt": "같은 공간 안에서 화면 변주 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -1207,15 +871,7 @@
                   "startMs": 136604,
                   "endMs": 146347
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-emphasis.jpg",
-                "column": 0,
-                "atMs": 140000,
-                "width": 384,
-                "height": 216,
-                "alt": "얼굴과 손, 두 언어의 가사 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "EOuNoYhI-7g",
@@ -1237,15 +893,7 @@
                   "startMs": 214917,
                   "endMs": 227209
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-emphasis.jpg",
-                "column": 1,
-                "atMs": 151000,
-                "width": 384,
-                "height": 216,
-                "alt": "두 사람의 시선과 하객의 촬영·박수 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "qdzO_WgqH5E",
@@ -1262,15 +910,7 @@
                   "startMs": 157625,
                   "endMs": 167501
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-emphasis.jpg",
-                "column": 2,
-                "atMs": 160000,
-                "width": 384,
-                "height": 216,
-                "alt": "밝은 배경과 겹쳐지는 인물 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -1295,15 +935,7 @@
                   "startMs": 204772,
                   "endMs": 217685
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-ending.jpg",
-                "column": 0,
-                "atMs": 210000,
-                "width": 384,
-                "height": 216,
-                "alt": "가수의 몰입을 유지하며 마무리 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "EOuNoYhI-7g",
@@ -1320,15 +952,7 @@
                   "startMs": 262667,
                   "endMs": 278584
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-ending.jpg",
-                "column": 1,
-                "atMs": 270000,
-                "width": 384,
-                "height": 216,
-                "alt": "두 사람의 공연과 현장 반응 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "qdzO_WgqH5E",
@@ -1345,15 +969,7 @@
                   "startMs": 216750,
                   "endMs": 226660
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/EOuNoYhI-7g-ending.jpg",
-                "column": 2,
-                "atMs": 222000,
-                "width": 384,
-                "height": 216,
-                "alt": "밝은 표정과 곡명으로 마무리 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         }
@@ -1380,15 +996,7 @@
                   "startMs": 67,
                   "endMs": 22367
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-opening.jpg",
-                "column": 0,
-                "atMs": 8000,
-                "width": 384,
-                "height": 216,
-                "alt": "강한 색과 노이즈 속 두 캐릭터 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "Vt-iCfowxfI",
@@ -1400,15 +1008,7 @@
                   "startMs": 209,
                   "endMs": 13167
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-opening.jpg",
-                "column": 1,
-                "atMs": 8000,
-                "width": 384,
-                "height": 216,
-                "alt": "티켓을 고르고 유령열차로 입장 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "6o_3cc-PXWI",
@@ -1420,15 +1020,7 @@
                   "startMs": 34,
                   "endMs": 13234
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-opening.jpg",
-                "column": 2,
-                "atMs": 7000,
-                "width": 384,
-                "height": 216,
-                "alt": "되감기 화면과 분홍 그래픽 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -1453,15 +1045,7 @@
                   "startMs": 97367,
                   "endMs": 110667
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-development.jpg",
-                "column": 0,
-                "atMs": 58000,
-                "width": 384,
-                "height": 216,
-                "alt": "듀엣의 춤과 무대 변주 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "Vt-iCfowxfI",
@@ -1478,15 +1062,7 @@
                   "startMs": 74667,
                   "endMs": 95542
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-development.jpg",
-                "column": 1,
-                "atMs": 83000,
-                "width": 384,
-                "height": 216,
-                "alt": "안내자와 낯선 곳에 온 인물의 대비 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "6o_3cc-PXWI",
@@ -1503,15 +1079,7 @@
                   "startMs": 70767,
                   "endMs": 81734
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-development.jpg",
-                "column": 2,
-                "atMs": 40000,
-                "width": 384,
-                "height": 216,
-                "alt": "포즈와 스마트폰, 달라지는 표정 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -1536,15 +1104,7 @@
                   "startMs": 110667,
                   "endMs": 121367
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-emphasis.jpg",
-                "column": 0,
-                "atMs": 115000,
-                "width": 384,
-                "height": 216,
-                "alt": "아이스크림과 동작, 녹아내리는 형상 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "Vt-iCfowxfI",
@@ -1561,15 +1121,7 @@
                   "startMs": 74667,
                   "endMs": 95542
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-emphasis.jpg",
-                "column": 1,
-                "atMs": 66000,
-                "width": 384,
-                "height": 216,
-                "alt": "티켓·가위와 흑백/컬러 전환 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "6o_3cc-PXWI",
@@ -1586,15 +1138,7 @@
                   "startMs": 106300,
                   "endMs": 128067
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-emphasis.jpg",
-                "column": 2,
-                "atMs": 42000,
-                "width": 384,
-                "height": 216,
-                "alt": "스마트폰 포즈와 큰 타이포그래피 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         },
@@ -1614,15 +1158,7 @@
                   "startMs": 121367,
                   "endMs": 133267
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-ending.jpg",
-                "column": 0,
-                "atMs": 128000,
-                "width": 384,
-                "height": 216,
-                "alt": "제목·크레딧과 녹은 형상 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "Vt-iCfowxfI",
@@ -1634,15 +1170,7 @@
                   "startMs": 140292,
                   "endMs": 153750
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-ending.jpg",
-                "column": 1,
-                "atMs": 146000,
-                "width": 384,
-                "height": 216,
-                "alt": "TV 밖으로 시점이 이동 — 실제 영상 캡처"
-              }
+              ]
             },
             {
               "videoId": "6o_3cc-PXWI",
@@ -1654,20 +1182,11 @@
                   "startMs": 106300,
                   "endMs": 128067
                 }
-              ],
-              "capture": {
-                "image": "./assets/scenes/Vt-iCfowxfI-ending.jpg",
-                "column": 2,
-                "atMs": 115000,
-                "width": 384,
-                "height": 216,
-                "alt": "캐릭터와 가사를 반복한 뒤 암전 — 실제 영상 캡처"
-              }
+              ]
             }
           ]
         }
       ]
     }
-  ],
-  "captureCount": 60
+  ]
 }

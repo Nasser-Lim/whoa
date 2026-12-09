@@ -27,16 +27,16 @@ The collector stores a private rolling 30-day SQLite observation history. It exp
 
 1. Discover candidate URLs and observe public metrics.
 2. Select candidates and comparable ordinary videos.
-3. Obtain an authorized media source for NAVER Media Intelligence.
-4. Analyze scenes, speech and narrative structure with MI.
+3. Obtain an authorized media source for NAVER MI.
+4. Analyze scenes, speech and narrative structure with NAVER MI.
 5. Generate a private Qwen draft and review observations, hypotheses, comparison evidence and limitations.
 6. Export only approved public analysis fields to the board.
 
-The board publishes real YouTube metadata and reviewed MI/Qwen reports. No popular-video cause is inferred from a title or view count. The UI renders `miStatus: complete` plus `analysis.observation`, `hypothesis`, `comparison`, `limitations` and linked evidence when reviewed results are supplied. A metric refresh preserves reviewed reports. There is no scheduler or matched-control evaluation yet.
+The board publishes real YouTube metadata and reviewed NAVER MI/Qwen reports. No popular-video cause is inferred from a title or view count. The UI renders `miStatus: complete` plus `analysis.observation`, `hypothesis`, `comparison`, `limitations` and linked evidence when reviewed results are supplied. A metric refresh preserves reviewed reports. There is no scheduler or matched-control evaluation yet.
 
 ## End-to-end pilot
 
-Install `requirements.txt`, ffmpeg and a supported Node runtime for yt-dlp. Add the NCP credentials, workspace/bucket and `FFMPEG_PATH`/`NODE_PATH` to local `.env`. `media.py` creates a separate **Whoa** MI project and stores objects under `whoa/`; old PoC assets and projects are not changed. Only use media sources you are authorized to analyze.
+Install `requirements.txt`, ffmpeg and a supported Node runtime for yt-dlp. Add the NCP credentials, workspace/bucket and `FFMPEG_PATH`/`NODE_PATH` to local `.env`. `media.py` creates a separate **Whoa** NAVER MI project and stores objects under `whoa/`; old PoC assets and projects are not changed. Only use media sources you are authorized to analyze.
 
 ```powershell
 python collect.py --region KR --count 24
@@ -47,7 +47,7 @@ python analyze.py .private/evidence/VIDEO_ID.json
 python review.py VIDEO_ID --approve
 ```
 
-`media.py` privately caches downloads, proxies, import/index/summary results and resume state. Requests already completed are reused. Media is not published to Pages. MI is a separate metered NCP service; the Qwen free allocation does not cover MI charges.
+`media.py` privately caches downloads, proxies, import/index/summary results and resume state. Requests already completed are reused. Media is not published to Pages. NAVER MI is a separate metered NCP service; the Qwen free allocation does not cover NAVER MI charges.
 
 `evidence.py` collects up to 30 relevance-sorted and 30 time-sorted top-level comments, deduplicates them, and includes up to four excerpts per ordering without author information. This is a biased sample, not an estimate of all viewers' reactions. Same-channel recent videos provide metadata-only references; they are **not** matched controls and have no comparable-age view history. Popularity hypotheses remain unproven until controlled content experiments or a stronger comparison design are available.
 
@@ -63,13 +63,13 @@ Before any live request:
 
 `llm.json` selects Qwen, caps input/output, and prohibits automatic paid fallback and publishing. The adapter makes no automatic retries or model substitutions. API keys remain outside the Pages files.
 
-Input to `analyze.py` is an evidence JSON object with `videoId` and a non-empty `evidence` list. Each evidence item has a unique `id`, `type`, and `text`; at least one `type: mi_scene` item containing actual MI results is required. Include observed metrics and comparable-video evidence as additional items. Text from scenes and comments is treated as untrusted data in the system prompt.
+Input to `analyze.py` is an evidence JSON object with `videoId` and a non-empty `evidence` list. Each evidence item has a unique `id`, `type`, and `text`; at least one `type: mi_scene` item containing actual NAVER MI results is required. Include observed metrics and comparable-video evidence as additional items. Text from scenes and comments is treated as untrusted data in the system prompt.
 
 ```powershell
 python analyze.py .private/evidence/VIDEO_ID.json
 ```
 
-The adapter requests Korean JSON with observation, hypothesis, comparison, limitations, and evidence IDs. It rejects unknown citation IDs and writes a `needsReview: true` draft to `.private/reports/`. It does not itself call MI, prove causation, or automatically publish. Qwen model-list authentication was verified; live inference reports record token usage privately. Provider-side Stop-on-Exhaust for qwen4-max was independently verified as Enabled in the Singapore Model Studio console on 2026-12-09, in addition to the user confirmation. The local flag does not poll or enforce that provider setting.
+The adapter requests Korean JSON with observation, hypothesis, comparison, limitations, and evidence IDs. It rejects unknown citation IDs and writes a `needsReview: true` draft to `.private/reports/`. It does not itself call NAVER MI, prove causation, or automatically publish. Qwen model-list authentication was verified; live inference reports record token usage privately. Provider-side Stop-on-Exhaust for qwen4-max was independently verified as Enabled in the Singapore Model Studio console on 2026-12-09, in addition to the user confirmation. The local flag does not poll or enforce that provider setting.
 
 Official references: [free quota and Free Quota Only](https://www.alibabacloud.com/help/en/model-studio/new-free-quota), [API endpoints](https://www.alibabacloud.com/help/en/model-studio/base-url), [Qwen4-Max](https://www.alibabacloud.com/help/en/model-studio/qwen4-max).
 
@@ -77,9 +77,9 @@ The old SBS PoC is independent and its media, credentials and raw results must n
 
 ## Scene comparisons (2026-12-09)
 
-The scene viewer includes 60 source-aligned captures, packed into 20 JPEG strips (one per study and lens). Only selected public-video frames are exported; cached videos and full MI results stay private. On phones, three thumbnails remain side by side and a shared viewer switches the enlarged frame and explanation between cases. Public labels use 대박 사례 / 분석 대상 / 폭망 사례, with the comparison-relative meaning explained on the visual method page. Both footers include the requested developer contact.
+The public viewer presents source-linked text comparisons for five studies with four functional lenses (opening, development, emphasis, ending) and three videos per lens. Sixty observations link to 114 source intervals from cached NAVER MI summaries. Scene captures and the enlarged-image viewer have been removed from the published site, including the method example. Original YouTube thumbnails remain. No cached media or full NAVER MI responses are published.
 
-`docs/data/scene-comparisons.json` holds reviewed comparisons for five studies, with four functional lenses (opening, development, emphasis, ending) and three videos per lens. Sixty scene observations link to 114 source intervals from cached MI summaries. Four representative frames per video (60 total) were visually cross-checked; this is not exhaustive shot annotation, full audiovisual review, or a causal editing experiment. No new media or credentials are published. The frontend loads this optional data alongside the board and synthesis and shows an accessible four-tab comparison in each study. The title information icon links to `method.html#comparison`, which documents sampling, scene coding and interpretation.
+The main board labels controls as 비교군 대박 사례 / 비교군 폭망 사례; the modal uses 대박 사례 / 폭망 사례. Section titles in the modal use a two-line quotation with vertical padding. The title information icon links to `method.html#comparison`; both footers show 임태우 and the requested contact address.
 
 ## Verification
 
@@ -102,12 +102,12 @@ Next research design: prospectively sample ordinary and low-performing videos al
 
 
 ## Comparative case review (2026-12-09)
-Five additional official trailer uploads were processed in MI. The latest 50 uploads from each original channel were screened for titles containing 예고편 and durations of 60–240 seconds (Sony 14, Warner 5). Sony's Nightingale pair matches film, title, length and near publication time. Warner's Panic Carefully/Remain contrast is a looser same-channel format comparison, with a second Remain upload as a within-film sensitivity check. Very recent Godzilla reupload was excluded from low-performance classification. These are outcome-selected exploratory comparisons, not randomized or matched-age causal controls. Public comparisonStudy includes the screened pool, selection rationale, timestamp, metadata, interpretable findings, limitations and linked MI scenes. Original reports retain their original snapshot; comparison metrics carry a separate timestamp. Raw media, full MI responses and Qwen drafts remain private. Human-readable editorial review removes unsupported causal rankings and avoids claiming identical editing from MI summary similarity.
+Five additional official trailer uploads were processed in NAVER MI. The latest 50 uploads from each original channel were screened for titles containing 예고편 and durations of 60–240 seconds (Sony 14, Warner 5). Sony's Nightingale pair matches film, title, length and near publication time. Warner's Panic Carefully/Remain contrast is a looser same-channel format comparison, with a second Remain upload as a within-film sensitivity check. Very recent Godzilla reupload was excluded from low-performance classification. These are outcome-selected exploratory comparisons, not randomized or matched-age causal controls. Public comparisonStudy includes the screened pool, selection rationale, timestamp, metadata, interpretable findings, limitations and linked NAVER MI scenes. Original reports retain their original snapshot; comparison metrics carry a separate timestamp. Raw media, full NAVER MI responses and Qwen drafts remain private. Human-readable editorial review removes unsupported causal rankings and avoids claiming identical editing from NAVER MI summary similarity.
 
 
 ## Five completed studies (2026-12-09)
 
-Added three real studies from the existing candidate list: a 60-second Avengers promotion, a live wedding entrance performance, and the Ghost Train animated music video. Nine additional source videos (three targets, six controls) were processed in MI: 96 scene summaries. Relevant/time comment samples contain 531 deduplicated comment IDs across these nine videos. For the three targets, 178 IDs were collected; 165 had nonempty text, and two confirmed uploader comments were excluded, leaving 163 viewer excerpts for the private evidence/review. These are non-probability samples, not distinct-viewer counts or an estimated reaction distribution.
+Added three real studies from the existing candidate list: a 60-second Avengers promotion, a live wedding entrance performance, and the Ghost Train animated music video. Nine additional source videos (three targets, six controls) were processed in NAVER MI: 96 scene summaries. Relevant/time comment samples contain 531 deduplicated comment IDs across these nine videos. For the three targets, 178 IDs were collected; 165 had nonempty text, and two confirmed uploader comments were excluded, leaving 163 viewer excerpts for the private evidence/review. These are non-probability samples, not distinct-viewer counts or an estimated reaction distribution.
 
 Each new comparison study preserves the screened pool, current metadata, scene references, selection caveats and a concise presentation object. The wedding controls differ in event format and age; the Avengers lower-view comparator is a sports collaboration, not an interchangeable trailer; music controls differ in song, character configuration and publication age. Those differences remain visible rather than being treated as causal controls. Qwen drafts were reviewed to remove unsupported causal ranking, first-appearance claims and audience-mix inference from like ratios. Original report snapshots remain explicit when candidate metrics refresh.
 
