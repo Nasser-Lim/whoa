@@ -12,7 +12,7 @@ const roleLabel = role => role==='high'?'대박 사례':role==='low'?'폭망 사
 function captureFrame(capture){
  const frame=node('span','capture-image');
  if(!capture||!/^\.\/assets\/scenes\/[A-Za-z0-9_-]+\.jpg$/.test(capture.image)||![0,1,2].includes(capture.column))return frame;
- const img=node('img');img.src=capture.image;img.alt=capture.alt;img.width=capture.width*3;img.height=capture.height;img.loading='lazy';img.decoding='async';img.style.left=`${-100*capture.column}%`;frame.append(img);return frame;
+ const img=node('img');img.src=capture.image;img.alt=capture.alt;img.width=capture.width*3;img.height=capture.height;img.loading='eager';img.decoding='async';img.style.left=`${-100*capture.column}%`;frame.append(img);return frame;
 }
 function cited(text){
   const p=node('p');const pattern=/\[([A-Za-z0-9_-]+)\]/g;let at=0;
@@ -97,7 +97,7 @@ function renderSynthesis(){
  const head=node('thead');const header=node('tr');for(const label of ['영상','차별점 · 설명 후보','댓글에서 확인한 반응']){const th=node('th',null,label);th.scope='col';header.append(th);}head.append(header);table.append(head);
  const body=node('tbody');for(const {row,video} of entries){const tr=node('tr');const th=node('th');th.scope='row';const button=node('button','synthesis-video');button.setAttribute('aria-label',`${row.name} 상세 근거 보기`);const img=node('img');img.src=`https://i.ytimg.com/vi/${row.videoId}/mqdefault.jpg`;img.alt='';img.width=48;img.height=27;img.loading='lazy';button.append(img,node('span',null,row.name),node('span','row-arrow','↗'));button.addEventListener('click',()=>details(video));th.append(button);
  const diff=node('td','synthesis-difference');diff.append(node('b',null,row.tag),node('span',null,row.difference));tr.append(th,diff,node('td','synthesis-reaction',row.reaction));body.append(tr);}table.append(body);content.append(table);
- const why=synthesis.comparisonPurpose;const boxes=node('div','comparison-purpose');for(const kind of ['high','low']){const box=node('article',kind);box.append(node('b',null,why[kind+'Title']),node('p',null,why[kind+'Text']));boxes.append(box);}content.append(fold('왜 대박·폭망 사례 영상을 함께 비교하나요?',boxes,node('p','purpose-limit',why.limit)));
+ const why=synthesis.comparisonPurpose;const boxes=node('div','comparison-purpose');for(const kind of ['high','low']){const box=node('article',kind);box.append(node('b',null,why[kind+'Title']),node('p',null,why[kind+'Text']));boxes.append(box);}content.append(fold('왜 대박·폭망 사례를 함께 비교하나요?',boxes,node('p','purpose-limit',why.limit)));
  section.hidden=false;
 }
 function renderResearch(){const container=$('research-cards');container.replaceChildren();for(const v of board.videos.filter(v=>v.comparisonStudy)){const c=v.comparisonStudy;const view=c.presentation||presentation[v.id];const card=node('article','research-card');const head=node('div','research-card-top');head.append(node('h3',null,view?.name||movieTitle(v.title)),node('span','pill','3편 비교'));card.append(head,filmstrip(c),node('h4','card-conclusion',view?.headline||c.headline),node('p','card-brief',view?.brief||c.takeaway));const bottom=node('div','research-card-bottom');bottom.append(node('span','card-hint','MI 장면 + 공개 지표'));const button=node('button','secondary','비교 보기 ↗');button.setAttribute('aria-label',`${view?.name||v.title} 비교 결과 보기`);button.addEventListener('click',()=>details(v));bottom.append(button);card.append(bottom);container.append(card);}}
