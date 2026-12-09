@@ -77,6 +77,8 @@ The old SBS PoC is independent and its media, credentials and raw results must n
 
 ## Scene comparisons (2026-12-09)
 
+The scene viewer includes 60 source-aligned captures, packed into 20 JPEG strips (one per study and lens). Only selected public-video frames are exported; cached videos and full MI results stay private. On phones, three thumbnails remain side by side and a shared viewer switches the enlarged frame and explanation between cases. Public labels use 대박 사례 / 분석 대상 / 폭망 사례, with the comparison-relative meaning explained on the visual method page. Both footers include the requested developer contact.
+
 `docs/data/scene-comparisons.json` holds reviewed comparisons for five studies, with four functional lenses (opening, development, emphasis, ending) and three videos per lens. Sixty scene observations link to 114 source intervals from cached MI summaries. Four representative frames per video (60 total) were visually cross-checked; this is not exhaustive shot annotation, full audiovisual review, or a causal editing experiment. No new media or credentials are published. The frontend loads this optional data alongside the board and synthesis and shows an accessible four-tab comparison in each study. The title information icon links to `method.html#comparison`, which documents sampling, scene coding and interpretation.
 
 ## Verification
