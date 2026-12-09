@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Whoa",
   "region": "KR",
-  "collectedAt": "2026-12-09T05:32:08.398661+00:00",
+  "collectedAt": "2026-12-09T08:08:18.730192+00:00",
   "source": "등록 후보 · YouTube Data API",
   "videos": [
     {
@@ -14,18 +14,132 @@
       "publishedAt": "2026-12-08T09:04:51Z",
       "thumbnail": "https://i.ytimg.com/vi/o_iqqiJFSyY/mqdefault.jpg",
       "durationSeconds": 199,
-      "views": 104272,
-      "likes": 1008,
-      "comments": 43,
-      "viewsPerHour": 8569.0,
+      "views": 121429,
+      "likes": 1081,
+      "comments": 46,
+      "viewsPerHour": 6591.6,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
-      "miStatus": "pending",
+      "miStatus": "complete",
       "source": "registered",
-      "analysis": null
+      "analysis": {
+        "observation": "푸른빛 추상 배경과 제목·가수 표기가 여러 구간에서 유지된다. 사건을 따라가는 뮤직비디오보다 음원 감상에 가까운 구성이다. [scene_1][scene_8] 수집 시 누적 조회 121,429회, 좋아요 1,081건, 댓글 46건이다. [metrics] 관련도순·최신순에서 중복 ID를 제거한 댓글 표본은 39건이다. [comment_method]",
+        "hypothesis": "가수를 믿고 듣는다는 반응과 시험 중 위로받았다는 표현, 특정 파트에 대한 감상이 함께 있다. 화면의 변화보다 누구의 곡을 어떤 상황에서 듣는지가 관찰되는 설명 후보다. [sample_2][sample_3][sample_5][sample_7] 영상의 분위기와 실제 인기의 원인은 구분한다. [limitations]",
+        "comparison": "같은 조건의 대박·폭망 사례를 새로 분석한 비교 연구는 아니다. 이 결과는 대상 영상의 NAVER MI 장면과 댓글을 연결한 영상별 연구다. 같은 곡·가수·형식·게시 경과시간을 맞춘 대조가 다음 단계다. [limitations]",
+        "limitations": "댓글 표본 39건으로 전체 청취자를 대표하지 않는다. 자동 인식 가사·인물의 정확성, 실제 노출·시청 지속·공유 경로도 별도로 확인해야 한다. 음원 가사 전문과 불확실한 인물 정보는 공개 인용에서 제외했다. [mi_scope][comment_method][limitations]",
+        "evidenceIds": [
+          "comment_method",
+          "limitations",
+          "metrics",
+          "mi_scope",
+          "sample_2",
+          "sample_3",
+          "sample_5",
+          "sample_7",
+          "scene_1",
+          "scene_8"
+        ],
+        "researchVersion": 2,
+        "verdict": "푸른 추상 화면보다, 가수에 대한 신뢰와 듣는 상황이 구체적이다 [scene_1][scene_8][sample_2][sample_3][sample_5][sample_7]",
+        "mechanisms": [
+          {
+            "title": "가수의 익숙함과 생활 속 청취 맥락",
+            "stage": "유입·감상",
+            "theory": "distribution",
+            "claim": "가수를 믿고 듣는다는 반응과 시험 중 위로받았다는 표현, 특정 파트에 대한 감상이 함께 있다. 화면의 변화보다 누구의 곡을 어떤 상황에서 듣는지가 관찰되는 설명 후보다. [sample_2][sample_3][sample_5][sample_7][limitations]",
+            "support": "푸른빛 추상 배경과 제목·가수 표기가 여러 구간에서 유지된다. 사건을 따라가는 뮤직비디오보다 음원 감상에 가까운 구성이다. [scene_1][scene_8] [sample_2][sample_3][sample_5][sample_7]",
+            "alternative": "아티스트의 기존 수요, 공개 시점, 재생목록과 노출이 같은 성과를 만들었을 수 있다. 실제 유입 경로는 확보하지 않았다. [limitations]",
+            "test": "동일 아티스트의 같은 형식 음원을 같은 게시 경과시간에 비교하고, 검색·추천·외부 유입을 나눠 본다. 노출 조건을 맞춘 뒤 차이가 사라지면 내용 자체의 설명은 약해진다."
+          },
+          {
+            "title": "특정 파트가 감상의 대화 소재가 된다",
+            "stage": "시청·반응",
+            "theory": "platform",
+            "claim": "가수를 믿고 듣는다는 반응과 시험 중 위로받았다는 표현, 특정 파트에 대한 감상이 함께 있다. 화면의 변화보다 누구의 곡을 어떤 상황에서 듣는지가 관찰되는 설명 후보다. [sample_2][sample_3][sample_5][sample_7][comment_method]",
+            "support": "표본에서 확인되는 표현과 화면의 관찰을 구분했다. [scene_1][scene_8][sample_2][sample_3][sample_5][sample_7][comment_method]",
+            "alternative": "댓글은 듣고 난 뒤 일부 시청자가 남긴 표현이다. 댓글 수나 가사 전재는 완청·재생 반복·공유의 측정치가 아니다. [limitations]",
+            "test": "해당 구간의 시청 지속과 재생목록 저장·공유 자료를 함께 확인한다. 구체적인 감상 표현이 실제 행동 차이로 연결되지 않으면 반응을 성과의 원인으로 해석하지 않는다."
+          },
+          {
+            "title": "누적 조회와 영상 자체의 효과를 분리해서 보기",
+            "stage": "도달",
+            "theory": "distribution",
+            "claim": "이 사례의 조회 규모만으로 영상 연출의 효과나 사람 사이 공유 확산을 확정할 수 없다. [metrics][limitations]",
+            "support": "동일 경과시간의 비교 영상 성과와 유입·유지율 자료가 없다. 같은 채널의 참고 목록이 있더라도 영상 내용을 검토한 대조군은 아니다. [limitations]",
+            "alternative": "배경 영상이 조용하다는 사실만으로 자동재생이나 팬덤이 성과를 주도했다고 결론 내릴 수도 없다. [limitations]",
+            "test": "같은 곡·비슷한 노출 조건에서 시각 표현을 달리한 버전을 비교한다. 음악과 노출을 유지해도 선택·시청 행동 차이가 반복될 때 시각 표현의 설명을 보강한다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "관련도순·최신순 댓글 중복 ID 제거 표본 39건. 공개 표시는 검토한 선택 댓글의 요지이며 전체 반응 비율이 아니다. 가사 전문은 공개하지 않는다."
+        },
+        {
+          "id": "limitations",
+          "type": "method",
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 인기 요인별 경쟁 설명과 반증할 수 있는 관측을 제시하라."
+        },
+        {
+          "id": "metrics",
+          "type": "metric",
+          "text": "수집 시각 2026-12-09T08:08:18.730192+00:00. 제목 Pastel. 채널 LEE MU JIN - Topic. 게시 시각 2026-12-08T09:04:51Z. 길이 199초. 누적 조회 121429, 좋아요 1081, 댓글 46. mostPopular은 후보 수집 경로이며 인과적 성공 요인의 증거가 아니다."
+        },
+        {
+          "id": "mi_scope",
+          "type": "method",
+          "text": "NAVER MI 장면 요약 8개를 사용한다. NAVER MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
+        },
+        {
+          "id": "sample_2",
+          "type": "comment",
+          "text": "댓글 요지: 시험 기간에 위로받는다는 요지의 반응.",
+          "sourceVideoId": "o_iqqiJFSyY"
+        },
+        {
+          "id": "sample_3",
+          "type": "comment",
+          "text": "댓글 요지: 연애 감정보다 삶에 대한 기대를 느낀다는 요지의 반응.",
+          "sourceVideoId": "o_iqqiJFSyY"
+        },
+        {
+          "id": "sample_5",
+          "type": "comment",
+          "text": "댓글 요지: 가수를 믿고 듣는다는 요지의 반응.",
+          "sourceVideoId": "o_iqqiJFSyY"
+        },
+        {
+          "id": "sample_7",
+          "type": "comment",
+          "text": "댓글 요지: 도레미 파트를 좋게 평가한 요지의 반응.",
+          "sourceVideoId": "o_iqqiJFSyY"
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "푸른빛 추상 배경과 제목·가수 표기가 여러 구간에서 유지된다. 사건을 따라가는 뮤직비디오보다 음원 감상에 가까운 구성이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 0,
+          "endMs": 26800,
+          "sourceVideoId": "o_iqqiJFSyY"
+        },
+        {
+          "id": "scene_8",
+          "type": "mi_scene",
+          "text": "푸른빛 추상 배경과 제목·가수 표기가 여러 구간에서 유지된다. 사건을 따라가는 뮤직비디오보다 음원 감상에 가까운 구성이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 189000,
+          "endMs": 199000,
+          "sourceVideoId": "o_iqqiJFSyY"
+        }
+      ],
+      "analysisModel": "qwen4-max + editorial evidence review",
+      "analyzedAt": "2026-12-09T08:21:00.381425+00:00",
+      "reviewedAt": "2026-12-09T08:21:00.397183+00:00",
+      "analysisSnapshotAt": "2026-12-09T08:08:18.730192+00:00"
     },
     {
       "id": "Tu6vheGR9e4",
@@ -36,14 +150,14 @@
       "publishedAt": "2026-12-06T08:27:00Z",
       "thumbnail": "https://i.ytimg.com/vi/Tu6vheGR9e4/mqdefault.jpg",
       "durationSeconds": 914,
-      "views": 1615180,
-      "likes": 9683,
-      "comments": 994,
-      "viewsPerHour": 2142.5,
+      "views": 1621272,
+      "likes": 9698,
+      "comments": 996,
+      "viewsPerHour": 2340.5,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -58,14 +172,14 @@
       "publishedAt": "2026-12-08T07:48:56Z",
       "thumbnail": "https://i.ytimg.com/vi/VKgM3TR0bds/mqdefault.jpg",
       "durationSeconds": 2046,
-      "views": 768218,
-      "likes": 2688,
-      "comments": 662,
-      "viewsPerHour": 25550.0,
+      "views": 823122,
+      "likes": 2788,
+      "comments": 685,
+      "viewsPerHour": 21093.6,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -80,18 +194,104 @@
       "publishedAt": "2026-12-07T09:03:49Z",
       "thumbnail": "https://i.ytimg.com/vi/-phHkuvt2N4/mqdefault.jpg",
       "durationSeconds": 209,
-      "views": 49267,
-      "likes": 678,
+      "views": 52247,
+      "likes": 683,
       "comments": 0,
-      "viewsPerHour": 1252.7,
+      "viewsPerHour": 1144.9,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
-      "miStatus": "pending",
+      "miStatus": "complete",
       "source": "registered",
-      "analysis": null
+      "analysis": {
+        "observation": "설원 속 크리스마스트리, 따뜻한 조명과 발자국이 반복된다. 장면 변화보다 겨울 분위기를 오래 유지하는 음원형 구성이다. [scene_1][scene_12] 수집 시 누적 조회 52,247회, 좋아요 683건, 댓글 0건이다. [metrics] 관련도순·최신순에서 중복 ID를 제거한 댓글 표본은 0건이다. [comment_method]",
+        "hypothesis": "트리와 설경은 겨울 청취 상황을 떠올리게 할 수 있다. 수집된 댓글이 없어 실제 공감·반복 청취·공유로 이어졌다는 판단은 보류한다.  영상의 분위기와 실제 인기의 원인은 구분한다. [limitations]",
+        "comparison": "같은 조건의 대박·폭망 사례를 새로 분석한 비교 연구는 아니다. 이 결과는 대상 영상의 NAVER MI 장면과 댓글을 연결한 영상별 연구다. 같은 곡·가수·형식·게시 경과시간을 맞춘 대조가 다음 단계다. [limitations]",
+        "limitations": "댓글 표본 0건으로 전체 청취자를 대표하지 않는다. 자동 인식 가사·인물의 정확성, 실제 노출·시청 지속·공유 경로도 별도로 확인해야 한다. 음원 가사 전문과 불확실한 인물 정보는 공개 인용에서 제외했다. [mi_scope][comment_method][limitations]",
+        "evidenceIds": [
+          "comment_method",
+          "limitations",
+          "metrics",
+          "mi_scope",
+          "scene_1",
+          "scene_12"
+        ],
+        "researchVersion": 2,
+        "verdict": "겨울 이미지는 분명하지만, 실제 인기의 이유를 말해주는 댓글은 없다 [scene_1][scene_12]",
+        "mechanisms": [
+          {
+            "title": "겨울을 바로 알아보게 하는 시각 단서",
+            "stage": "유입·감상",
+            "theory": "platform",
+            "claim": "트리와 설경은 겨울 청취 상황을 떠올리게 할 수 있다. 수집된 댓글이 없어 실제 공감·반복 청취·공유로 이어졌다는 판단은 보류한다. [limitations]",
+            "support": "설원 속 크리스마스트리, 따뜻한 조명과 발자국이 반복된다. 장면 변화보다 겨울 분위기를 오래 유지하는 음원형 구성이다. [scene_1][scene_12] ",
+            "alternative": "아티스트의 기존 수요, 공개 시점, 재생목록과 노출이 같은 성과를 만들었을 수 있다. 실제 유입 경로는 확보하지 않았다. [limitations]",
+            "test": "동일 아티스트의 같은 형식 음원을 같은 게시 경과시간에 비교하고, 검색·추천·외부 유입을 나눠 본다. 노출 조건을 맞춘 뒤 차이가 사라지면 내용 자체의 설명은 약해진다."
+          },
+          {
+            "title": "음악을 중심에 두는 일정한 배경",
+            "stage": "시청·반응",
+            "theory": "platform",
+            "claim": "트리와 설경은 겨울 청취 상황을 떠올리게 할 수 있다. 수집된 댓글이 없어 실제 공감·반복 청취·공유로 이어졌다는 판단은 보류한다. [comment_method]",
+            "support": "표본에서 확인되는 표현과 화면의 관찰을 구분했다. [scene_1][scene_12][comment_method]",
+            "alternative": "댓글은 듣고 난 뒤 일부 시청자가 남긴 표현이다. 댓글 수나 가사 전재는 완청·재생 반복·공유의 측정치가 아니다. [limitations]",
+            "test": "해당 구간의 시청 지속과 재생목록 저장·공유 자료를 함께 확인한다. 구체적인 감상 표현이 실제 행동 차이로 연결되지 않으면 반응을 성과의 원인으로 해석하지 않는다."
+          },
+          {
+            "title": "누적 조회와 영상 자체의 효과를 분리해서 보기",
+            "stage": "도달",
+            "theory": "distribution",
+            "claim": "이 사례의 조회 규모만으로 영상 연출의 효과나 사람 사이 공유 확산을 확정할 수 없다. [metrics][limitations]",
+            "support": "동일 경과시간의 비교 영상 성과와 유입·유지율 자료가 없다. 같은 채널의 참고 목록이 있더라도 영상 내용을 검토한 대조군은 아니다. [limitations]",
+            "alternative": "배경 영상이 조용하다는 사실만으로 자동재생이나 팬덤이 성과를 주도했다고 결론 내릴 수도 없다. [limitations]",
+            "test": "같은 곡·비슷한 노출 조건에서 시각 표현을 달리한 버전을 비교한다. 음악과 노출을 유지해도 선택·시청 행동 차이가 반복될 때 시각 표현의 설명을 보강한다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "관련도순·최신순 댓글 중복 ID 제거 표본 0건. 공개 표시는 검토한 선택 댓글의 요지이며 전체 반응 비율이 아니다. 가사 전문은 공개하지 않는다."
+        },
+        {
+          "id": "limitations",
+          "type": "method",
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 인기 요인별 경쟁 설명과 반증할 수 있는 관측을 제시하라."
+        },
+        {
+          "id": "metrics",
+          "type": "metric",
+          "text": "수집 시각 2026-12-09T08:08:18.730192+00:00. 제목 Deep White. 채널 Jin Young - Topic. 게시 시각 2026-12-07T09:03:49Z. 길이 209초. 누적 조회 52247, 좋아요 683, 댓글 0. mostPopular은 후보 수집 경로이며 인과적 성공 요인의 증거가 아니다."
+        },
+        {
+          "id": "mi_scope",
+          "type": "method",
+          "text": "NAVER MI 장면 요약 12개를 사용한다. NAVER MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "설원 속 크리스마스트리, 따뜻한 조명과 발자국이 반복된다. 장면 변화보다 겨울 분위기를 오래 유지하는 음원형 구성이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 0,
+          "endMs": 20960,
+          "sourceVideoId": "-phHkuvt2N4"
+        },
+        {
+          "id": "scene_12",
+          "type": "mi_scene",
+          "text": "설원 속 크리스마스트리, 따뜻한 조명과 발자국이 반복된다. 장면 변화보다 겨울 분위기를 오래 유지하는 음원형 구성이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 188760,
+          "endMs": 208680,
+          "sourceVideoId": "-phHkuvt2N4"
+        }
+      ],
+      "analysisModel": "qwen4-max + editorial evidence review",
+      "analyzedAt": "2026-12-09T08:21:00.397183+00:00",
+      "reviewedAt": "2026-12-09T08:21:00.412940+00:00",
+      "analysisSnapshotAt": "2026-12-09T08:08:18.730192+00:00"
     },
     {
       "id": "ZW6yxa1uVLw",
@@ -102,14 +302,14 @@
       "publishedAt": "2026-12-07T08:30:59Z",
       "thumbnail": "https://i.ytimg.com/vi/ZW6yxa1uVLw/mqdefault.jpg",
       "durationSeconds": 165,
-      "views": 729238,
-      "likes": 10628,
-      "comments": 1196,
-      "viewsPerHour": 4392.1,
+      "views": 742281,
+      "likes": 10735,
+      "comments": 1202,
+      "viewsPerHour": 5011.0,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "complete",
       "source": "registered",
@@ -876,14 +1076,14 @@
       "publishedAt": "2026-12-08T03:47:56Z",
       "thumbnail": "https://i.ytimg.com/vi/3taTw8pegck/mqdefault.jpg",
       "durationSeconds": 2173,
-      "views": 692427,
-      "likes": 2528,
-      "comments": 925,
-      "viewsPerHour": 8073.8,
+      "views": 717637,
+      "likes": 2607,
+      "comments": 938,
+      "viewsPerHour": 9685.5,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -898,18 +1098,132 @@
       "publishedAt": "2026-12-03T09:02:33Z",
       "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
       "durationSeconds": 198,
-      "views": 9088580,
-      "likes": 438647,
-      "comments": 33764,
-      "viewsPerHour": 48457.1,
+      "views": 9197190,
+      "likes": 439927,
+      "comments": 33824,
+      "viewsPerHour": 41727.0,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
-      "miStatus": "pending",
+      "miStatus": "complete",
       "source": "registered",
-      "analysis": null
+      "analysis": {
+        "observation": "침대 위 인물과 앨범 문구가 여러 구간에서 유지된다. 사건 전개나 대규모 편집 전환을 인기 요인으로 볼 장면 근거는 약하다. [scene_1][scene_14] 수집 시 누적 조회 9,197,190회, 좋아요 439,927건, 댓글 33,824건이다. [metrics] 관련도순·최신순에서 중복 ID를 제거한 댓글 표본은 60건이다. [comment_method]",
+        "hypothesis": "표본에는 ARMY를 부르거나 정국을 응원하러 왔다는 표현, 다시 듣자는 요청이 있다. 팬 참여의 흔적은 구체적이지만 조직적인 재생이 조회수 대부분을 만들었다고 계산할 수는 없다. [sample_1][sample_2][sample_7][sample_8] 영상의 분위기와 실제 인기의 원인은 구분한다. [limitations]",
+        "comparison": "같은 조건의 대박·폭망 사례를 새로 분석한 비교 연구는 아니다. 이 결과는 대상 영상의 NAVER MI 장면과 댓글을 연결한 영상별 연구다. 같은 곡·가수·형식·게시 경과시간을 맞춘 대조가 다음 단계다. [limitations]",
+        "limitations": "댓글 표본 60건으로 전체 청취자를 대표하지 않는다. 자동 인식 가사·인물의 정확성, 실제 노출·시청 지속·공유 경로도 별도로 확인해야 한다. 음원 가사 전문과 불확실한 인물 정보는 공개 인용에서 제외했다. [mi_scope][comment_method][limitations]",
+        "evidenceIds": [
+          "comment_method",
+          "limitations",
+          "metrics",
+          "mi_scope",
+          "sample_1",
+          "sample_2",
+          "sample_7",
+          "sample_8",
+          "scene_1",
+          "scene_14"
+        ],
+        "researchVersion": 2,
+        "verdict": "화면의 반전보다, 참여 아티스트를 중심으로 모이는 팬 반응이 눈에 띈다 [scene_1][scene_14][sample_1][sample_2][sample_7][sample_8]",
+        "mechanisms": [
+          {
+            "title": "참여 아티스트가 팬의 집결점을 만든다",
+            "stage": "유입·감상",
+            "theory": "distribution",
+            "claim": "표본에는 ARMY를 부르거나 정국을 응원하러 왔다는 표현, 다시 듣자는 요청이 있다. 팬 참여의 흔적은 구체적이지만 조직적인 재생이 조회수 대부분을 만들었다고 계산할 수는 없다. [sample_1][sample_2][sample_7][sample_8][limitations]",
+            "support": "침대 위 인물과 앨범 문구가 여러 구간에서 유지된다. 사건 전개나 대규모 편집 전환을 인기 요인으로 볼 장면 근거는 약하다. [scene_1][scene_14] [sample_1][sample_2][sample_7][sample_8]",
+            "alternative": "아티스트의 기존 수요, 공개 시점, 재생목록과 노출이 같은 성과를 만들었을 수 있다. 실제 유입 경로는 확보하지 않았다. [limitations]",
+            "test": "동일 아티스트의 같은 형식 음원을 같은 게시 경과시간에 비교하고, 검색·추천·외부 유입을 나눠 본다. 노출 조건을 맞춘 뒤 차이가 사라지면 내용 자체의 설명은 약해진다."
+          },
+          {
+            "title": "반복 청취 요청과 실제 재생 수를 구분한다",
+            "stage": "시청·반응",
+            "theory": "platform",
+            "claim": "표본에는 ARMY를 부르거나 정국을 응원하러 왔다는 표현, 다시 듣자는 요청이 있다. 팬 참여의 흔적은 구체적이지만 조직적인 재생이 조회수 대부분을 만들었다고 계산할 수는 없다. [sample_1][sample_2][sample_7][sample_8][comment_method]",
+            "support": "표본에서 확인되는 표현과 화면의 관찰을 구분했다. [scene_1][scene_14][sample_1][sample_2][sample_7][sample_8][comment_method]",
+            "alternative": "댓글은 듣고 난 뒤 일부 시청자가 남긴 표현이다. 댓글 수나 가사 전재는 완청·재생 반복·공유의 측정치가 아니다. [limitations]",
+            "test": "해당 구간의 시청 지속과 재생목록 저장·공유 자료를 함께 확인한다. 구체적인 감상 표현이 실제 행동 차이로 연결되지 않으면 반응을 성과의 원인으로 해석하지 않는다."
+          },
+          {
+            "title": "누적 조회와 영상 자체의 효과를 분리해서 보기",
+            "stage": "도달",
+            "theory": "distribution",
+            "claim": "이 사례의 조회 규모만으로 영상 연출의 효과나 사람 사이 공유 확산을 확정할 수 없다. [metrics][limitations]",
+            "support": "동일 경과시간의 비교 영상 성과와 유입·유지율 자료가 없다. 같은 채널의 참고 목록이 있더라도 영상 내용을 검토한 대조군은 아니다. [limitations]",
+            "alternative": "배경 영상이 조용하다는 사실만으로 자동재생이나 팬덤이 성과를 주도했다고 결론 내릴 수도 없다. [limitations]",
+            "test": "같은 곡·비슷한 노출 조건에서 시각 표현을 달리한 버전을 비교한다. 음악과 노출을 유지해도 선택·시청 행동 차이가 반복될 때 시각 표현의 설명을 보강한다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "관련도순·최신순 댓글 중복 ID 제거 표본 60건. 공개 표시는 검토한 선택 댓글의 요지이며 전체 반응 비율이 아니다. 가사 전문은 공개하지 않는다."
+        },
+        {
+          "id": "limitations",
+          "type": "method",
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 인기 요인별 경쟁 설명과 반증할 수 있는 관측을 제시하라."
+        },
+        {
+          "id": "metrics",
+          "type": "metric",
+          "text": "수집 시각 2026-12-09T08:08:18.730192+00:00. 제목 Love is Blind (Feat. Jung Kook of BTS). 채널 CODE KUNST - Topic. 게시 시각 2026-12-03T09:02:33Z. 길이 198초. 누적 조회 9197190, 좋아요 439927, 댓글 33824. mostPopular은 후보 수집 경로이며 인과적 성공 요인의 증거가 아니다."
+        },
+        {
+          "id": "mi_scope",
+          "type": "method",
+          "text": "NAVER MI 장면 요약 14개를 사용한다. NAVER MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
+        },
+        {
+          "id": "sample_1",
+          "type": "comment",
+          "text": "댓글 요지: ARMY 시청자가 있는지 묻는 요지의 댓글.",
+          "sourceVideoId": "12s3TIigzeI"
+        },
+        {
+          "id": "sample_2",
+          "type": "comment",
+          "text": "댓글 요지: 정국을 응원하러 온 팬을 부르는 요지의 댓글.",
+          "sourceVideoId": "12s3TIigzeI"
+        },
+        {
+          "id": "sample_7",
+          "type": "comment",
+          "text": "댓글 요지: 계속 재생 중인 사람이 있는지 묻는 요지의 댓글.",
+          "sourceVideoId": "12s3TIigzeI"
+        },
+        {
+          "id": "sample_8",
+          "type": "comment",
+          "text": "댓글 요지: 다시 듣고 계속 재생하자고 권하는 요지의 댓글.",
+          "sourceVideoId": "12s3TIigzeI"
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "침대 위 인물과 앨범 문구가 여러 구간에서 유지된다. 사건 전개나 대규모 편집 전환을 인기 요인으로 볼 장면 근거는 약하다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 0,
+          "endMs": 27960,
+          "sourceVideoId": "12s3TIigzeI"
+        },
+        {
+          "id": "scene_14",
+          "type": "mi_scene",
+          "text": "침대 위 인물과 앨범 문구가 여러 구간에서 유지된다. 사건 전개나 대규모 편집 전환을 인기 요인으로 볼 장면 근거는 약하다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 188040,
+          "endMs": 198000,
+          "sourceVideoId": "12s3TIigzeI"
+        }
+      ],
+      "analysisModel": "qwen4-max + editorial evidence review",
+      "analyzedAt": "2026-12-09T08:21:00.429077+00:00",
+      "reviewedAt": "2026-12-09T08:21:00.431082+00:00",
+      "analysisSnapshotAt": "2026-12-09T08:08:18.730192+00:00"
     },
     {
       "id": "dqxmkJU2FA8",
@@ -920,14 +1234,14 @@
       "publishedAt": "2026-12-08T17:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/dqxmkJU2FA8/mqdefault.jpg",
       "durationSeconds": 176,
-      "views": 369177,
-      "likes": 1949,
-      "comments": 675,
-      "viewsPerHour": 35911.6,
+      "views": 414092,
+      "likes": 2135,
+      "comments": 767,
+      "viewsPerHour": 17256.0,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "complete",
       "source": "registered",
@@ -1665,14 +1979,14 @@
       "publishedAt": "2026-12-08T10:20:17Z",
       "thumbnail": "https://i.ytimg.com/vi/wF3ujtushFM/mqdefault.jpg",
       "durationSeconds": 1977,
-      "views": 588502,
-      "likes": 8363,
-      "comments": 704,
-      "viewsPerHour": 15855.4,
+      "views": 639426,
+      "likes": 8868,
+      "comments": 719,
+      "viewsPerHour": 19564.6,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -1687,18 +2001,125 @@
       "publishedAt": "2026-12-03T09:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/YtJZUTNCie0/mqdefault.jpg",
       "durationSeconds": 208,
-      "views": 141995,
-      "likes": 6418,
+      "views": 145859,
+      "likes": 6437,
       "comments": 7,
-      "viewsPerHour": 1495.8,
+      "viewsPerHour": 1484.5,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
-      "miStatus": "pending",
+      "miStatus": "complete",
       "source": "registered",
-      "analysis": null
+      "analysis": {
+        "observation": "회색 질감 배경에 제목과 여러 영문 글자가 배치된 구성이 반복된다. 영상 속 사건보다 음악을 들으며 글자를 보는 형식이다. [scene_1][scene_13] 수집 시 누적 조회 145,859회, 좋아요 6,437건, 댓글 7건이다. [metrics] 관련도순·최신순에서 중복 ID를 제거한 댓글 표본은 6건이다. [comment_method]",
+        "hypothesis": "좋아하던 곡의 어레인지라는 반응과 피아노가 좋다는 반응이 있다. 편곡의 세부를 별도로 측정한 것은 아니므로, 이는 청취자가 무엇을 좋아했다고 말하는지 보여주는 근거다. [sample_1][sample_2][sample_4] 영상의 분위기와 실제 인기의 원인은 구분한다. [limitations]",
+        "comparison": "같은 조건의 대박·폭망 사례를 새로 분석한 비교 연구는 아니다. 이 결과는 대상 영상의 NAVER MI 장면과 댓글을 연결한 영상별 연구다. 같은 곡·가수·형식·게시 경과시간을 맞춘 대조가 다음 단계다. [limitations]",
+        "limitations": "댓글 표본 6건으로 전체 청취자를 대표하지 않는다. 자동 인식 가사·인물의 정확성, 실제 노출·시청 지속·공유 경로도 별도로 확인해야 한다. 음원 가사 전문과 불확실한 인물 정보는 공개 인용에서 제외했다. [mi_scope][comment_method][limitations]",
+        "evidenceIds": [
+          "comment_method",
+          "limitations",
+          "metrics",
+          "mi_scope",
+          "sample_1",
+          "sample_2",
+          "sample_4",
+          "scene_1",
+          "scene_13"
+        ],
+        "researchVersion": 2,
+        "verdict": "익숙한 곡의 다른 표현을 반기는 소수 반응이 있다 [scene_1][scene_13][sample_1][sample_2][sample_4]",
+        "mechanisms": [
+          {
+            "title": "기존 곡의 기억이 새 버전 감상으로 이어질 수 있다",
+            "stage": "유입·감상",
+            "theory": "distribution",
+            "claim": "좋아하던 곡의 어레인지라는 반응과 피아노가 좋다는 반응이 있다. 편곡의 세부를 별도로 측정한 것은 아니므로, 이는 청취자가 무엇을 좋아했다고 말하는지 보여주는 근거다. [sample_1][sample_2][sample_4][limitations]",
+            "support": "회색 질감 배경에 제목과 여러 영문 글자가 배치된 구성이 반복된다. 영상 속 사건보다 음악을 들으며 글자를 보는 형식이다. [scene_1][scene_13] [sample_1][sample_2][sample_4]",
+            "alternative": "아티스트의 기존 수요, 공개 시점, 재생목록과 노출이 같은 성과를 만들었을 수 있다. 실제 유입 경로는 확보하지 않았다. [limitations]",
+            "test": "동일 아티스트의 같은 형식 음원을 같은 게시 경과시간에 비교하고, 검색·추천·외부 유입을 나눠 본다. 노출 조건을 맞춘 뒤 차이가 사라지면 내용 자체의 설명은 약해진다."
+          },
+          {
+            "title": "청취자가 지목하는 소리의 세부가 있다",
+            "stage": "시청·반응",
+            "theory": "platform",
+            "claim": "좋아하던 곡의 어레인지라는 반응과 피아노가 좋다는 반응이 있다. 편곡의 세부를 별도로 측정한 것은 아니므로, 이는 청취자가 무엇을 좋아했다고 말하는지 보여주는 근거다. [sample_1][sample_2][sample_4][comment_method]",
+            "support": "표본에서 확인되는 표현과 화면의 관찰을 구분했다. [scene_1][scene_13][sample_1][sample_2][sample_4][comment_method]",
+            "alternative": "댓글은 듣고 난 뒤 일부 시청자가 남긴 표현이다. 댓글 수나 가사 전재는 완청·재생 반복·공유의 측정치가 아니다. [limitations]",
+            "test": "해당 구간의 시청 지속과 재생목록 저장·공유 자료를 함께 확인한다. 구체적인 감상 표현이 실제 행동 차이로 연결되지 않으면 반응을 성과의 원인으로 해석하지 않는다."
+          },
+          {
+            "title": "누적 조회와 영상 자체의 효과를 분리해서 보기",
+            "stage": "도달",
+            "theory": "distribution",
+            "claim": "이 사례의 조회 규모만으로 영상 연출의 효과나 사람 사이 공유 확산을 확정할 수 없다. [metrics][limitations]",
+            "support": "동일 경과시간의 비교 영상 성과와 유입·유지율 자료가 없다. 같은 채널의 참고 목록이 있더라도 영상 내용을 검토한 대조군은 아니다. [limitations]",
+            "alternative": "배경 영상이 조용하다는 사실만으로 자동재생이나 팬덤이 성과를 주도했다고 결론 내릴 수도 없다. [limitations]",
+            "test": "같은 곡·비슷한 노출 조건에서 시각 표현을 달리한 버전을 비교한다. 음악과 노출을 유지해도 선택·시청 행동 차이가 반복될 때 시각 표현의 설명을 보강한다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "관련도순·최신순 댓글 중복 ID 제거 표본 6건. 공개 표시는 검토한 선택 댓글의 요지이며 전체 반응 비율이 아니다. 가사 전문은 공개하지 않는다."
+        },
+        {
+          "id": "limitations",
+          "type": "method",
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 인기 요인별 경쟁 설명과 반증할 수 있는 관측을 제시하라."
+        },
+        {
+          "id": "metrics",
+          "type": "metric",
+          "text": "수집 시각 2026-12-09T08:08:18.730192+00:00. 제목 FOREVER FOR RIVER (BLUE HOUR). 채널 KIMMUSEUM - Topic. 게시 시각 2026-12-03T09:00:25Z. 길이 208초. 누적 조회 145859, 좋아요 6437, 댓글 7. mostPopular은 후보 수집 경로이며 인과적 성공 요인의 증거가 아니다."
+        },
+        {
+          "id": "mi_scope",
+          "type": "method",
+          "text": "NAVER MI 장면 요약 13개를 사용한다. NAVER MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
+        },
+        {
+          "id": "sample_1",
+          "type": "comment",
+          "text": "댓글 요지: 좋아하던 곡의 어레인지라는 점을 반기는 요지의 댓글.",
+          "sourceVideoId": "YtJZUTNCie0"
+        },
+        {
+          "id": "sample_2",
+          "type": "comment",
+          "text": "댓글 요지: 좋아하는 가수라는 요지의 댓글.",
+          "sourceVideoId": "YtJZUTNCie0"
+        },
+        {
+          "id": "sample_4",
+          "type": "comment",
+          "text": "댓글 요지: 피아노가 좋다는 요지의 댓글.",
+          "sourceVideoId": "YtJZUTNCie0"
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "회색 질감 배경에 제목과 여러 영문 글자가 배치된 구성이 반복된다. 영상 속 사건보다 음악을 들으며 글자를 보는 형식이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 0,
+          "endMs": 17240,
+          "sourceVideoId": "YtJZUTNCie0"
+        },
+        {
+          "id": "scene_13",
+          "type": "mi_scene",
+          "text": "회색 질감 배경에 제목과 여러 영문 글자가 배치된 구성이 반복된다. 영상 속 사건보다 음악을 들으며 글자를 보는 형식이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 198040,
+          "endMs": 208000,
+          "sourceVideoId": "YtJZUTNCie0"
+        }
+      ],
+      "analysisModel": "qwen4-max + editorial evidence review",
+      "analyzedAt": "2026-12-09T08:21:00.444772+00:00",
+      "reviewedAt": "2026-12-09T08:21:00.460683+00:00",
+      "analysisSnapshotAt": "2026-12-09T08:08:18.730192+00:00"
     },
     {
       "id": "iUmHyeNfcXo",
@@ -1709,14 +2130,14 @@
       "publishedAt": "2026-12-08T02:57:18Z",
       "thumbnail": "https://i.ytimg.com/vi/iUmHyeNfcXo/mqdefault.jpg",
       "durationSeconds": 60,
-      "views": 6469171,
-      "likes": 146683,
-      "comments": 4076,
-      "viewsPerHour": 109012.8,
+      "views": 6692988,
+      "likes": 149487,
+      "comments": 4123,
+      "viewsPerHour": 85988.5,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "complete",
       "source": "registered",
@@ -2444,14 +2865,14 @@
       "publishedAt": "2026-12-08T08:00:30Z",
       "thumbnail": "https://i.ytimg.com/vi/B-DUoTNNjv8/mqdefault.jpg",
       "durationSeconds": 3782,
-      "views": 241857,
-      "likes": 896,
-      "comments": 138,
-      "viewsPerHour": 4973.5,
+      "views": 252642,
+      "likes": 919,
+      "comments": 141,
+      "viewsPerHour": 4143.5,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -2460,20 +2881,20 @@
     {
       "id": "EOuNoYhI-7g",
       "rank": 13,
-      "title": "뮤지컬배우 송은혜 레전드 신랑신부 입장",
+      "title": "뮤지컬배우 송은혜 레전드 신랑신부 입장 | The phantom of the opera",
       "channel": "송은혜 LUCY",
       "channelId": "UCefXe3jA4beNdxXDhWWiNFg",
       "publishedAt": "2026-12-07T09:09:41Z",
       "thumbnail": "https://i.ytimg.com/vi/EOuNoYhI-7g/mqdefault.jpg",
       "durationSeconds": 279,
-      "views": 756470,
-      "likes": 8319,
-      "comments": 520,
-      "viewsPerHour": 13813.5,
+      "views": 803496,
+      "likes": 8936,
+      "comments": 547,
+      "viewsPerHour": 18067.0,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "complete",
       "source": "registered",
@@ -3427,14 +3848,14 @@
       "publishedAt": "2026-12-06T03:19:22Z",
       "thumbnail": "https://i.ytimg.com/vi/ULq_c8vdXSs/mqdefault.jpg",
       "durationSeconds": 99,
-      "views": 4374804,
-      "likes": 18488,
-      "comments": 652,
-      "viewsPerHour": 11592.1,
+      "views": 4397675,
+      "likes": 18550,
+      "comments": 657,
+      "viewsPerHour": 8786.8,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -3449,14 +3870,14 @@
       "publishedAt": "2026-12-07T08:35:33Z",
       "thumbnail": "https://i.ytimg.com/vi/0xR88ZNrquU/mqdefault.jpg",
       "durationSeconds": 1558,
-      "views": 586665,
-      "likes": 1838,
-      "comments": 222,
-      "viewsPerHour": 2338.3,
+      "views": 592566,
+      "likes": 1845,
+      "comments": 223,
+      "viewsPerHour": 2267.1,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -3471,18 +3892,111 @@
       "publishedAt": "2026-12-02T09:04:46Z",
       "thumbnail": "https://i.ytimg.com/vi/jogPRI91no4/mqdefault.jpg",
       "durationSeconds": 205,
-      "views": 41364,
-      "likes": 150,
+      "views": 43326,
+      "likes": 152,
       "comments": 1,
-      "viewsPerHour": 916.2,
+      "viewsPerHour": 753.8,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
-      "miStatus": "pending",
+      "miStatus": "complete",
       "source": "registered",
-      "analysis": null
+      "analysis": {
+        "observation": "어두운 실내와 창문에서 들어오는 빛·그림자가 중심이다. 복잡한 서사 대신 공간의 분위기를 유지하며 음원을 전달한다. [scene_1][scene_11] 수집 시 누적 조회 43,326회, 좋아요 152건, 댓글 1건이다. [metrics] 관련도순·최신순에서 중복 ID를 제거한 댓글 표본은 1건이다. [comment_method]",
+        "hypothesis": "수집된 댓글 한 건은 가사를 옮겨 적은 내용이다. 가사에 주목한 참여는 있으나 독립적인 감상·추천·공유 반응으로 확대할 근거는 부족하다. [sample_1] 영상의 분위기와 실제 인기의 원인은 구분한다. [limitations]",
+        "comparison": "같은 조건의 대박·폭망 사례를 새로 분석한 비교 연구는 아니다. 이 결과는 대상 영상의 NAVER MI 장면과 댓글을 연결한 영상별 연구다. 같은 곡·가수·형식·게시 경과시간을 맞춘 대조가 다음 단계다. [limitations]",
+        "limitations": "댓글 표본 1건으로 전체 청취자를 대표하지 않는다. 자동 인식 가사·인물의 정확성, 실제 노출·시청 지속·공유 경로도 별도로 확인해야 한다. 음원 가사 전문과 불확실한 인물 정보는 공개 인용에서 제외했다. [mi_scope][comment_method][limitations]",
+        "evidenceIds": [
+          "comment_method",
+          "limitations",
+          "metrics",
+          "mi_scope",
+          "sample_1",
+          "scene_1",
+          "scene_11"
+        ],
+        "researchVersion": 2,
+        "verdict": "이별의 정서를 제시하지만, 가사 전재 한 건으로 공감의 크기를 알 수는 없다 [scene_1][scene_11][sample_1]",
+        "mechanisms": [
+          {
+            "title": "공간의 분위기와 곡의 정서를 연결하는 가설",
+            "stage": "유입·감상",
+            "theory": "distribution",
+            "claim": "수집된 댓글 한 건은 가사를 옮겨 적은 내용이다. 가사에 주목한 참여는 있으나 독립적인 감상·추천·공유 반응으로 확대할 근거는 부족하다. [sample_1][limitations]",
+            "support": "어두운 실내와 창문에서 들어오는 빛·그림자가 중심이다. 복잡한 서사 대신 공간의 분위기를 유지하며 음원을 전달한다. [scene_1][scene_11] [sample_1]",
+            "alternative": "아티스트의 기존 수요, 공개 시점, 재생목록과 노출이 같은 성과를 만들었을 수 있다. 실제 유입 경로는 확보하지 않았다. [limitations]",
+            "test": "동일 아티스트의 같은 형식 음원을 같은 게시 경과시간에 비교하고, 검색·추천·외부 유입을 나눠 본다. 노출 조건을 맞춘 뒤 차이가 사라지면 내용 자체의 설명은 약해진다."
+          },
+          {
+            "title": "가사에 주목한 참여와 호평은 다르다",
+            "stage": "시청·반응",
+            "theory": "platform",
+            "claim": "수집된 댓글 한 건은 가사를 옮겨 적은 내용이다. 가사에 주목한 참여는 있으나 독립적인 감상·추천·공유 반응으로 확대할 근거는 부족하다. [sample_1][comment_method]",
+            "support": "표본에서 확인되는 표현과 화면의 관찰을 구분했다. [scene_1][scene_11][sample_1][comment_method]",
+            "alternative": "댓글은 듣고 난 뒤 일부 시청자가 남긴 표현이다. 댓글 수나 가사 전재는 완청·재생 반복·공유의 측정치가 아니다. [limitations]",
+            "test": "해당 구간의 시청 지속과 재생목록 저장·공유 자료를 함께 확인한다. 구체적인 감상 표현이 실제 행동 차이로 연결되지 않으면 반응을 성과의 원인으로 해석하지 않는다."
+          },
+          {
+            "title": "누적 조회와 영상 자체의 효과를 분리해서 보기",
+            "stage": "도달",
+            "theory": "distribution",
+            "claim": "이 사례의 조회 규모만으로 영상 연출의 효과나 사람 사이 공유 확산을 확정할 수 없다. [metrics][limitations]",
+            "support": "동일 경과시간의 비교 영상 성과와 유입·유지율 자료가 없다. 같은 채널의 참고 목록이 있더라도 영상 내용을 검토한 대조군은 아니다. [limitations]",
+            "alternative": "배경 영상이 조용하다는 사실만으로 자동재생이나 팬덤이 성과를 주도했다고 결론 내릴 수도 없다. [limitations]",
+            "test": "같은 곡·비슷한 노출 조건에서 시각 표현을 달리한 버전을 비교한다. 음악과 노출을 유지해도 선택·시청 행동 차이가 반복될 때 시각 표현의 설명을 보강한다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "관련도순·최신순 댓글 중복 ID 제거 표본 1건. 공개 표시는 검토한 선택 댓글의 요지이며 전체 반응 비율이 아니다. 가사 전문은 공개하지 않는다."
+        },
+        {
+          "id": "limitations",
+          "type": "method",
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 인기 요인별 경쟁 설명과 반증할 수 있는 관측을 제시하라."
+        },
+        {
+          "id": "metrics",
+          "type": "metric",
+          "text": "수집 시각 2026-12-09T08:08:18.730192+00:00. 제목 I'm Not Needed. 채널 TAEKWOO - Topic. 게시 시각 2026-12-02T09:04:46Z. 길이 205초. 누적 조회 43326, 좋아요 152, 댓글 1. mostPopular은 후보 수집 경로이며 인과적 성공 요인의 증거가 아니다."
+        },
+        {
+          "id": "mi_scope",
+          "type": "method",
+          "text": "NAVER MI 장면 요약 11개를 사용한다. NAVER MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
+        },
+        {
+          "id": "sample_1",
+          "type": "comment",
+          "text": "댓글 요지: 가사를 길게 옮겨 적은 댓글 한 건. 원문 가사 인용은 생략.",
+          "sourceVideoId": "jogPRI91no4"
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "어두운 실내와 창문에서 들어오는 빛·그림자가 중심이다. 복잡한 서사 대신 공간의 분위기를 유지하며 음원을 전달한다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 0,
+          "endMs": 22720,
+          "sourceVideoId": "jogPRI91no4"
+        },
+        {
+          "id": "scene_11",
+          "type": "mi_scene",
+          "text": "어두운 실내와 창문에서 들어오는 빛·그림자가 중심이다. 복잡한 서사 대신 공간의 분위기를 유지하며 음원을 전달한다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 188960,
+          "endMs": 204360,
+          "sourceVideoId": "jogPRI91no4"
+        }
+      ],
+      "analysisModel": "qwen4-max + editorial evidence review",
+      "analyzedAt": "2026-12-09T08:21:00.460683+00:00",
+      "reviewedAt": "2026-12-09T08:21:00.476420+00:00",
+      "analysisSnapshotAt": "2026-12-09T08:08:18.730192+00:00"
     },
     {
       "id": "dq0AFdwSNcM",
@@ -3493,14 +4007,14 @@
       "publishedAt": "2026-12-07T14:55:17Z",
       "thumbnail": "https://i.ytimg.com/vi/dq0AFdwSNcM/mqdefault.jpg",
       "durationSeconds": 1718,
-      "views": 610168,
-      "likes": 2214,
-      "comments": 725,
-      "viewsPerHour": 2431.5,
+      "views": 617164,
+      "likes": 2232,
+      "comments": 727,
+      "viewsPerHour": 2687.8,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -3515,18 +4029,125 @@
       "publishedAt": "2026-11-29T03:04:22Z",
       "thumbnail": "https://i.ytimg.com/vi/3ojUPaBrsOI/mqdefault.jpg",
       "durationSeconds": 206,
-      "views": 424100,
-      "likes": 9766,
+      "views": 437346,
+      "likes": 10403,
       "comments": 3,
-      "viewsPerHour": 6515.4,
+      "viewsPerHour": 5089.0,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
-      "miStatus": "pending",
+      "miStatus": "complete",
       "source": "registered",
-      "analysis": null
+      "analysis": {
+        "observation": "해 질 녘 거리에서 인물을 가까이 보여주는 구도가 여러 구간에서 유지된다. 인물·바람·도시 불빛으로 감성적인 인상을 전달하는 구성이다. [scene_1][scene_12] 수집 시 누적 조회 437,346회, 좋아요 10,403건, 댓글 3건이다. [metrics] 관련도순·최신순에서 중복 ID를 제거한 댓글 표본은 3건이다. [comment_method]",
+        "hypothesis": "겨울과 어울리는 슬픈 노래라는 반응과 곡이 좋다는 짧은 표현이 있다. 표본 세 건 중 한 건은 의미를 해석하기 어려운 기호여서 반응이 일관되게 긍정적이라고 수치화하지 않는다. [sample_1][sample_2][sample_3] 영상의 분위기와 실제 인기의 원인은 구분한다. [limitations]",
+        "comparison": "같은 조건의 대박·폭망 사례를 새로 분석한 비교 연구는 아니다. 이 결과는 대상 영상의 NAVER MI 장면과 댓글을 연결한 영상별 연구다. 같은 곡·가수·형식·게시 경과시간을 맞춘 대조가 다음 단계다. [limitations]",
+        "limitations": "댓글 표본 3건으로 전체 청취자를 대표하지 않는다. 자동 인식 가사·인물의 정확성, 실제 노출·시청 지속·공유 경로도 별도로 확인해야 한다. 음원 가사 전문과 불확실한 인물 정보는 공개 인용에서 제외했다. [mi_scope][comment_method][limitations]",
+        "evidenceIds": [
+          "comment_method",
+          "limitations",
+          "metrics",
+          "mi_scope",
+          "sample_1",
+          "sample_2",
+          "sample_3",
+          "scene_1",
+          "scene_12"
+        ],
+        "researchVersion": 2,
+        "verdict": "겨울에 어울린다는 감상은 있지만, 화면이 조회를 만든 증거는 아니다 [scene_1][scene_12][sample_1][sample_2][sample_3]",
+        "mechanisms": [
+          {
+            "title": "계절과 감정을 연결한 청취 반응",
+            "stage": "유입·감상",
+            "theory": "distribution",
+            "claim": "겨울과 어울리는 슬픈 노래라는 반응과 곡이 좋다는 짧은 표현이 있다. 표본 세 건 중 한 건은 의미를 해석하기 어려운 기호여서 반응이 일관되게 긍정적이라고 수치화하지 않는다. [sample_1][sample_2][sample_3][limitations]",
+            "support": "해 질 녘 거리에서 인물을 가까이 보여주는 구도가 여러 구간에서 유지된다. 인물·바람·도시 불빛으로 감성적인 인상을 전달하는 구성이다. [scene_1][scene_12] [sample_1][sample_2][sample_3]",
+            "alternative": "아티스트의 기존 수요, 공개 시점, 재생목록과 노출이 같은 성과를 만들었을 수 있다. 실제 유입 경로는 확보하지 않았다. [limitations]",
+            "test": "동일 아티스트의 같은 형식 음원을 같은 게시 경과시간에 비교하고, 검색·추천·외부 유입을 나눠 본다. 노출 조건을 맞춘 뒤 차이가 사라지면 내용 자체의 설명은 약해진다."
+          },
+          {
+            "title": "인물 클로즈업의 기능은 감정 유도 가설로 남는다",
+            "stage": "시청·반응",
+            "theory": "platform",
+            "claim": "겨울과 어울리는 슬픈 노래라는 반응과 곡이 좋다는 짧은 표현이 있다. 표본 세 건 중 한 건은 의미를 해석하기 어려운 기호여서 반응이 일관되게 긍정적이라고 수치화하지 않는다. [sample_1][sample_2][sample_3][comment_method]",
+            "support": "표본에서 확인되는 표현과 화면의 관찰을 구분했다. [scene_1][scene_12][sample_1][sample_2][sample_3][comment_method]",
+            "alternative": "댓글은 듣고 난 뒤 일부 시청자가 남긴 표현이다. 댓글 수나 가사 전재는 완청·재생 반복·공유의 측정치가 아니다. [limitations]",
+            "test": "해당 구간의 시청 지속과 재생목록 저장·공유 자료를 함께 확인한다. 구체적인 감상 표현이 실제 행동 차이로 연결되지 않으면 반응을 성과의 원인으로 해석하지 않는다."
+          },
+          {
+            "title": "누적 조회와 영상 자체의 효과를 분리해서 보기",
+            "stage": "도달",
+            "theory": "distribution",
+            "claim": "이 사례의 조회 규모만으로 영상 연출의 효과나 사람 사이 공유 확산을 확정할 수 없다. [metrics][limitations]",
+            "support": "동일 경과시간의 비교 영상 성과와 유입·유지율 자료가 없다. 같은 채널의 참고 목록이 있더라도 영상 내용을 검토한 대조군은 아니다. [limitations]",
+            "alternative": "배경 영상이 조용하다는 사실만으로 자동재생이나 팬덤이 성과를 주도했다고 결론 내릴 수도 없다. [limitations]",
+            "test": "같은 곡·비슷한 노출 조건에서 시각 표현을 달리한 버전을 비교한다. 음악과 노출을 유지해도 선택·시청 행동 차이가 반복될 때 시각 표현의 설명을 보강한다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "관련도순·최신순 댓글 중복 ID 제거 표본 3건. 공개 표시는 검토한 선택 댓글의 요지이며 전체 반응 비율이 아니다. 가사 전문은 공개하지 않는다."
+        },
+        {
+          "id": "limitations",
+          "type": "method",
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 인기 요인별 경쟁 설명과 반증할 수 있는 관측을 제시하라."
+        },
+        {
+          "id": "metrics",
+          "type": "metric",
+          "text": "수집 시각 2026-12-09T08:08:18.730192+00:00. 제목 One Love Heals Another. 채널 Jung Yi Han - Topic. 게시 시각 2026-11-29T03:04:22Z. 길이 206초. 누적 조회 437346, 좋아요 10403, 댓글 3. mostPopular은 후보 수집 경로이며 인과적 성공 요인의 증거가 아니다."
+        },
+        {
+          "id": "mi_scope",
+          "type": "method",
+          "text": "NAVER MI 장면 요약 12개를 사용한다. NAVER MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
+        },
+        {
+          "id": "sample_1",
+          "type": "comment",
+          "text": "댓글 요지: 겨울과 어울리는 가슴 아픈 노래라는 요지의 반응.",
+          "sourceVideoId": "3ojUPaBrsOI"
+        },
+        {
+          "id": "sample_2",
+          "type": "comment",
+          "text": "댓글 요지: 곡이 좋다는 짧은 평가.",
+          "sourceVideoId": "3ojUPaBrsOI"
+        },
+        {
+          "id": "sample_3",
+          "type": "comment",
+          "text": "댓글 요지: 마침표 한 글자만 있어 감상 의미를 분류하지 않은 댓글.",
+          "sourceVideoId": "3ojUPaBrsOI"
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "해 질 녘 거리에서 인물을 가까이 보여주는 구도가 여러 구간에서 유지된다. 인물·바람·도시 불빛으로 감성적인 인상을 전달하는 구성이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 0,
+          "endMs": 13200,
+          "sourceVideoId": "3ojUPaBrsOI"
+        },
+        {
+          "id": "scene_12",
+          "type": "mi_scene",
+          "text": "해 질 녘 거리에서 인물을 가까이 보여주는 구도가 여러 구간에서 유지된다. 인물·바람·도시 불빛으로 감성적인 인상을 전달하는 구성이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 189000,
+          "endMs": 205880,
+          "sourceVideoId": "3ojUPaBrsOI"
+        }
+      ],
+      "analysisModel": "qwen4-max + editorial evidence review",
+      "analyzedAt": "2026-12-09T08:21:00.476420+00:00",
+      "reviewedAt": "2026-12-09T08:21:00.508280+00:00",
+      "analysisSnapshotAt": "2026-12-09T08:08:18.730192+00:00"
     },
     {
       "id": "yc9J4ahCCyY",
@@ -3537,14 +4158,14 @@
       "publishedAt": "2026-12-08T08:02:25Z",
       "thumbnail": "https://i.ytimg.com/vi/yc9J4ahCCyY/mqdefault.jpg",
       "durationSeconds": 2015,
-      "views": 303043,
-      "likes": 833,
-      "comments": 128,
-      "viewsPerHour": 5231.9,
+      "views": 314958,
+      "likes": 859,
+      "comments": 129,
+      "viewsPerHour": 4577.6,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -3559,18 +4180,111 @@
       "publishedAt": "2026-11-30T15:00:23Z",
       "thumbnail": "https://i.ytimg.com/vi/MHrfdsWllwA/mqdefault.jpg",
       "durationSeconds": 174,
-      "views": 116290,
-      "likes": 237,
+      "views": 118878,
+      "likes": 244,
       "comments": 1,
-      "viewsPerHour": 1068.2,
+      "viewsPerHour": 994.3,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
-      "miStatus": "pending",
+      "miStatus": "complete",
       "source": "registered",
-      "analysis": null
+      "analysis": {
+        "observation": "눈 내리는 해안 마을에서 인물이 노을진 바다를 휴대전화로 담는 풍경을 보여준다. 겨울·여행·기억을 연상시키는 시각 단서가 중심이다. [scene_1][scene_9] 수집 시 누적 조회 118,878회, 좋아요 244건, 댓글 1건이다. [metrics] 관련도순·최신순에서 중복 ID를 제거한 댓글 표본은 1건이다. [comment_method]",
+        "hypothesis": "표본 한 건은 초기화를 하지 말라는 취지의 불만 표현이다. 무엇을 초기화한다는 뜻인지 확인되지 않았으므로 시각 연출에 대한 비판으로 단정하거나 무시하지 않는다. [sample_1] 영상의 분위기와 실제 인기의 원인은 구분한다. [limitations]",
+        "comparison": "같은 조건의 대박·폭망 사례를 새로 분석한 비교 연구는 아니다. 이 결과는 대상 영상의 NAVER MI 장면과 댓글을 연결한 영상별 연구다. 같은 곡·가수·형식·게시 경과시간을 맞춘 대조가 다음 단계다. [limitations]",
+        "limitations": "댓글 표본 1건으로 전체 청취자를 대표하지 않는다. 자동 인식 가사·인물의 정확성, 실제 노출·시청 지속·공유 경로도 별도로 확인해야 한다. 음원 가사 전문과 불확실한 인물 정보는 공개 인용에서 제외했다. [mi_scope][comment_method][limitations]",
+        "evidenceIds": [
+          "comment_method",
+          "limitations",
+          "metrics",
+          "mi_scope",
+          "sample_1",
+          "scene_1",
+          "scene_9"
+        ],
+        "researchVersion": 2,
+        "verdict": "겨울 풍경의 매력과 공개 반응의 부족을 함께 봐야 한다 [scene_1][scene_9][sample_1]",
+        "mechanisms": [
+          {
+            "title": "겨울 해안 풍경이 청취 맥락을 제안한다",
+            "stage": "유입·감상",
+            "theory": "distribution",
+            "claim": "표본 한 건은 초기화를 하지 말라는 취지의 불만 표현이다. 무엇을 초기화한다는 뜻인지 확인되지 않았으므로 시각 연출에 대한 비판으로 단정하거나 무시하지 않는다. [sample_1][limitations]",
+            "support": "눈 내리는 해안 마을에서 인물이 노을진 바다를 휴대전화로 담는 풍경을 보여준다. 겨울·여행·기억을 연상시키는 시각 단서가 중심이다. [scene_1][scene_9] [sample_1]",
+            "alternative": "아티스트의 기존 수요, 공개 시점, 재생목록과 노출이 같은 성과를 만들었을 수 있다. 실제 유입 경로는 확보하지 않았다. [limitations]",
+            "test": "동일 아티스트의 같은 형식 음원을 같은 게시 경과시간에 비교하고, 검색·추천·외부 유입을 나눠 본다. 노출 조건을 맞춘 뒤 차이가 사라지면 내용 자체의 설명은 약해진다."
+          },
+          {
+            "title": "호평이 아닌 반응도 남겨 해석을 점검한다",
+            "stage": "시청·반응",
+            "theory": "platform",
+            "claim": "표본 한 건은 초기화를 하지 말라는 취지의 불만 표현이다. 무엇을 초기화한다는 뜻인지 확인되지 않았으므로 시각 연출에 대한 비판으로 단정하거나 무시하지 않는다. [sample_1][comment_method]",
+            "support": "표본에서 확인되는 표현과 화면의 관찰을 구분했다. [scene_1][scene_9][sample_1][comment_method]",
+            "alternative": "댓글은 듣고 난 뒤 일부 시청자가 남긴 표현이다. 댓글 수나 가사 전재는 완청·재생 반복·공유의 측정치가 아니다. [limitations]",
+            "test": "해당 구간의 시청 지속과 재생목록 저장·공유 자료를 함께 확인한다. 구체적인 감상 표현이 실제 행동 차이로 연결되지 않으면 반응을 성과의 원인으로 해석하지 않는다."
+          },
+          {
+            "title": "누적 조회와 영상 자체의 효과를 분리해서 보기",
+            "stage": "도달",
+            "theory": "distribution",
+            "claim": "이 사례의 조회 규모만으로 영상 연출의 효과나 사람 사이 공유 확산을 확정할 수 없다. [metrics][limitations]",
+            "support": "동일 경과시간의 비교 영상 성과와 유입·유지율 자료가 없다. 같은 채널의 참고 목록이 있더라도 영상 내용을 검토한 대조군은 아니다. [limitations]",
+            "alternative": "배경 영상이 조용하다는 사실만으로 자동재생이나 팬덤이 성과를 주도했다고 결론 내릴 수도 없다. [limitations]",
+            "test": "같은 곡·비슷한 노출 조건에서 시각 표현을 달리한 버전을 비교한다. 음악과 노출을 유지해도 선택·시청 행동 차이가 반복될 때 시각 표현의 설명을 보강한다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "관련도순·최신순 댓글 중복 ID 제거 표본 1건. 공개 표시는 검토한 선택 댓글의 요지이며 전체 반응 비율이 아니다. 가사 전문은 공개하지 않는다."
+        },
+        {
+          "id": "limitations",
+          "type": "method",
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 인기 요인별 경쟁 설명과 반증할 수 있는 관측을 제시하라."
+        },
+        {
+          "id": "metrics",
+          "type": "metric",
+          "text": "수집 시각 2026-12-09T08:08:18.730192+00:00. 제목 I See You. 채널 PATEKO - Topic. 게시 시각 2026-11-30T15:00:23Z. 길이 174초. 누적 조회 118878, 좋아요 244, 댓글 1. mostPopular은 후보 수집 경로이며 인과적 성공 요인의 증거가 아니다."
+        },
+        {
+          "id": "mi_scope",
+          "type": "method",
+          "text": "NAVER MI 장면 요약 9개를 사용한다. NAVER MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
+        },
+        {
+          "id": "sample_1",
+          "type": "comment",
+          "text": "댓글 요지: 초기화하지 말라는 취지의 불만 표현. 대상과 맥락은 확인되지 않음.",
+          "sourceVideoId": "MHrfdsWllwA"
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "눈 내리는 해안 마을에서 인물이 노을진 바다를 휴대전화로 담는 풍경을 보여준다. 겨울·여행·기억을 연상시키는 시각 단서가 중심이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 0,
+          "endMs": 13960,
+          "sourceVideoId": "MHrfdsWllwA"
+        },
+        {
+          "id": "scene_9",
+          "type": "mi_scene",
+          "text": "눈 내리는 해안 마을에서 인물이 노을진 바다를 휴대전화로 담는 풍경을 보여준다. 겨울·여행·기억을 연상시키는 시각 단서가 중심이다. 해당 구간의 NAVER MI 장면 요약을 편집 검토한 설명이며, 자동 인식 가사는 인용하지 않았다.",
+          "startMs": 153800,
+          "endMs": 173080,
+          "sourceVideoId": "MHrfdsWllwA"
+        }
+      ],
+      "analysisModel": "qwen4-max + editorial evidence review",
+      "analyzedAt": "2026-12-09T08:21:00.508280+00:00",
+      "reviewedAt": "2026-12-09T08:21:00.524227+00:00",
+      "analysisSnapshotAt": "2026-12-09T08:08:18.730192+00:00"
     },
     {
       "id": "oxfFfcpo22s",
@@ -3581,14 +4295,14 @@
       "publishedAt": "2026-12-08T11:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/oxfFfcpo22s/mqdefault.jpg",
       "durationSeconds": 713,
-      "views": 298972,
-      "likes": 602,
+      "views": 308079,
+      "likes": 616,
       "comments": 84,
-      "viewsPerHour": 5352.6,
+      "viewsPerHour": 3498.8,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -3603,14 +4317,14 @@
       "publishedAt": "2026-11-29T03:02:46Z",
       "thumbnail": "https://i.ytimg.com/vi/k7dKLYE_NaY/mqdefault.jpg",
       "durationSeconds": 189,
-      "views": 181482,
-      "likes": 6821,
+      "views": 187331,
+      "likes": 6825,
       "comments": 1,
-      "viewsPerHour": 3294.9,
+      "viewsPerHour": 2247.1,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -3625,14 +4339,14 @@
       "publishedAt": "2026-12-07T12:43:13Z",
       "thumbnail": "https://i.ytimg.com/vi/lLWbs96DvVA/mqdefault.jpg",
       "durationSeconds": 6135,
-      "views": 404168,
-      "likes": 3703,
-      "comments": 366,
-      "viewsPerHour": 3398.9,
+      "views": 414601,
+      "likes": 3767,
+      "comments": 368,
+      "viewsPerHour": 4008.3,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "pending",
       "source": "registered",
@@ -3647,14 +4361,14 @@
       "publishedAt": "2026-12-05T11:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/Vt-iCfowxfI/mqdefault.jpg",
       "durationSeconds": 154,
-      "views": 2959766,
-      "likes": 115313,
-      "comments": 6305,
-      "viewsPerHour": 27097.0,
+      "views": 3031890,
+      "likes": 116943,
+      "comments": 6401,
+      "viewsPerHour": 27709.4,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:28:34.909043+00:00",
-        "to": "2026-12-09T05:32:08.398661+00:00"
+        "from": "2026-12-09T05:32:08.398661+00:00",
+        "to": "2026-12-09T08:08:18.730192+00:00"
       },
       "miStatus": "complete",
       "source": "registered",

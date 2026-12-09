@@ -89,7 +89,16 @@ function renderSynthesis(){
  const why=synthesis.comparisonPurpose;const boxes=node('div','comparison-purpose');for(const kind of ['high','low']){const box=node('article',kind);box.append(node('b',null,why[kind+'Title']),node('p',null,why[kind+'Text']));boxes.append(box);}content.append(fold('왜 대박·폭망 사례를 함께 비교하나요?',boxes,node('p','purpose-limit',why.limit)));
  section.hidden=false;
 }
-function renderResearch(){const container=$('research-cards');container.replaceChildren();for(const v of board.videos.filter(v=>v.comparisonStudy)){const c=v.comparisonStudy;const view=c.presentation||presentation[v.id];const card=node('article','research-card');const head=node('div','research-card-top');head.append(node('h3',null,view?.name||movieTitle(v.title)),node('span','pill','3편 비교'));card.append(head,filmstrip(c),node('h4','card-conclusion',view?.headline||c.headline),node('p','card-brief',view?.brief||c.takeaway));const bottom=node('div','research-card-bottom');bottom.append(node('span','card-hint','NAVER MI 장면 + 공개 지표'));const button=node('button','secondary','비교 보기 ↗');button.setAttribute('aria-label',`${view?.name||v.title} 비교 결과 보기`);button.addEventListener('click',()=>details(v));bottom.append(button);card.append(bottom);container.append(card);}}
+function renderResearch(){
+ const container=$('research-cards');container.replaceChildren();
+ for(const v of board.videos.filter(v=>v.comparisonStudy||(v.miStatus==='complete'&&v.analysis&&v.reviewedAt)).sort((a,b)=>Number(!!b.comparisonStudy)-Number(!!a.comparisonStudy))){
+  const c=v.comparisonStudy;const view=c?.presentation||presentation[v.id];const card=node('article','research-card');const head=node('div','research-card-top');
+  head.append(node('h3',null,view?.name||movieTitle(v.title)),node('span','pill',c?'3편 비교':'영상별 분석'));card.append(head);
+  if(c)card.append(filmstrip(c),node('h4','card-conclusion',view?.headline||c.headline),node('p','card-brief',view?.brief||c.takeaway));
+  else{const top=node('div','analysis-case-top');top.append(videoThumb({id:v.id,title:v.title,duration:v.durationSeconds}),node('p','card-brief',v.channel));card.append(top,node('p','analysis-case-verdict',(v.analysis.verdict||v.analysis.hypothesis).replace(/\[[A-Za-z0-9_-]+\]/g,'')));}
+  const bottom=node('div','research-card-bottom');bottom.append(node('span','card-hint','NAVER MI 장면 + 댓글 근거'));const button=node('button','secondary research-action',c?'비교 보기 ':'분석 보기 ');const arrow=node('span','button-arrow','↗');arrow.setAttribute('aria-hidden','true');button.append(arrow);button.setAttribute('aria-label',`${view?.name||v.title} ${c?'비교 결과':'분석 결과'} 보기`);button.addEventListener('click',()=>details(v));bottom.append(button);card.append(bottom);container.append(card);
+ }
+}
 function details(video){
   $('detail-title').textContent=video.title;$('detail-channel').textContent=video.channel;
   const body=$('detail-body');body.replaceChildren();
@@ -159,7 +168,7 @@ function render(){
 async function load(){
   $('refresh').disabled=true;
   try{const stamp=Date.now();const [response,summaryResponse,scenesResponse]=await Promise.all([fetch(`./data/board.json?t=${stamp}`,{cache:'no-store'}),fetch(`./data/synthesis.json?t=${stamp}`,{cache:'no-store'}).catch(()=>null),fetch(`./data/scene-comparisons.json?t=${stamp}`,{cache:'no-store'}).catch(()=>null)]);if(!response.ok)throw new Error('fetch');const data=await response.json();synthesis=summaryResponse?.ok?await summaryResponse.json().catch(()=>null):null;sceneComparisons=scenesResponse?.ok?await scenesResponse.json().catch(()=>null):null;if(data.schemaVersion!==1||!Array.isArray(data.videos))throw new Error('schema');board=data;
-    $('total').textContent=board.videos.length;$('measured').textContent=board.videos.filter(v=>v.growthStatus==='measured').length;$('analyzed').textContent=board.videos.filter(v=>v.miStatus==='complete').length;$('study-count').textContent=board.videos.filter(v=>v.comparisonStudy).length;$('region').textContent=board.region;
+    $('total').textContent=board.videos.length;$('measured').textContent=board.videos.filter(v=>v.growthStatus==='measured').length;$('analyzed').textContent=board.videos.filter(v=>v.miStatus==='complete').length;$('study-count').textContent=board.videos.filter(v=>v.comparisonStudy||(v.miStatus==='complete'&&v.reviewedAt)).length;$('region').textContent=board.region;
     $('updated').textContent=`${date(board.collectedAt)} KST · ${board.source}`;
     const stale=Date.now()-new Date(board.collectedAt).getTime()>86400000;
     $('notice').textContent=stale?'마지막 수집 후 24시간이 지났습니다. 현재 실시간 순위와 다를 수 있습니다.': (board.source==='YouTube Data API · mostPopular'?'한국 지역 인기 차트에서 수집한 후보입니다. ':'등록한 후보 영상의 공개 지표입니다. ')+'3분 이하 필터는 길이 기준이며 Shorts 여부를 확정하지 않습니다. 증가 속도는 실제 관측 간격의 평균입니다.';

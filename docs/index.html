@@ -6,8 +6,8 @@
   <meta name="description" content="Whoa — YouTube 트렌드를 발견하고 확산의 근거를 분석하는 웹보드">
   <title>Whoa — YouTube Trend Intelligence</title>
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css?v=20261209-type4">
-  <script src="./app.js?v=20261209-type4" defer></script>
+  <link rel="stylesheet" href="./style.css?v=20261209-research12">
+  <script src="./app.js?v=20261209-research12" defer></script>
 </head>
 <body>
   <header class="header"><div class="brand-lockup"><a class="sbs-brand" href="https://www.sbs.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="SBS 홈페이지"><img src="./assets/sbs-logo.svg" alt="SBS" width="74" height="35"></a><span class="brand-divider" aria-hidden="true"></span><a class="logo" href="./">Whoa<span>!</span></a></div><span class="product">YOUTUBE TREND INTELLIGENCE</span><a class="repo" href="https://github.com/Nasser-Lim/whoa" target="_blank" rel="noopener noreferrer">GitHub ↗</a></header>
@@ -24,7 +24,7 @@
       <div class="section-heading"><h2 id="synthesis-title">5편의 관심 포인트, 한눈에</h2></div>
       <div id="synthesis-content"></div>
     </section>
-    <section class="research-overview" aria-labelledby="research-title"><div class="section-heading"><h2 id="research-title">영상 비교 리서치 <span class="count" id="study-count">—</span></h2><span class="section-hint">조회수와 반응을 함께 비교</span></div><div id="research-cards"></div></section>
+    <section class="research-overview" aria-labelledby="research-title"><div class="section-heading"><h2 id="research-title">영상 리서치 <span class="count" id="study-count">—</span></h2><span class="section-hint">장면·반응·인기 요인</span></div><div id="research-cards"></div></section>
     <details id="candidate-section" class="candidate-section" open><summary>전체 후보 영상 <span class="summary-hint">목록 펼치기</span></summary><section class="board"><div class="section-heading"><div><p class="eyebrow">DISCOVERY BOARD</p><h2>YouTube 후보 영상</h2></div><p id="updated" class="updated">데이터를 읽고 있습니다.</p></div>
       <div class="toolbar"><label class="search"><span>⌕</span><input id="query" type="search" placeholder="영상 제목 또는 채널 검색" aria-label="영상 제목 또는 채널 검색"></label><label><span class="sr-only">영상 길이</span><select id="length"><option value="all">모든 길이</option><option value="short">3분 이하</option><option value="long">3분 초과</option></select></label><label><span class="sr-only">정렬</span><select id="sort"><option value="analysis">분석 완료 먼저</option><option value="rank">수집 순서</option><option value="views">누적 조회수</option><option value="growth">최근 조회 증가</option><option value="new">최신 게시순</option></select></label><button id="refresh" class="secondary">결과 새로고침 ↻</button></div>
       <p id="notice" class="notice">첫 수집에서는 누적 조회수만 확인할 수 있습니다. 증가 속도는 15분 이상 간격의 관측이 필요합니다.</p>
