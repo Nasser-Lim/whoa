@@ -100,6 +100,7 @@ function renderResearch(){
  }
 }
 function details(video){
+  $('detail').querySelector('.dialog-top .eyebrow').textContent=video.comparisonStudy?'비교 리서치':'영상별 리서치';
   $('detail-title').textContent=video.title;$('detail-channel').textContent=video.channel;
   const body=$('detail-body');body.replaceChildren();
   if(video.comparisonStudy)body.append(comparePanel(video));
