@@ -28,8 +28,10 @@ def api_key():
     return value
 
 
-def fetch(key, **params):
-    url = "https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode(params)
+def fetch(key, resource="videos", **params):
+    if resource not in {"videos", "channels", "playlistItems", "commentThreads"}:
+        raise ValueError("Unsupported YouTube resource")
+    url = "https://www.googleapis.com/youtube/v3/" + resource + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"X-Goog-Api-Key": key})
     try:
         with urllib.request.urlopen(req, timeout=30) as response:
@@ -73,6 +75,9 @@ def collect(region="KR", count=24, ids=None):
     stamp = now.isoformat()
     private = ROOT / ".private"
     private.mkdir(exist_ok=True)
+    dest = ROOT / "docs" / "data" / "board.json"
+    previous_board = json.loads(dest.read_text(encoding="utf-8")) if dest.exists() else {}
+    old_videos = {v["id"]: v for v in previous_board.get("videos", [])}
     rows = []
     with sqlite3.connect(private / "metrics.sqlite") as db:
         db.execute("CREATE TABLE IF NOT EXISTS snapshots (video_id TEXT, at TEXT, views INTEGER, PRIMARY KEY(video_id, at))")
@@ -92,24 +97,35 @@ def collect(region="KR", count=24, ids=None):
             thumbnail = (thumbs.get("medium") or thumbs.get("default") or {}).get("url", "")
             if not thumbnail.startswith("https://i.ytimg.com/"):
                 thumbnail = ""
-            rows.append({
+            row = {
                 "id": vid, "rank": rank, "title": snippet["title"],
-                "channel": snippet["channelTitle"], "publishedAt": snippet["publishedAt"],
+                "channel": snippet["channelTitle"], "channelId": snippet["channelId"], "publishedAt": snippet["publishedAt"],
                 "thumbnail": thumbnail, "durationSeconds": duration_seconds(video.get("contentDetails", {}).get("duration", "")),
                 "views": views, "likes": int(stats["likeCount"]) if "likeCount" in stats else None,
                 "comments": int(stats["commentCount"]) if "commentCount" in stats else None,
-                "viewsPerHour": vph, "growthStatus": status, "miStatus": "pending",
+                "viewsPerHour": vph, "growthStatus": status,
+                "growthWindow": {"from": previous[0], "to": stamp} if vph is not None else None,
+                "miStatus": "pending",
                 "source": "registered" if ids else "mostPopular", "analysis": None,
-            })
+            }
+            preserve_analysis(row, old_videos.get(vid))
+            rows.append(row)
     output = {"schemaVersion": 1, "name": "Whoa", "region": region, "collectedAt": stamp,
               "source": "registered" if ids else "YouTube Data API · mostPopular",
               "videos": rows}
-    dest = ROOT / "docs" / "data" / "board.json"
     dest.parent.mkdir(parents=True, exist_ok=True)
     temp = dest.with_suffix(".tmp")
     temp.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(dest)
     print(f"Whoa: {len(rows)}개 영상 공개 지표 저장 완료. MI 분석은 대기 상태입니다.")
+
+
+def preserve_analysis(row, old):
+    """A metric refresh must not erase a reviewed report or publish a private draft."""
+    if old and old.get("miStatus") == "complete" and old.get("analysis") and old.get("reviewedAt"):
+        for key in ("miStatus", "analysis", "evidence", "analysisModel", "analyzedAt", "reviewedAt", "analysisSnapshotAt"):
+            if key in old:
+                row[key] = old[key]
 
 
 if __name__ == "__main__":

@@ -6,6 +6,16 @@ const compact = (value) => value == null ? '—' : new Intl.NumberFormat('ko-KR'
 const date = (value) => new Date(value).toLocaleString('ko-KR', {timeZone:'Asia/Seoul',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
 const node = (tag, className, text) => {const el=document.createElement(tag);if(className)el.className=className;if(text!=null)el.textContent=text;return el;};
 const validId = (id) => typeof id === 'string' && /^[a-zA-Z0-9_-]{11}$/.test(id);
+function cited(text){
+  const p=node('p');const pattern=/\[([A-Za-z0-9_-]+)\]/g;let at=0;
+  for(const match of String(text).matchAll(pattern)){
+    p.append(document.createTextNode(text.slice(at,match.index)));
+    const a=node('a','evidence-ref',`[${match[1]}]`);a.href=`#evidence-${match[1]}`;
+    a.addEventListener('click',e=>{e.preventDefault();const target=document.getElementById(`evidence-${match[1]}`);if(target){const panel=target.closest('details');if(panel)panel.open=true;target.scrollIntoView({block:'nearest',behavior:'smooth'});}});
+    p.append(a);at=match.index+match[0].length;
+  }
+  p.append(document.createTextNode(String(text).slice(at)));return p;
+}
 function duration(seconds) {if(seconds==null)return '';const h=Math.floor(seconds/3600);const m=Math.floor(seconds%3600/60);const s=String(seconds%60).padStart(2,'0');return h?`${h}:${String(m).padStart(2,'0')}:${s}`:`${m}:${s}`;}
 function external(id,text){const a=node('a','external',text);a.href=`https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;a.target='_blank';a.rel='noopener noreferrer';return a;}
 function details(video){
@@ -16,7 +26,23 @@ function details(video){
   body.append(node('div','callout',video.growthStatus==='measured'?`관측 구간의 시간당 조회 증가: ${number(video.viewsPerHour)}회. 인기 원인은 영상 분석 및 비교 검증이 필요합니다.`:'증가 속도는 아직 계산하지 않았습니다. 누적 조회수만으로 현재 급상승을 확정하지 않습니다.'));
   body.append(node('h3',null,'왜 화제가 되었을까?'));
   if(video.miStatus==='complete' && video.analysis){
-    for(const [label,key] of [['영상 관찰','observation'],['인기 요인 가설','hypothesis'],['비교 근거','comparison'],['아직 모르는 것','limitations']]){body.append(node('h3',null,label),node('p',null,video.analysis[key] || '추가 검토가 필요합니다.'));}
+    body.append(node('p','analysis-provenance',`MI 장면 분석 · ${video.analysisModel || 'Qwen'} · 분석 기준 ${date(video.analysisSnapshotAt || video.analyzedAt)} KST`));
+    for(const [label,key] of [['영상 관찰','observation'],['인기 요인 가설·적용 실험','hypothesis'],['비교 근거','comparison'],['아직 모르는 것','limitations']]){body.append(node('h3',null,label),cited(video.analysis[key] || '추가 검토가 필요합니다.'));}
+    if(Array.isArray(video.evidence)&&video.evidence.length){
+      const panel=node('details','evidence-panel');panel.append(node('summary',null,`분석 근거 ${video.evidence.length}개 펼쳐보기`),node('p','analysis-provenance','MI 장면 요약은 자동 인식 결과입니다. 인물명·자막 등에 오류가 있을 수 있으므로 원본과 함께 확인하세요. 댓글은 표본이며 전체 시청자의 반응을 대표하지 않습니다.'));
+      const labels={mi_scene:'MI 장면',metric:'관측 지표',comment:'댓글 표본',method:'분석 범위',comparison_metadata:'참고 영상'};
+      for(const item of video.evidence){
+        if(!/^[A-Za-z0-9_-]+$/.test(item.id))continue;
+        const entry=node('article','evidence-entry');entry.id=`evidence-${item.id}`;entry.append(node('b',null,`${labels[item.type]||'근거'} · ${item.id}`),node('p',null,item.text));
+        if(validId(item.sourceVideoId)){
+          const a=external(item.sourceVideoId,item.type==='mi_scene'?`장면 확인 ${duration(Math.floor(item.startMs/1000))} ↗`:'YouTube 원문 확인 ↗');
+          if(item.type==='mi_scene'&&Number.isFinite(item.startMs))a.href+=`&t=${Math.floor(item.startMs/1000)}`;
+          entry.append(a);
+        }
+        panel.append(entry);
+      }
+      body.append(panel);
+    }
   }else{
     body.append(node('p',null,'MI 영상 분석 대기 중입니다. 분석이 완료되면 장면·대사 근거와 인기 요인 가설을 이곳에서 확인할 수 있습니다.'));
     body.append(node('h3',null,'분석할 내용'));
@@ -30,7 +56,7 @@ function render(){
   const q=$('query').value.trim().toLocaleLowerCase();const length=$('length').value;
   const videos=board.videos.filter(v=>validId(v.id)&&`${v.title} ${v.channel}`.toLocaleLowerCase().includes(q)&&(length==='all'||(v.durationSeconds!=null&&(length==='short'?v.durationSeconds<=180:v.durationSeconds>180))));
   const sort=$('sort').value;
-  videos.sort((a,b)=>sort==='growth'?(b.viewsPerHour??-1)-(a.viewsPerHour??-1):sort==='views'?(b.views??-1)-(a.views??-1):sort==='new'?new Date(b.publishedAt)-new Date(a.publishedAt):a.rank-b.rank);
+  videos.sort((a,b)=>sort==='analysis'?(Number(b.miStatus==='complete')-Number(a.miStatus==='complete')||a.rank-b.rank):sort==='growth'?(b.viewsPerHour??-1)-(a.viewsPerHour??-1):sort==='views'?(b.views??-1)-(a.views??-1):sort==='new'?new Date(b.publishedAt)-new Date(a.publishedAt):a.rank-b.rank);
   const list=$('videos');list.replaceChildren();
   if(!videos.length){list.append(node('p','empty','조건에 맞는 영상이 없습니다. 검색어나 길이 조건을 바꿔보세요.'));return;}
   for(const v of videos){

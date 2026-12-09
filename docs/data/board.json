@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Whoa",
   "region": "KR",
-  "collectedAt": "2026-12-09T01:02:29.279793+00:00",
+  "collectedAt": "2026-12-09T01:28:34.909043+00:00",
   "source": "YouTube Data API · mostPopular",
   "videos": [
     {
@@ -10,14 +10,19 @@
       "rank": 1,
       "title": "Pastel",
       "channel": "LEE MU JIN - Topic",
+      "channelId": "UC9oI67iPQVLVshSxQE-xsyg",
       "publishedAt": "2026-12-08T09:04:51Z",
       "thumbnail": "https://i.ytimg.com/vi/o_iqqiJFSyY/mqdefault.jpg",
       "durationSeconds": 199,
-      "views": 61809,
-      "likes": 839,
+      "views": 69488,
+      "likes": 855,
       "comments": 39,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 17657.1,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -27,14 +32,19 @@
       "rank": 2,
       "title": "와.. 이건 진짜 소름 돋았습니다... ≪어벤져스: 둠스데이≫ 새로운 예고편 클립 분석 & 떡밥 총정리",
       "channel": "무비띵크_Movie Think",
+      "channelId": "UCKBzr20577Xcn0LJoRVES_A",
       "publishedAt": "2026-12-06T08:27:00Z",
       "thumbnail": "https://i.ytimg.com/vi/Tu6vheGR9e4/mqdefault.jpg",
       "durationSeconds": 914,
-      "views": 1605506,
-      "likes": 9660,
+      "views": 1606483,
+      "likes": 9661,
       "comments": 990,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 2246.5,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -44,14 +54,19 @@
       "rank": 3,
       "title": "미드가 페이커에서 김민교가 된 톰 감독님｜SLL EP.01",
       "channel": "튜브김민교",
+      "channelId": "UCBA9XaL5wCdHnC5EmEzwrqw",
       "publishedAt": "2026-12-08T07:48:56Z",
       "thumbnail": "https://i.ytimg.com/vi/VKgM3TR0bds/mqdefault.jpg",
       "durationSeconds": 2046,
-      "views": 653015,
-      "likes": 2400,
-      "comments": 621,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "views": 664503,
+      "likes": 2425,
+      "comments": 623,
+      "viewsPerHour": 26415.4,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -61,14 +76,19 @@
       "rank": 4,
       "title": "Deep White",
       "channel": "Jin Young - Topic",
+      "channelId": "UCLMGDesXgJirBnCFqEhwtkw",
       "publishedAt": "2026-12-07T09:03:49Z",
       "thumbnail": "https://i.ytimg.com/vi/-phHkuvt2N4/mqdefault.jpg",
       "durationSeconds": 209,
-      "views": 43326,
+      "views": 44182,
       "likes": 662,
       "comments": 0,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 1968.3,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -78,31 +98,242 @@
       "rank": 5,
       "title": "[스파이더맨: 비욘드 더 유니버스] 티저 예고편",
       "channel": "소니픽쳐스코리아",
+      "channelId": "UCY2wHBgv2W30w6lqoLxq99g",
       "publishedAt": "2026-12-07T08:30:59Z",
       "thumbnail": "https://i.ytimg.com/vi/ZW6yxa1uVLw/mqdefault.jpg",
       "durationSeconds": 165,
-      "views": 709362,
-      "likes": 10480,
+      "views": 711409,
+      "likes": 10484,
       "comments": 1185,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
-      "miStatus": "pending",
+      "viewsPerHour": 4706.9,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
+      "miStatus": "complete",
       "source": "mostPopular",
-      "analysis": null
+      "analysis": {
+        "observation": "소니픽쳐스코리아의 공식 티저는 수집 시점 누적 조회 711,409회, 좋아요 10,484건, 댓글 1,185건을 기록했다 [metrics]. 약 26분 관측 구간의 시간당 조회 증가 환산값은 약 4,707회로, 하루 전체 추세를 뜻하지 않는다 [growth]. MI는 가족의 과거와 감정으로 시작해 위기와 화려한 액션으로 전환되는 구성을 포착했다. 끝부분의 인물명·개봉 자막 등 자동 인식의 세부 정확도는 원본 확인이 필요하다 [scene_1][scene_2][scene_8][scene_10][mi_scope]. 인용한 댓글에서는 속편을 오래 기다렸다는 기대와 이전 작품에 대한 애정이 확인된다 [comment_relevance_2][comment_relevance_3][comment_relevance_4].",
+        "hypothesis": "오랫동안 기다린 속편이라는 기대감이 영상에 관심을 갖게 한 요인일 수 있다. 다만 댓글 표본만으로 팬덤과 편집 중 어느 쪽의 기여가 더 큰지는 판단할 수 없다 [comment_relevance_4][comment_time_1][limitations]. 가족의 감정에서 위기와 액션으로 이어지는 구성도 다음 전개에 대한 궁금증을 만들었을 가능성이 있지만, 실제 시청 유지 효과는 미확인이다 [scene_1][scene_8]. 광고·외부 이슈·추천 노출도 대안 설명이다 [limitations]. SBS 적용 실험: 동일 프로그램·길이·제목·썸네일을 유지하고 감정 중심 도입과 결과 선공개 도입을 비교한다. 가능하면 무작위로 나눈 시청자에게 노출하고 초반 유지율·완주율을 보며, 단순히 두 영상을 동시에 올리는 방식은 통제 실험으로 해석하지 않는다.",
+        "comparison": "같은 채널의 최근 60~300초 영상 중 참고 메타데이터 3건을 수집했다 [comparison_1][comparison_2][comparison_3]. 같은 제목의 다른 영상 ID도 포함되어 있어 별도 편집본인지 중복 업로드인지 먼저 확인해야 한다 [comparison_2]. 다른 작품과는 팬덤·게시 경과시간·마케팅 조건이 달라 누적 조회수만으로 편집 효과를 비교할 수 없다. 영상 내용이나 동일 경과시간 성과를 비교한 대조군은 아직 확보하지 못했다.",
+        "limitations": "시청 유지율, 공유·저장 수, 광고 집행 내역, 추천 알고리즘 유입 비율, 외부 링크 트래픽, 팬덤 규모 사전 데이터가 모두 미확보 상태이므로 인과적 성공 요인을 확정할 수 없다 [limitations]. 댓글은 relevance/time 각 최대 4개씩 총 8개만 인용되었으며 전체 1,185건의 반응 분포를 대표하지 않는다 [comment_method]. MI 장면 요약은 인물명·자막 인식 오류 가능성이 있고 900자 제한으로 일부 내용이 생략되었으므로 플롯 해석에 불확실성이 존재한다 [mi_scope]. 브랜드 인지도·시리즈 기대감·개봉 시기 효과와 영상 편집 자체의 영향을 현 자료만으로는 분리할 수 없으며, 제목·썸네일의 클릭 기여도 역시 실험 없이 판단 불가하다 [limitations].",
+        "evidenceIds": [
+          "metrics",
+          "growth",
+          "scene_1",
+          "scene_2",
+          "scene_5",
+          "scene_8",
+          "scene_10",
+          "comment_relevance_2",
+          "comment_relevance_3",
+          "comment_relevance_4",
+          "comment_time_1",
+          "comment_method",
+          "comparison_1",
+          "comparison_2",
+          "comparison_3",
+          "limitations",
+          "mi_scope"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "metrics",
+          "type": "metric",
+          "text": "수집 시각 2026-12-09T01:28:34.909043+00:00. 제목 [스파이더맨: 비욘드 더 유니버스] 티저 예고편. 채널 소니픽쳐스코리아. 게시 시각 2026-12-07T08:30:59Z. 길이 165초. 누적 조회 711409, 좋아요 10484, 댓글 1185. mostPopular은 후보 수집 경로이며 인과적 성공 요인의 증거가 아니다."
+        },
+        {
+          "id": "growth",
+          "type": "metric",
+          "text": "실제 관측 구간 2026-12-09T01:02:29.279793+00:00 ~ 2026-12-09T01:28:34.909043+00:00에서 시간당 조회 증가 4706.9회. 누적 조회수의 관측 차이로 계산한 구간 평균이며 24시간 추세 또는 실시간 속도는 아니다."
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "따뜻한 분위기의 영상은 마치 오래된 필름을 보는 듯한 효과와 함께 가족의 소중한 순간들을 보여줍니다. 장면은 시작하자마자 'MILES'라는 이름이 적힌 팔찌를 찬 아기의 모습이 클로즈업되며 시작됩니다. 이어지는 장면에서는 한 남성과 여성이 갓 태어난 아기를 소중하게 품에 안고 있는 모습이 나타나며, 화면에는 \"난 네가 나기 전부터 널 사랑했다\"라는 자막이 흐릅니다. 장면이 전환되어 야외에서 한 남성이 어린 소년의 어깨를 잡고 진지하게 대화를 나누는 모습이 보입니다. 이어지는 몽타주 형식의 장면들에서는 아이가 즐겁게 뛰어노는 모습과 함께 \"그 사랑으로 우리 가족이 만들어졌지\"라는 자막이 나타납니다. 햇살이 내리쬐는 야외 계단에서 한 여성이 아이 곁에 앉아 있고, 그 뒤로 한 남성이 서 있는 가족의 평화로운 모습도 포착됩니다. 영상은 점차 인물의 감정에 집중하며, 한 소년의 얼굴이 클로즈업됩니다. 소년의 눈빛에는 무언가 결심한 듯한 표정이 담겨 있으며, 화면에는 \"우리 아버진 그렇게 해주셨거든. 그래서... 네리 다른 삶을 싶었어. 아빠,\"라는 자막이 차례로 나타납니다. 마지막으로 노을이 지는 야외에서 경찰 제복을 입은 한 남성이 소년의 팔을 붙잡으며 무언가 간절하게 말하는 모습과, 소년이 그를 마주 보는 모습이 교차되며 장면이 마무리됩니다.",
+          "startMs": 0,
+          "endMs": 21250,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "scene_2",
+          "type": "mi_scene",
+          "text": "어두운 배경에서 흰색 글씨로 'SONY'라는 로고가 나타나며 장면이 시작됩니다. 이어지는 화면에서는 글자가 흔들리는 효과와 함께 'COLUMBIA a Sony Company'라는 문구가 구름이 가득한 하늘을 배경으로 펼쳐집니다. 장면은 빠르게 전환되며 화려한 색채의 그래픽들이 나타납니다. 'IN ASSOCIATION WITH MARVEL'이라는 텍스트가 강렬한 색감의 배경 위에 표시된 후, 보라색과 주황색이 뒤섞인 화려한 에너지 효과가 화면을 채웁니다. 이어지는 애니메이션 장면에서는 밤의 도시를 배경으로 한 인물의 뒷모습이 보이며, 화면에는 \"그 녀석이 아버지를 구하면 우린 전부...\"라는 자막이 나타납니다. 흑백의 거친 드로잉 스타일로 표현된 장면에서는 한 인물이 도로 위를 달리는 모습이 보입니다. 다시 화려한 색감의 애니메이션으로 전환되어, 마일즈가 고통스러워하거나 혼란스러워하는 표정이 클로즈업됩니다. 화면에는 \"아빠, 왜 이래요?\"라는 대사가 자막으로 표시됩니다. 이후 마일즈가 도시의 빌딩 숲 사이를 누비는 모습과 함께 \"잃을지도 몰라\"라는 자막이 지나갑니다. 장면 후반부에는 보라색 빛을 내뿜으며 날아가는 인물의 모습이 보이고, 이어지는 클로즈업 샷에서는 마일즈의 얼굴이 비춰집니다. 마지막으로 한 인물이 거꾸로 매달린 채 등장하며, 화면 하단에는 \"마일스는 다른 우주에 떨어져\"라는 자막과 함께 \"HE'S IN THE WRONG UNIVERSE\"라는 영어 자막이 동시에 나타나며 장면이 마무리됩니다.",
+          "startMs": 21250,
+          "endMs": 41000,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "scene_3",
+          "type": "mi_scene",
+          "text": "어둡고 붉은 조명이 감도는 실내 공간에서 긴장감 넘치는 장면이 펼쳐집니다. 장면 초반에는 보라색 빛을 내뿜는 기괴한 형상의 인물이 클로즈업되며 등장합니다. 이어지는 화면에서는 한 인물의 눈이 클로즈업되는데, 화면 하단에는 '아빠를 구해야 해'라는 자막이 나타납니다. 장면이 전환되면서 붉은 빛이 가득한 공간 속, 높은 곳에 서 있는 인물의 실루엣이 보입니다. 이때 '너는 여기 있을 수 없어'라는 음성이 들려옵니다. 이어지는 풀 샷에서는 어두운 실내 중앙에 보라색 빛을 내는 인물이 서 있고, 그 주변으로 스피커와 가구들이 배치된 모습이 보입니다. 이후 한 남성이 팔을 뻗으며 등장하고, 화면은 날카로운 발톱이 달린 기계 장치를 착용한 손을 클로즈업합니다. 갑자기 화면이 노이즈가 섞인 듯한 효과와 함께 한 인물의 얼굴을 비추는데, 당황한 표정의 인물 위로 '넌 누구야?'라는 자막이 표시됩니다. 마지막으로 카메라가 인물의 눈을 아주 가까이서 비추며, 눈동자에 비친 다른 인물의 모습이 담긴 채 장면이 마무리됩니다.",
+          "startMs": 41000,
+          "endMs": 51875,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "scene_4",
+          "type": "mi_scene",
+          "text": "어두운 밤, 화려한 보라색과 붉은색 조명이 감도는 실내 공간에서 마일스 모랄레스가 등장합니다. 화면은 마일스 모랄레스의 얼굴을 클로즈업하며 시작되는데, 그는 보라색 별 모양의 문양이 새겨진 의상을 입고 있으며 손에는 보라색 빛을 내뿜는 기계 장치를 들고 있습니다. 마일스 모랄레스는 누군가를 향해 \"넌 누구야?\"라고 묻더니, 이내 자신을 \"난 마일스 모랄레스야\"라고 소개합니다. 상대방의 반응에 당황한 듯 보이던 마일스 모랄레스는 자신의 이름 발음에 대해 \"‘모랄레스’ 발음이 틀렸잖아. ‘모를레스’지. 나 스페인어 B 받았거든. ㄹ러레져야. ‘모를레스’, ‘모를레스’?\"라며 억울한 듯 설명을 이어갑니다. 장면이 진행됨에 따라 마일스 모랄레스의 표정은 더욱 복잡해지며, 그는 혼란스러운 눈빛으로 \"왜 나랑 같이 생겼어? 넌 왜 악당이야?\"라고 질문하며 눈앞의 상황에 대해 의구심을 드러냅니다.",
+          "startMs": 51875,
+          "endMs": 66209,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "scene_5",
+          "type": "mi_scene",
+          "text": "어두운 실내 공간에서 붉은 조명이 감도는 가운데 긴장감 넘치는 상황이 펼쳐집니다. 장면 초반에는 털 칼라가 달린 코트를 입은 남성의 얼굴이 클로즈업되며, 화면에는 '샌드맨 주제에 말이 많네'라는 자막이 나타납니다. 이어지는 장면에서는 보라색 빛을 내뿜는 기계 장치와 푸른 전류가 흐르는 쇠사슬이 클로즈업되어 보여지며, 누군가 \"그래?\"라고 묻습니다. 중반부에는 쇠사슬에 묶인 채 공중에 매달려 있는 한 소년의 모습이 보입니다. 소년은 고통스러운 표정으로 \"내 입이 아니라... 손 봤지\"라고 말하며 힘겨워합니다. 이때 소년의 양손에서는 강렬한 푸른 빛의 전류가 뿜어져 나옵니다. 장면 후반부로 갈수록 카메라는 풀 샷으로 전환되어 전체적인 상황을 비춥니다. 붉은 조명이 가득한 방 안에서 소년은 쇠사슬에 묶인 채 공중에 떠 있고, 그 주변으로 소년의 몸에서 뿜어져 나온 강력한 푸른 번개 에너지가 사방으로 휘몰아칩니다. 소년의 옆에는 코트를 입은 남성과 다른 인물이 서서 이 광경을 지켜보고 있습니다. 마지막에는 화면 중앙에 '2027년 6월'이라는 커다란 자막이 나타나며 장면이 마무리됩니다.",
+          "startMs": 66209,
+          "endMs": 80084,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "scene_6",
+          "type": "mi_scene",
+          "text": "구름이 가득한 보랏빛 하늘을 배경으로 한 장면이 펼쳐집니다. 초반에는 높은 곳에 설치된 구조물과 그 위를 지나는 로프, 그리고 하늘로 뻗어 나가는 듯한 구도가 로우 앵글로 비춰지며, 화면에는 \"그게 옳은 일이라고 생각했어\"라는 자막이 나타납니다. 이어지는 장면에서는 인물들의 감정이 드러나는 클로즈업 샷으로 전환됩니다. 체크무늬 재킷을 입은 남성이 슬픈 표정으로 어딘가를 응시하고 있으며, 그 옆에는 금발 머리의 여성이 걱정스러운 눈빛으로 남성을 바라보고 있습니다. 이때 \"난 지금 내 친구가 너무 그리워\"라는 대사가 흐릅니다. 이어 남성이 \"네게 난 그런 존재야?\"라고 묻자, 여성이 복잡한 표정으로 남성을 마주 봅니다. 장면은 급격하게 분위기가 바뀌며 어둡고 추상적인 공간으로 전환됩니다. 강렬한 색채와 함께 인물의 모습이 왜곡되듯 나타나며, \"네가 했잖아\", \"한 번도...\"와 같은 자막이 화면에 스쳐 지나갑니다. 마지막에는 어두운 배경 속에서 붉은색과 분홍색이 뒤섞인 역동적인 형상들이 나타나며 장면이 마무리됩니다.",
+          "startMs": 80084,
+          "endMs": 94042,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "scene_7",
+          "type": "mi_scene",
+          "text": "다양한 색감과 분위기가 교차하는 여러 장면이 빠르게 이어집니다. 먼저, 보랏빛과 분홍빛이 감도는 몽환적인 배경 속에서 한 인물의 얼굴이 클로즈업됩니다. 화면에는 '잘 된 적이'라는 자막이 나타납니다. 이어지는 장면은 붉은 노을이 지는 다리 위로, 여러 대의 차량이 뒤엉켜 있는 혼란스러운 모습입니다. 한 남성이 다리 위를 급하게 뛰어가는 모습이 보입니다. 장면은 전환되어, 선글라스를 쓴 한 남성이 정면을 응시하는 미디엄 샷이 등장하며 \"이대로라면 아빠가 죽어\"라는 대사가 흐릅니다. 뒤이어 화려한 네온 빛이 감도는 어두운 실내에서, 보라색 빛을 내뿜는 가면을 쓴 인물이 역동적인 움직임을 보이며 \"하늬!\"라고 외칩니다. 차 안에서 한 남성이 당황한 표정으로 위를 올려다보는 모습과 함께 \"그게 영웅이\"라는 자막이 나타나며 긴박함을 더합니다. 이어지는 장면에서는 보라색 조명이 가득한 차 안에서 한 인물이 강렬한 빛을 내뿜으며 등장합니다. 화면은 다시 전환되어, 어두운 밤 도시를 배경으로 한 남성의 얼굴이 클로즈업됩니다. 그는 진지한 표정으로 \"영웅은\"이라고 말하며, \"아버지를 보며 마일스\"라는 자막을 통해 메시지를 전달합니다. 마지막으로, 따뜻한 빛이 감도는 실내에서 한 남성의 제복 입은 모습이 클로즈업됩니다. 그의 가슴에는 여러 개의 훈장이 달려 있고, 배경에는 'HONOUR'라는 커다란 글자가 적혀 있습니다. 화면 한쪽에는 가족으로 보이는 인물들이 담긴 사진이 놓여 있습니다. 장면은 경례를 하는 두 인물의 모습과 함께 \"언제나 네가 선택해야 해\", \"그 선택 결정 전에\"라는 자막이 흐르며 마무리됩니다.",
+          "startMs": 94042,
+          "endMs": 112375,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "scene_8",
+          "type": "mi_scene",
+          "text": "화려하고 역동적인 색채가 가득한 공간에서 여러 영웅이 빠르게 이동하며 펼쳐지는 장면입니다. 장면 초반에는 스파이더맨을 포함한 여러 영웅이 마치 차원을 가로지르듯 빠른 속도로 화면을 가로지르며 날아갑니다. 스파이더맨의 얼굴이 클로즈업되며 긴박한 표정이 드러나고, 그 뒤로 아이언맨과 스파이더 햄 등 다양한 모습의 영웅들이 잔상을 남기며 뒤따릅니다. 화면은 여러 인물이 한데 모여 중심을 향해 돌진하거나 흩어지는 역동적인 구도를 보여줍니다. 장면 중간에는 푸른 빛의 에너지가 흐르는 인물의 뒷모습이 보이며, 그 너머로 화려한 도시의 야경이 펼쳐진 거대한 아치형 구조물이 나타납니다. 이때 화면에는 '늘 강해지라고 했지만'이라는 자막이 표시됩니다. 이어지는 장면에서는 인물의 눈이 클로즈업되며, 눈동자 위로 '애써 그럴 필요 없어'라는 자막이 나타납니다. 장면 후반부에는 실내 공간으로 배경이 전환됩니다. 어두운 조명 아래에서 한 남성과 여성이 서로를 마주 보고 있습니다. 여성이 남성의 얼굴을 부드럽게 감싸 쥐며 애틋한 표정을 짓고, 남성 또한 그녀를 바라보며 가까이 다가갑니다. 화면 하단에는 '넌 이미 강하니까'라는 자막이 나타나며 두 사람 사이의 감정적인 교감을 보여줍니다.",
+          "startMs": 112375,
+          "endMs": 124334,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "scene_9",
+          "type": "mi_scene",
+          "text": "화려한 네온사인과 고층 빌딩들이 가득한 사이버펑크 스타일의 미래 도시를 배경으로 한 장면입니다. 장면은 화려한 빛이 쏟아지는 도시의 전경을 로우 앵글로 비추며 시작됩니다. 화면 중앙에는 한 인물의 뒷모습이 실루엣으로 잡히고, 그 위로 '너도 우리 중 하나였어야 해'라는 자막이 나타납니다. 이어지는 화면에서는 기계로 된 거대한 손이 바닥을 긁으며 불꽃을 일으키는 모습과, 빌딩 사이를 역동적으로 뛰어다니는 인물의 모습이 빠르게 교차됩니다. 카메라는 인물의 얼굴을 클로즈업하며 긴장감을 높입니다. 한 남성의 얼굴이 화면 가득 클로즈업되는데, 그의 눈빛은 매우 진지합니다. 화면에는 '빼앗은 걸 돌려줄게'라는 자막이 표시됩니다. 장면이 전환되어 야외 옥상 같은 공간에서 두 인물이 마주 보고 서 있습니다. 한 남성이 상대방을 바라보며 \"넌 영웅이야\"라고 말합니다. 카메라는 남성의 얼굴을 측면에서 클로즈업하여 보여주다가, 이어서 멀리 서 있는 다른 인물의 전신을 비추며 두 사람 사이의 거리감을 나타냅니다. 전체적으로 강렬한 원색의 조명과 사이버네틱한 분위기가 어우러져 긴박한 느낌을 줍니다.",
+          "startMs": 124334,
+          "endMs": 145500,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "scene_10",
+          "type": "mi_scene",
+          "text": "화려한 네온사인과 밝은 전광판이 가득한 미래적인 도시의 밤거리를 배경으로 역동적인 장면들이 펼쳐집니다. 장면은 강렬한 색감의 도시 거리에서 시작됩니다. 오토바이가 빠르게 지나가고, 거리 곳곳에는 'ARMAGEDDON'이라는 글자가 적힌 간판과 거대한 홀로그램 전광판이 빛나고 있습니다. 이어지는 화면에서는 보라색과 초록색의 에너지가 소용돌이치는 가운데, 한 인물이 공중에서 화려한 초능력을 발휘하며 역동적인 동작을 선보입니다. 화면 중앙에는 '스파이더맨: 비욘드 더 유니버스'라는 타이틀이 큼직하게 나타납니다. 장면이 전환되며 어두운 실내 공간에서 두 인물의 모습이 클로즈업됩니다. 한 인물이 걱정스러운 표정으로 상대방을 바라보며 \"마일스, 별일 없지?\"라고 묻자, 마일스는 \"네, 괜찮아요!\"라고 대답하며 안심시킵니다. 마지막으로 화면에는 '2월 극장 개봉'이라는 자막과 함께 'EXCLUSIVELY IN CINEMAS'라는 문구가 나타나며, MARVEL, SONY PICTURES ANIMATION, COLUMBIA PICTURES 등 제작사 로고들이 차례로 표시되며 마무리됩니다.",
+          "startMs": 145500,
+          "endMs": 164167,
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "mi_scope",
+          "type": "method",
+          "text": "MI 장면 요약 10개를 사용한다. MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
+        },
+        {
+          "id": "comment_relevance_1",
+          "type": "comment",
+          "text": "relevance 정렬 표본 댓글: “그냥 이 시리즈가 스파이더맨 영상물 고트임 ㅋㅋ” (수집 시 좋아요 1245). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "comment_relevance_2",
+          "type": "comment",
+          "text": "relevance 정렬 표본 댓글: “마일스 도대체 몇년 묶여있냐” (수집 시 좋아요 2014). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "comment_relevance_3",
+          "type": "comment",
+          "text": "relevance 정렬 표본 댓글: “님들 그거 앎? 이거 개봉할때면 1편이 9년전임” (수집 시 좋아요 2928). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "comment_relevance_4",
+          "type": "comment",
+          "text": "relevance 정렬 표본 댓글: “진짜 3편만 잘 나온다면 역대 히어로 영화 트릴로지 중 1등으로 꼽고 싶을 정도의 영화 ㅠㅠㅠㅠㅠ 1, 2편 너무 재밌게 봤는데 드디어 3편이 나오는구나” (수집 시 좋아요 1049). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "comment_time_1",
+          "type": "comment",
+          "text": "time 정렬 표본 댓글: “이것만기다려왔다면...믿어줄래?” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "comment_time_2",
+          "type": "comment",
+          "text": "time 정렬 표본 댓글: “1:52 토드 맥컬레인 스타일 슈트” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "comment_time_3",
+          "type": "comment",
+          "text": "time 정렬 표본 댓글: “뭔가 좀 더 아케인깔이 들어간 느낌이네” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "comment_time_4",
+          "type": "comment",
+          "text": "time 정렬 표본 댓글: “개 ㅈ같고 맘에 안드는 '스파이더맨은 불행해야한다'를 온 힘을 다해 이겨보려고 하는거 같은 주인공이라 맘에 듬.” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "댓글은 relevance/time 각 최대 30개를 요청해 중복 제거 후 60개를 확보하고 각 정렬 앞부분 최대 4개씩 인용했다. 답글은 수집하지 않았다. 표본 편향·중복 응답이 있어 반응 비율, 전수 빈도, 반응의 원인을 추정할 수 없다. 수집 오류 0건."
+        },
+        {
+          "id": "comparison_1",
+          "type": "comparison_metadata",
+          "text": "동일 채널의 최근 업로드 중 길이 60~300초 조건의 참고 영상: [더 초즌: 그 십자가] 공식 예고편. 게시 2026-12-08T01:40:21Z, 길이 139초, 누적 조회 340. 영상 내용·동일 경과시간 성과는 분석하지 않았고 매칭된 대조군이 아니다.",
+          "sourceVideoId": "0RJzT5MQKd4"
+        },
+        {
+          "id": "comparison_2",
+          "type": "comparison_metadata",
+          "text": "동일 채널의 최근 업로드 중 길이 60~300초 조건의 참고 영상: [스파이더맨: 비욘드 더 유니버스] 티저 예고편. 게시 2026-12-07T08:38:43Z, 길이 165초, 누적 조회 688240. 영상 내용·동일 경과시간 성과는 분석하지 않았고 매칭된 대조군이 아니다.",
+          "sourceVideoId": "3QX9chC-DC8"
+        },
+        {
+          "id": "comparison_3",
+          "type": "comparison_metadata",
+          "text": "동일 채널의 최근 업로드 중 길이 60~300초 조건의 참고 영상: [더 초즌: 그 십자가] 공식 예고편. 게시 2026-12-07T04:12:28Z, 길이 139초, 누적 조회 5611. 영상 내용·동일 경과시간 성과는 분석하지 않았고 매칭된 대조군이 아니다.",
+          "sourceVideoId": "AM-hCzs47xM"
+        },
+        {
+          "id": "limitations",
+          "type": "method",
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 검증할 가설과 SBS 적용 실험을 제시하라."
+        }
+      ],
+      "analysisModel": "qwen4-max",
+      "analyzedAt": "2026-12-09T01:34:19.797170+00:00",
+      "reviewedAt": "2026-12-09T01:36:13.728347+00:00",
+      "analysisSnapshotAt": "2026-12-09T01:28:34.909043+00:00"
     },
     {
       "id": "3taTw8pegck",
       "rank": 6,
       "title": "\"너 게임 그렇게 하지마\", 게임 중 나온 너구리와 리퍼의 찐텐 싸움..!  | 2026 SLL WINTER EP.04",
       "channel": "스맵",
+      "channelId": "UCunQJrd9yphZEH0Etwjnabw",
       "publishedAt": "2026-12-08T03:47:56Z",
       "thumbnail": "https://i.ytimg.com/vi/3taTw8pegck/mqdefault.jpg",
       "durationSeconds": 2173,
-      "views": 656402,
-      "likes": 2408,
-      "comments": 897,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "views": 659653,
+      "likes": 2417,
+      "comments": 898,
+      "viewsPerHour": 7475.3,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -112,14 +343,19 @@
       "rank": 7,
       "title": "Love is Blind (Feat. Jung Kook of BTS)",
       "channel": "CODE KUNST - Topic",
+      "channelId": "UCuO7_otWgte9BU9yIvxWUFQ",
       "publishedAt": "2026-12-03T09:02:33Z",
       "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
       "durationSeconds": 198,
-      "views": 8861774,
-      "likes": 436120,
-      "comments": 33694,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "views": 8891878,
+      "likes": 436355,
+      "comments": 33698,
+      "viewsPerHour": 69221.0,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -129,31 +365,247 @@
       "rank": 8,
       "title": "[고질라 X 콩: 슈퍼노바] 1차 예고편",
       "channel": "Warner Bros. Korea",
+      "channelId": "UC8AD5KHdsFzp8qoJvS4YSYg",
       "publishedAt": "2026-12-08T17:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/dqxmkJU2FA8/mqdefault.jpg",
       "durationSeconds": 176,
-      "views": 195251,
-      "likes": 1507,
-      "comments": 497,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
-      "miStatus": "pending",
+      "views": 223401,
+      "likes": 1566,
+      "comments": 518,
+      "viewsPerHour": 64728.0,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
+      "miStatus": "complete",
       "source": "mostPopular",
-      "analysis": null
+      "analysis": {
+        "observation": "워너브라더스코리아의 공식 예고편은 수집 시점 길이 176초, 누적 조회 223,401회, 좋아요 1,566건, 댓글 518건이었다 [metrics]. 약 26분 관측 구간의 시간당 조회 증가 환산값은 약 64,728회이며, 실시간 속도나 하루 전체 추세는 아니다 [growth]. MI는 파괴된 도시에서 익숙한 괴수의 위기와 행방에 관한 질문을 제시한 뒤, 새로운 위협과 전투 장면을 보여주는 구성을 포착했다 [scene_1][scene_2][scene_3][scene_4]. 인용한 댓글에는 이전 배우에 대한 추모 표현과 캐릭터·세계관 관련 유머가 나타나지만, 댓글의 사실 관계와 전체 시청자의 반응은 별도 검증이 필요하다 [comment_relevance_1][comment_relevance_2][comment_relevance_4][comment_method].",
+        "hypothesis": "기존 캐릭터가 위기에 처했다는 설정과 익숙한 세계관의 확장이 팬들의 궁금증을 만들었을 가능성이 있다 [scene_2][scene_3][comment_relevance_2]. 댓글에서 보이는 팬덤의 정서적 관심도 확산에 기여했을 가설이 있지만, 공유나 재방문이 실제로 늘었는지는 알 수 없다 [comment_relevance_1][limitations]. 광고 집행과 외부 마케팅, 추천 노출도 대안 설명이며 인기 차트에 포함됐다는 사실만으로 유입 경로를 알 수는 없다 [metrics][limitations]. SBS 적용 실험: 동일 소재의 짧은 클립에서 액션·결과만 먼저 보여주는 버전과 인물의 위기를 질문으로 제시하는 버전을 비교한다. 가능하면 시청자를 무작위로 나누고 노출 조건을 맞춰 초반 유지율과 완주율을 측정하며, 공개 채널에 동시 게시한 성과 차이는 탐색 결과로만 해석한다.",
+        "comparison": "동일 채널의 최근 60~300초 영상 중 다른 작품의 예고편·홍보 영상 메타데이터를 참고로 수집했다 [comparison_2][comparison_3]. 작품과 팬덤, 게시 시기, 노출 조건이 달라 누적 조회수를 직접 비교해 편집 효과를 판단할 수 없다. 참고 영상의 실제 내용과 동일 경과시간 성과를 분석한 매칭 대조군은 없으므로 인과적 비교는 아직 불가능하다.",
+        "limitations": "시청 유지율, 공유·저장 수, 광고 집행량, 추천 알고리즘 유입 비율, 외부 링크 유입, 팬덤 규모 및 제작사 마케팅 노출량이 확보되지 않았다 [limitations]. MI 장면 요약은 인물 이름·작품 설정·화면 자막 인식에 오류가 있을 수 있으며 일부 문장이 생략되었으므로 플롯을 단정하지 않는다 [mi_scope]. 댓글은 relevance/time 각 최대 30개 표본으로 전체 시청자 반응을 대표하지 않으며, 반응 비율·원인을 추정할 수 없다 [comment_method]. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없고, 제목·썸네일을 직접 실험하지 않았으므로 인과적 성공 요인을 확정할 수 없다 [limitations].",
+        "evidenceIds": [
+          "metrics",
+          "growth",
+          "scene_1",
+          "scene_2",
+          "scene_3",
+          "scene_4",
+          "comment_relevance_1",
+          "comment_relevance_2",
+          "comment_relevance_4",
+          "comparison_2",
+          "comparison_3",
+          "limitations",
+          "mi_scope",
+          "comment_method"
+        ]
+      },
+      "evidence": [
+        {
+          "id": "metrics",
+          "type": "metric",
+          "text": "수집 시각 2026-12-09T01:28:34.909043+00:00. 제목 [고질라 X 콩: 슈퍼노바] 1차 예고편. 채널 Warner Bros. Korea. 게시 시각 2026-12-08T17:00:01Z. 길이 176초. 누적 조회 223401, 좋아요 1566, 댓글 518. mostPopular은 후보 수집 경로이며 인과적 성공 요인의 증거가 아니다."
+        },
+        {
+          "id": "growth",
+          "type": "metric",
+          "text": "실제 관측 구간 2026-12-09T01:02:29.279793+00:00 ~ 2026-12-09T01:28:34.909043+00:00에서 시간당 조회 증가 64728.0회. 누적 조회수의 관측 차이로 계산한 구간 평균이며 24시간 추세 또는 실시간 속도는 아니다."
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "어두운 배경 속에서 'WARNER BROS. PICTURES'와 'A SKYDANCE COMPANY'라는 문구가 적힌 워너 브라더스 로고가 나타나고, 이어 'LEGENDARY'라는 로고가 화면 중앙에 표시됩니다. 장면이 전환되며 해 질 녘의 도시를 배경으로 한 남성의 실루엣이 보입니다. 멀리 연기가 피어오르는 건물들과 강이 보이는 가운데, 남성이 노을을 등지고 서 있는 모습이 와이드 샷으로 잡힙니다. 이어 카메라가 남성의 얼굴을 클로즈업하며, 역광을 받아 실루엣처럼 보이는 남성의 옆모습을 비춥니다. 이후 배경은 파괴된 도시의 거리로 바뀝니다. 거리 곳곳에는 쓰레기와 잔해들이 흩어져 있으며, 'EVACUATION ROUTE', 'NOTICE', 'ATTENTION' 등의 안내 표지판과 'EVACUATION IN PROGRESS Please make your way to your nearest Evacuation Point'라는 문구가 적힌 표지판들이 곳곳에 배치되어 있어 긴박한 상황임을 보여줍니다. 화면 중앙에는 '막내를...'이라는 자막이 나타납니다.",
+          "startMs": 0,
+          "endMs": 17059,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_2",
+          "type": "mi_scene",
+          "text": "어두운 우주 공간을 배경으로 거대한 결정체들이 떠다니는 장면으로 시작됩니다. 화면에는 푸른 빛을 내뿜는 결정체들이 무수히 흩어져 있으며, 멀리 지구의 모습이 보입니다. 장면이 전환되면서 자막으로 \"...시내 중심가가 공격받고 있으며\"라는 문구가 나타납니다. 이어지는 화면은 연기와 먼지로 가득한 어두운 밤의 도시 거리입니다. 거리에는 불길이 치솟고 있으며, 붉은 후미등을 켠 차량 한 대가 파괴된 잔해 사이를 지나가고 있습니다. 이후 카메라는 거대한 괴수 콩이 쓰러져 있는 모습을 비춥니다. 콩은 거대한 몸집을 가진 채 지면에 엎드려 있으며, 주변은 온통 파괴된 건물 잔해와 먼지로 뒤덮여 있습니다. 화면 하단에는 '콩이 쓰러졌다', '반복한다, 콩이 쓰러졌다'라는 자막이 표시되며 긴박한 상황을 전달합니다.",
+          "startMs": 17059,
+          "endMs": 33451,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_3",
+          "type": "mi_scene",
+          "text": "어두운 실내 공간에서 긴박한 상황이 펼쳐집니다. 화면에는 '수년 만에 처음으로 지구를'이라는 자막이 나타나며, 거대한 괴수의 모습이 클로즈업되어 비춰집니다. 이어지는 장면에서는 여러 사람이 모여 있는 통제실 같은 공간이 보입니다. 사람들이 분주하게 움직이는 가운데, 화면 하단에는 '고질라 대체 어디 있어요?'라는 자막이 표시됩니다. 장면은 다시 인물들의 얼굴을 비추는 미디엄 샷으로 전환됩니다. 은발의 중년 남성이 당혹스럽고 심각한 표정으로 정면을 응시하고 있으며, 그 주변으로 다른 인물들이 긴장한 기색으로 함께 화면에 잡힙니다. 마지막으로 대형 모니터 화면이 클로즈업됩니다. 화면 속 뉴스에서는 'GODZILLA MISSING; SPACE TITAN UNOPPOSED'라는 영문 자막과 함께 CNN 로고가 보이며, '고질라'라는 자막과 함께 '살아는 있나요?'라는 문구가 나타납니다. 모니터 안에는 거대한 괴수가 활동하는 긴박한 뉴스 영상이 재생되고 있습니다.",
+          "startMs": 33451,
+          "endMs": 44336,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_4",
+          "type": "mi_scene",
+          "text": "어두운 밤, 파괴된 건물 잔해와 불길이 치솟는 폐허가 된 도시를 배경으로 긴박한 상황이 펼쳐집니다. 거대한 괴수의 모습이 잔해 사이로 보이고, 그 주변으로는 구조 차량과 장비들이 배치되어 있습니다. 장면은 거대한 괴수의 얼굴을 클로즈업하며 시작하여, 혼란스러운 현장으로 시선을 옮깁니다. 한 남성이 절박한 표정으로 화면을 응시하며 '힘내, 조금만 버텨'라는 자막과 함께 간절한 메시지를 전합니다. 이어지는 화면에서는 구조 작업이 한창인 현장이 비춰지는데, 한 남성이 장비를 조작하고 있으며 'MONARCH' 로고가 새겨진 붉은색 차량들이 보입니다. 장면이 전환되며 붉은 빛이 감도는 장비의 내부가 클로즈업됩니다. 장비에는 '+ BLOOD FLOW'라는 문구와 함께 '혈류'라는 자막이 표시됩니다. 이어지는 장면에서는 한 여성이 심각한 표정으로 무언가에 집중하고 있으며, 화면에는 '[VIRAL INCUBATION] 81.92%'라는 수치와 함께 '바이러스 잠복 중'이라는 자막이 나타나 긴장감을 더합니다. 마지막으로, 거대한 결정체들이 솟아오른 기괴한 풍경 속에서 한 여성이 아래를 내려다보며 무언가를 살피는 모습이 비춰지며 장면이 마무리됩니다.",
+          "startMs": 44336,
+          "endMs": 65649,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_5",
+          "type": "mi_scene",
+          "text": "어두운 밤, 신비로운 분위기가 감도는 야외 공간에서 긴박한 상황이 펼쳐집니다. 화면 곳곳에는 빛을 내뿜는 거대한 수정들이 솟아 있고, 하늘에는 번개가 치며 강렬한 빛줄기가 수정과 거대한 황금빛 물체 사이를 가로지릅니다. 장면 초반에는 카메라가 멀리서 황금빛으로 빛나는 거대한 구조물을 비추며, 그 주변을 감싸는 번개와 수정들의 모습을 와이드 샷으로 보여줍니다. 이어지는 장면에서는 한 인물의 뒷모습이 클로즈업되며, 그가 바라보고 있는 거대한 황금빛 물체와 그 너머의 풍경을 함께 담아냅니다. 장면이 진행됨에 따라 카메라는 급격하게 움직이며 역동성을 더합니다. 한 남성이 거대한 황금빛 물체와 짚더미 같은 질감의 지면 사이에서 위태롭게 매달려 있거나 움직이는 모습이 로우 앵글로 포착됩니다. 남성은 긴박한 표정으로 주변을 살피며 구조물에 몸을 의지하고 있습니다. 장면의 마지막에는 화면 중앙에 '2027년'이라는 텍스트가 밝게 빛나며 나타납니다.",
+          "startMs": 65649,
+          "endMs": 76786,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_6",
+          "type": "mi_scene",
+          "text": "어두운 밤, 불길이 치솟고 연기가 자욱한 폐허가 된 도시를 배경으로 긴박한 상황이 펼쳐집니다. 장면 초반에는 우주복과 헬멧을 착용한 한 남성의 얼굴이 클로즈업되며, 그는 무언가에 겁에 질린 듯 경악스러운 표정으로 정면을 응시합니다. 그의 뒤편으로는 또 다른 우주복을 입은 인물이 흐릿하게 보입니다. 이어지는 장면에서는 거대한 괴수가 화면을 압도하며 등장합니다. 몸에 날카로운 결정체들이 박혀 있는 이 거대한 괴수는 입을 크게 벌리고 포효하며, 파괴된 건물 잔해 사이에서 위협적인 모습을 드러냅니다. 괴수가 움직일 때마다 주변에는 먼지와 연기가 자욱하게 피어오릅니다. 장면 후반부에는 카메라가 괴수의 움직임을 따라가며, 괴수가 거대한 팔을 휘두르며 공격하는 모습이 역동적으로 담깁니다. 어두운 하늘 아래 밝은 달이 떠 있는 가운데, 불타는 도시의 잔해와 괴수의 거대한 실루엣이 대비를 이루며 긴장감을 고조시킵니다.",
+          "startMs": 76786,
+          "endMs": 87797,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_7",
+          "type": "mi_scene",
+          "text": "낮 시간대, 영국 런던의 웨스트민스터 다리 위와 주변을 배경으로 긴박한 상황이 펼쳐집니다. 장면 초반에는 거칠게 소용돌이치며 넘실거리는 강물이 다리 아래를 덮치고 있는 모습이 와이드 샷으로 보여집니다. 이어지는 화면에서는 다리 난간 위로 군복을 입은 군인들이 배치되어 경계 태세를 갖추고 있습니다. 한 군인이 망원경으로 멀리 있는 곳을 살피고 있으며, 다른 군인들은 총기를 들고 주변을 주시하며 긴장감을 더합니다. 다리 너머로는 빅벤과 국회의사당 건물이 선명하게 보입니다. 장면이 전환되며 실내 공간에서 두 남성이 대화를 나눕니다. 갈색 가죽 재킷을 입은 한 남성이 심각한 표정으로 상대방을 바라보며 \"제 우려가 사실이라면\"이라고 말합니다. 이에 맞은편에 있는 백발의 남성은 무거운 표정으로 그의 말을 듣고 있습니다. 다시 장면은 다리 위로 돌아와, 군인들이 다급하게 다리 위를 달려가는 모습이 역동적으로 포착됩니다. 카메라가 인물들의 움직임을 따라가며 긴박한 분위기를 전달합니다. 장면 후반부에는 거대한 파도와 연기가 휘몰아치며 다리가 파괴되는 듯한 혼란스러운 광경이 펼쳐집니다. 화면 중앙에는 '아무것도 살아남다'라는 자막이 나타나며, 검은 배경 위로 불꽃이 튀는 듯한 강렬한 효과와 함께 장면이 마무리됩니다.",
+          "startMs": 87797,
+          "endMs": 100643,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_8",
+          "type": "mi_scene",
+          "text": "거대한 암석과 물이 있는 야외 황무지를 배경으로 긴박한 장면들이 이어집니다. 장면 초반에는 거대한 몸집에 결정체가 박힌 괴수와 유인원 형태의 생명체가 대치하고 있습니다. 화면에는 '는'과 '가족'이라는 자막이 차례로 나타나며, 이어지는 장면에서는 '반드시다'라는 문구가 강렬하게 표시됩니다. 괴수가 유인원을 공격하며 격렬한 몸싸움이 벌어지는 가운데, 카메라는 이들의 전투를 역동적으로 비춥니다. 장면이 전환되어 북적이는 도시의 거리와 고층 빌딩들이 나타납니다. 화면 하단에는 '이건 경고예요'라는 자막이 표시되며, 곧이어 건물에서 검은 연기와 파편이 튀어 오르는 폭발 장면이 펼쳐집니다. 이후 실내 공간으로 배경이 바뀌며, 한 여성이 손가락을 들어 무언가를 강조하며 긴박한 표정을 짓습니다. 옆에 있는 한 남성은 심각한 표정으로 상황을 주시하고 있으며, 화면에는 '건'이라는 자막이 나타납니다. 마지막으로 다시 거대한 유인원이 입을 크게 벌리고 포효하는 모습이 클로즈업되며 장면이 마무리됩니다.",
+          "startMs": 100643,
+          "endMs": 119954,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_9",
+          "type": "mi_scene",
+          "text": "어두운 실내 공간에서 한 남성이 안경을 고쳐 쓰며 진지한 표정을 짓고 있습니다. 이어지는 장면에서는 통제실로 보이는 장소에서 한 여성이 정면을 응시하고 있으며, 화면 하단에는 '일부일 뿐이에요'라는 자막이 표시됩니다. 주변에는 다른 인물들이 모니터를 확인하거나 각자의 업무에 집중하고 있습니다. 장면은 급격히 전환되어, 불길이 치솟는 어두운 밤의 야외 현장을 보여줍니다. 특수 헬멧을 착용한 인물들이 불타는 건물과 잔해 사이를 걸어가고 있습니다. 이어지는 화면에서는 거대한 푸른빛 결정체들이 가득한 낯선 환경이 펼쳐지며, 신비로운 빛이 감도는 풍경이 나타납니다. 마지막으로 헬멧을 쓴 인물의 얼굴이 클로즈업되며 놀란 표정이 포착되고, 거대한 암석이나 생명체로 보이는 형체가 화면을 가득 채우며 장면이 마무리됩니다.",
+          "startMs": 119954,
+          "endMs": 137930,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_10",
+          "type": "mi_scene",
+          "text": "화면 중앙에 '고질라x콩 슈퍼바'라는 커다란 자막이 나타나며 장면이 시작됩니다. 이어지는 장면에서는 밝은 낮, 거친 암석 지대 위로 거대한 괴수 콩이 모습을 드러냅니다. 콩은 몸 곳곳에 날카로운 결정체가 돋아난 모습으로, 역광을 받으며 위엄 있게 서 있다가 양팔을 벌리며 포효합니다. 이때 화면 하단에는 '콩은 감염됐어 우리를 구할 거야'라는 자막이 표시됩니다. 장면이 전환되어 어두운 실내 공간이 나타납니다. 한 남성이 긴박한 표정으로 무전기를 귀에 대고 있으며, 이어 한 여성이 등장하여 \"그럼 누가 우릴 구하죠?\"라고 질문하며 걱정스러운 눈빛으로 말합니다.",
+          "startMs": 137930,
+          "endMs": 152069,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "scene_11",
+          "type": "mi_scene",
+          "text": "도심 속 빌딩 숲 사이로 거대한 괴수가 등장하는 장면입니다. 먼저, 물이 차오른 도심 건물 사이로 거센 물결이 일렁이는 모습이 보입니다. 이어지는 장면에서는 거대한 괴수가 고층 빌딩들을 배경으로 위엄 있게 모습을 드러내며, 주변에는 파편과 먼지가 흩날리고 있습니다. 괴수가 움직일 때마다 화면 가득 파편들이 튀어 오르며 긴박한 분위기를 자아냅니다. 장면의 마지막에는 검은 배경 위로 '3월 극장 대개봉'이라는 텍스트가 붉은색 테두리의 글자로 크게 표시됩니다. 화면 하단에는 'LEGENDARY', 'GODZILLA TM & © Toho Co., Ltd.', 'WARNER BROS. PICTURES'라는 문구들이 나란히 나타나며 마무리됩니다.",
+          "startMs": 152069,
+          "endMs": 175342,
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "mi_scope",
+          "type": "method",
+          "text": "MI 장면 요약 11개를 사용한다. MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
+        },
+        {
+          "id": "comment_relevance_1",
+          "type": "comment",
+          "text": "relevance 정렬 표본 댓글: “전편의 지아(콩과 수화로 의사소통하던 아이) 역을 맡은 '케일리 호틀' 배우님 교통사고 세상을 떠나님 ㅠㅠ 고인의 명복을 빕니다 ㅠㅠ” (수집 시 좋아요 612). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "comment_relevance_2",
+          "type": "comment",
+          "text": "relevance 정렬 표본 댓글: “0:40 우리의 영원한 그랜트 박사님...... 꼭 보러 갈게요...” (수집 시 좋아요 277). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "comment_relevance_3",
+          "type": "comment",
+          "text": "relevance 정렬 표본 댓글: “고질라와 콩은 어벤져스: 둠스데이로 돌아온다.” (수집 시 좋아요 147). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "comment_relevance_4",
+          "type": "comment",
+          "text": "relevance 정렬 표본 댓글: “구한다고만 했지, 안 부신다곤 안했다” (수집 시 좋아요 298). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "comment_time_1",
+          "type": "comment",
+          "text": "time 정렬 표본 댓글: “1:03 스파이디센서 무엇?” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "comment_time_2",
+          "type": "comment",
+          "text": "time 정렬 표본 댓글: “아니 저 지구는 뭐하러 빌딩들을 건설하지? 괴수들에게 파괴당하기 위해 건설하나” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "comment_time_3",
+          "type": "comment",
+          "text": "time 정렬 표본 댓글: “수수수 수퍼노바” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "comment_time_4",
+          "type": "comment",
+          "text": "time 정렬 표본 댓글: “뭐여 좀비 콩이야 ?ㅋ” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "댓글은 relevance/time 각 최대 30개를 요청해 중복 제거 후 60개를 확보하고 각 정렬 앞부분 최대 4개씩 인용했다. 답글은 수집하지 않았다. 표본 편향·중복 응답이 있어 반응 비율, 전수 빈도, 반응의 원인을 추정할 수 없다. 수집 오류 0건."
+        },
+        {
+          "id": "comparison_1",
+          "type": "comparison_metadata",
+          "text": "동일 채널의 최근 업로드 중 길이 60~300초 조건의 참고 영상: [고질라 X 콩: 슈퍼노바] 1차 예고편. 게시 2026-12-09T01:10:22Z, 길이 171초, 누적 조회 155. 영상 내용·동일 경과시간 성과는 분석하지 않았고 매칭된 대조군이 아니다.",
+          "sourceVideoId": "OMn1PxoYIQo"
+        },
+        {
+          "id": "comparison_2",
+          "type": "comparison_metadata",
+          "text": "동일 채널의 최근 업로드 중 길이 60~300초 조건의 참고 영상: [패닉 케어풀리] 1차 예고편. 게시 2026-12-04T15:00:31Z, 길이 144초, 누적 조회 2129480. 영상 내용·동일 경과시간 성과는 분석하지 않았고 매칭된 대조군이 아니다.",
+          "sourceVideoId": "JU49eTnk_60"
+        },
+        {
+          "id": "comparison_3",
+          "type": "comparison_metadata",
+          "text": "동일 채널의 최근 업로드 중 길이 60~300초 조건의 참고 영상: [듄: 파트 3] 위대한 여정의 끝. 게시 2026-12-04T10:00:32Z, 길이 83초, 누적 조회 48122. 영상 내용·동일 경과시간 성과는 분석하지 않았고 매칭된 대조군이 아니다.",
+          "sourceVideoId": "LrCt8KUMOgU"
+        },
+        {
+          "id": "limitations",
+          "type": "method",
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 검증할 가설과 SBS 적용 실험을 제시하라."
+        }
+      ],
+      "analysisModel": "qwen4-max",
+      "analyzedAt": "2026-12-09T01:34:16.396543+00:00",
+      "reviewedAt": "2026-12-09T01:36:13.918042+00:00",
+      "analysisSnapshotAt": "2026-12-09T01:28:34.909043+00:00"
     },
     {
       "id": "wF3ujtushFM",
       "rank": 9,
       "title": "리뷰 1000개 중 999개가 극찬?????≪혼자 당근 17000개 뽑는 게임≫",
       "channel": "혜안",
+      "channelId": "UC8CIM3d3zDYMk-3T5aAz0yw",
       "publishedAt": "2026-12-08T10:20:17Z",
       "thumbnail": "https://i.ytimg.com/vi/wF3ujtushFM/mqdefault.jpg",
       "durationSeconds": 1977,
-      "views": 516680,
-      "likes": 7666,
-      "comments": 689,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "views": 524140,
+      "likes": 7706,
+      "comments": 692,
+      "viewsPerHour": 17153.5,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -163,14 +615,19 @@
       "rank": 10,
       "title": "FOREVER FOR RIVER (BLUE HOUR)",
       "channel": "KIMMUSEUM - Topic",
+      "channelId": "UCpwhmB2Ysn3cRS_yww7xorQ",
       "publishedAt": "2026-12-03T09:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/YtJZUTNCie0/mqdefault.jpg",
       "durationSeconds": 208,
-      "views": 135280,
-      "likes": 6404,
+      "views": 135923,
+      "likes": 6403,
       "comments": 7,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 1478.5,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -180,14 +637,19 @@
       "rank": 11,
       "title": "Avengers: Doomsday | In Theaters December 18",
       "channel": "Marvel Entertainment",
+      "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
       "publishedAt": "2026-12-08T02:57:18Z",
       "thumbnail": "https://i.ytimg.com/vi/iUmHyeNfcXo/mqdefault.jpg",
       "durationSeconds": 60,
-      "views": 5973843,
-      "likes": 139301,
-      "comments": 3942,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "views": 6026655,
+      "likes": 140061,
+      "comments": 3948,
+      "viewsPerHour": 121435.6,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -197,14 +659,19 @@
       "rank": 12,
       "title": "\"이게 팀이야?!!\" 취임 하루만에 단장님 폭발 ㄷㄷㄷ│2026 SLL EP.04",
       "channel": "저라뎃 JUSTLIKETHAT",
+      "channelId": "UC1dG3vI9FfHnH3YgyeKUz_A",
       "publishedAt": "2026-12-08T08:00:30Z",
       "thumbnail": "https://i.ytimg.com/vi/B-DUoTNNjv8/mqdefault.jpg",
       "durationSeconds": 3782,
-      "views": 219741,
-      "likes": 825,
+      "views": 221668,
+      "likes": 835,
       "comments": 129,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 4430.9,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -214,14 +681,19 @@
       "rank": 13,
       "title": "뮤지컬배우 송은혜 레전드 신랑신부 입장",
       "channel": "송은혜 LUCY",
+      "channelId": "UCefXe3jA4beNdxXDhWWiNFg",
       "publishedAt": "2026-12-07T09:09:41Z",
       "thumbnail": "https://i.ytimg.com/vi/EOuNoYhI-7g/mqdefault.jpg",
       "durationSeconds": 279,
-      "views": 694866,
-      "likes": 7615,
-      "comments": 479,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "views": 700397,
+      "likes": 7670,
+      "comments": 480,
+      "viewsPerHour": 12718.0,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -231,14 +703,19 @@
       "rank": 14,
       "title": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
       "channel": "MovieGasm‍․com",
+      "channelId": "UCwBV-eg1dAkzrdjqJfyEj0w",
       "publishedAt": "2026-12-06T03:19:22Z",
       "thumbnail": "https://i.ytimg.com/vi/ULq_c8vdXSs/mqdefault.jpg",
       "durationSeconds": 99,
-      "views": 4322382,
-      "likes": 18275,
+      "views": 4327748,
+      "likes": 18299,
       "comments": 644,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 12338.6,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -248,14 +725,19 @@
       "rank": 15,
       "title": "셰프의 킥",
       "channel": "PAKA",
+      "channelId": "UCJpAwvQaZyCI5spAz7tipGA",
       "publishedAt": "2026-12-07T08:35:33Z",
       "thumbnail": "https://i.ytimg.com/vi/0xR88ZNrquU/mqdefault.jpg",
       "durationSeconds": 1558,
-      "views": 576255,
-      "likes": 1811,
+      "views": 577173,
+      "likes": 1813,
       "comments": 221,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 2110.8,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -265,14 +747,19 @@
       "rank": 16,
       "title": "I'm Not Needed",
       "channel": "TAEKWOO - Topic",
+      "channelId": "UCW3hJBn0kdpHoyPwnMD0PMQ",
       "publishedAt": "2026-12-02T09:04:46Z",
       "thumbnail": "https://i.ytimg.com/vi/jogPRI91no4/mqdefault.jpg",
       "durationSeconds": 205,
-      "views": 37557,
+      "views": 37645,
       "likes": 147,
       "comments": 1,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 202.3,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -282,14 +769,19 @@
       "rank": 17,
       "title": "괴인",
       "channel": "괴물쥐 유튜브",
+      "channelId": "UCDBAVzfX3yZ1hah0FHnOoaA",
       "publishedAt": "2026-12-07T14:55:17Z",
       "thumbnail": "https://i.ytimg.com/vi/dq0AFdwSNcM/mqdefault.jpg",
       "durationSeconds": 1718,
-      "views": 599164,
-      "likes": 2185,
+      "views": 600298,
+      "likes": 2191,
       "comments": 719,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 2607.5,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -299,14 +791,19 @@
       "rank": 18,
       "title": "One Love Heals Another",
       "channel": "Jung Yi Han - Topic",
+      "channelId": "UCDLnXahUsKws6j-ENDsGbqg",
       "publishedAt": "2026-11-29T03:04:22Z",
       "thumbnail": "https://i.ytimg.com/vi/3ojUPaBrsOI/mqdefault.jpg",
       "durationSeconds": 206,
-      "views": 391865,
-      "likes": 8808,
+      "views": 397652,
+      "likes": 8982,
       "comments": 3,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 13306.6,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -316,14 +813,19 @@
       "rank": 19,
       "title": "와드 하나로 터트리는 법",
       "channel": "Official dopa",
+      "channelId": "UCt15X5eHLwyP8PpNtQTkuDQ",
       "publishedAt": "2026-12-08T08:02:25Z",
       "thumbnail": "https://i.ytimg.com/vi/yc9J4ahCCyY/mqdefault.jpg",
       "durationSeconds": 2015,
-      "views": 278707,
-      "likes": 772,
+      "views": 281805,
+      "likes": 778,
       "comments": 123,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 7123.5,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -333,14 +835,19 @@
       "rank": 20,
       "title": "I See You",
       "channel": "PATEKO - Topic",
+      "channelId": "UCsXn2jKG49n-JrZ2jFEUBOA",
       "publishedAt": "2026-11-30T15:00:23Z",
       "thumbnail": "https://i.ytimg.com/vi/MHrfdsWllwA/mqdefault.jpg",
       "durationSeconds": 174,
-      "views": 111024,
+      "views": 111954,
       "likes": 229,
       "comments": 1,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 2138.4,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -350,14 +857,19 @@
       "rank": 21,
       "title": "카데나도 해방합니다 [팡이요,  메이플스토리]",
       "channel": "팡이요",
+      "channelId": "UCUR5w0E-jQTOO8Q0FZ4ilYQ",
       "publishedAt": "2026-12-08T11:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/oxfFfcpo22s/mqdefault.jpg",
       "durationSeconds": 713,
-      "views": 273756,
-      "likes": 556,
-      "comments": 80,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "views": 277244,
+      "likes": 558,
+      "comments": 82,
+      "viewsPerHour": 8020.3,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -367,14 +879,19 @@
       "rank": 22,
       "title": "Spring After Winter",
       "channel": "Blin - Topic",
+      "channelId": "UCRXXC1rD5QLcU1af4cafscA",
       "publishedAt": "2026-11-29T03:02:46Z",
       "thumbnail": "https://i.ytimg.com/vi/k7dKLYE_NaY/mqdefault.jpg",
       "durationSeconds": 189,
-      "views": 165237,
-      "likes": 5737,
+      "views": 168107,
+      "likes": 5738,
       "comments": 1,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "viewsPerHour": 6599.3,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -384,14 +901,19 @@
       "rank": 23,
       "title": "우리나라 고시원을 배경으로 만든 공포게임 (이게 바로 K칠라스아트)",
       "channel": "수탉",
+      "channelId": "UCw-JzmPsjRcbzJLncr4pIIA",
       "publishedAt": "2026-12-07T12:43:13Z",
       "thumbnail": "https://i.ytimg.com/vi/lLWbs96DvVA/mqdefault.jpg",
       "durationSeconds": 6135,
-      "views": 389104,
-      "likes": 3590,
-      "comments": 361,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "views": 390371,
+      "likes": 3598,
+      "comments": 363,
+      "viewsPerHour": 2913.3,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null
@@ -401,14 +923,19 @@
       "rank": 24,
       "title": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
       "channel": "TRAP CHICK 트랩칙",
+      "channelId": "UCWf4-qM-qqC6qefImjklAYg",
       "publishedAt": "2026-12-05T11:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/Vt-iCfowxfI/mqdefault.jpg",
       "durationSeconds": 154,
-      "views": 2834046,
-      "likes": 112524,
-      "comments": 6197,
-      "viewsPerHour": null,
-      "growthStatus": "collecting",
+      "views": 2849771,
+      "likes": 112794,
+      "comments": 6209,
+      "viewsPerHour": 36158.0,
+      "growthStatus": "measured",
+      "growthWindow": {
+        "from": "2026-12-09T01:02:29.279793+00:00",
+        "to": "2026-12-09T01:28:34.909043+00:00"
+      },
       "miStatus": "pending",
       "source": "mostPopular",
       "analysis": null

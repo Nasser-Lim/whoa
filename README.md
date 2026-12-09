@@ -32,7 +32,24 @@ The collector stores a private rolling 30-day SQLite observation history. It exp
 5. Generate a private Qwen draft and review observations, hypotheses, comparison evidence and limitations.
 6. Export only approved public analysis fields to the board.
 
-This first board publishes real YouTube metadata. Automated MI video analysis, comment analysis and matched comparisons are pending. No popular-video cause is inferred from a title or view count. The UI renders `miStatus: complete` plus `analysis.observation`, `hypothesis`, `comparison`, `limitations` when reviewed results are supplied.
+The board publishes real YouTube metadata and reviewed MI/Qwen reports. No popular-video cause is inferred from a title or view count. The UI renders `miStatus: complete` plus `analysis.observation`, `hypothesis`, `comparison`, `limitations` and linked evidence when reviewed results are supplied. A metric refresh preserves reviewed reports. There is no scheduler or matched-control evaluation yet.
+
+## End-to-end pilot
+
+Install `requirements.txt`, ffmpeg and a supported Node runtime for yt-dlp. Add the NCP credentials, workspace/bucket and `FFMPEG_PATH`/`NODE_PATH` to local `.env`. `media.py` creates a separate **Whoa** MI project and stores objects under `whoa/`; old PoC assets and projects are not changed. Only use media sources you are authorized to analyze.
+
+```powershell
+python collect.py --region KR --count 24
+python media.py VIDEO_ID --language KO
+python evidence.py VIDEO_ID
+python analyze.py .private/evidence/VIDEO_ID.json
+# Inspect the actual scenes, draft, citations and limitations before approval:
+python review.py VIDEO_ID --approve
+```
+
+`media.py` privately caches downloads, proxies, import/index/summary results and resume state. Requests already completed are reused. Media is not published to Pages. MI is a separate metered NCP service; the Qwen free allocation does not cover MI charges.
+
+`evidence.py` collects up to 30 relevance-sorted and 30 time-sorted top-level comments, deduplicates them, and includes up to four excerpts per ordering without author information. This is a biased sample, not an estimate of all viewers' reactions. Same-channel recent videos provide metadata-only references; they are **not** matched controls and have no comparable-age view history. Popularity hypotheses remain unproven until controlled content experiments or a stronger comparison design are available.
 
 ## Qwen analysis drafts
 
@@ -52,7 +69,7 @@ Input to `analyze.py` is an evidence JSON object with `videoId` and a non-empty 
 python analyze.py .private/evidence/VIDEO_ID.json
 ```
 
-The adapter requests Korean JSON with observation, hypothesis, comparison, limitations, and evidence IDs. It rejects unknown citation IDs and writes a `needsReview: true` draft to `.private/reports/`. It does not call MI, prove causation, or automatically publish. Actual Qwen connectivity remains pending until the key and provider-side free-only setting are configured.
+The adapter requests Korean JSON with observation, hypothesis, comparison, limitations, and evidence IDs. It rejects unknown citation IDs and writes a `needsReview: true` draft to `.private/reports/`. It does not itself call MI, prove causation, or automatically publish. Qwen model-list authentication was verified; live inference reports record token usage privately. Provider-side Stop-on-Exhaust for qwen4-max was independently verified as Enabled in the Singapore Model Studio console on 2026-12-09, in addition to the user confirmation. The local flag does not poll or enforce that provider setting.
 
 Official references: [free quota and Free Quota Only](https://www.alibabacloud.com/help/en/model-studio/new-free-quota), [API endpoints](https://www.alibabacloud.com/help/en/model-studio/base-url), [Qwen4-Max](https://www.alibabacloud.com/help/en/model-studio/qwen4-max).
 

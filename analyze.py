@@ -1,5 +1,6 @@
 """Generate a private Qwen draft from explicit evidence; never publish automatically."""
 import argparse
+from datetime import datetime, timezone
 import json
 import os
 from pathlib import Path
@@ -17,6 +18,7 @@ SYSTEM = """너는 SBS의 영상 트렌드 리서처다. 한국어로 쉽게 설
 장면 관찰은 제공된 MI 장면·대사에 한정한다. 비교 영상 근거가 없으면 비교 불가라고 써라.
 JSON 객체만 출력하라. observation, hypothesis, comparison, limitations는 각각 비어 있지 않은 문자열이다.
 evidenceIds는 실제로 인용한 입력 evidence ID 문자열 목록이다. 문장 안에도 [ID]로 근거를 표시하라.
+각 분석 항목은 3~5문장으로 간결하게 써라. hypothesis 끝에는 SBS에서 검증할 편집 실험 1개를 제안하라.
 모든 주요 주장에 근거를 붙이고 자료에서 알 수 없는 것은 알 수 없다고 써라."""
 
 
@@ -88,7 +90,7 @@ def validate_report(result, ids):
 def analyze(evidence):
     config, model, key, base = settings()
     content, ids = validate_evidence(evidence, config["maxEvidenceCharacters"])
-    payload = {"model": model, "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": content}], "response_format": {"type": "json_object"}, "max_tokens": config["maxOutputTokens"], "stream": False}
+    payload = {"model": model, "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": content}], "response_format": {"type": "json_object"}, "max_tokens": config["maxOutputTokens"], "enable_thinking": config.get("enableThinking", False), "stream": False}
     req = urllib.request.Request(base + "/chat/completions", data=json.dumps(payload).encode("utf-8"), headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"})
     # Do not follow redirects with a credential-bearing request.
     class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -104,6 +106,10 @@ def analyze(evidence):
         raise RuntimeError(f"Qwen API HTTP {error.code}. 자동 재시도나 모델 전환은 하지 않습니다.") from None
     except (urllib.error.URLError, TimeoutError):
         raise RuntimeError("Qwen 연결 실패. 자동 재시도하지 않습니다.") from None
+    usage_log = ROOT / ".private/llm_calls.jsonl"
+    usage_log.parent.mkdir(parents=True, exist_ok=True)
+    with usage_log.open("a", encoding="utf-8") as log:
+        log.write(json.dumps({"at": datetime.now(timezone.utc).isoformat(), "videoId": evidence["videoId"], "model": model, "usage": raw.get("usage", {}), "finishReason": (raw.get("choices") or [{}])[0].get("finish_reason")}, ensure_ascii=False) + "\n")
     try:
         choice = raw["choices"][0]
         if choice.get("finish_reason") != "stop":
@@ -111,7 +117,7 @@ def analyze(evidence):
         report = validate_report(json.loads(choice["message"]["content"]), ids)
     except (KeyError, IndexError, TypeError, json.JSONDecodeError):
         raise ValueError("Qwen 응답 형식이 올바르지 않습니다.") from None
-    return {"videoId": evidence["videoId"], "model": model, "needsReview": True, "analysis": report, "usage": raw.get("usage", {})}
+    return {"videoId": evidence["videoId"], "model": model, "generatedAt": datetime.now(timezone.utc).isoformat(), "needsReview": True, "analysis": report, "usage": raw.get("usage", {})}
 
 
 if __name__ == "__main__":

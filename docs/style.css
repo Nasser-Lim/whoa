@@ -3,3 +3,6 @@
 
 /* SBS / Whoa header brand lockup */
 .brand-lockup{display:flex;align-items:center;gap:20px;flex-shrink:0}.sbs-brand{display:flex;align-items:center}.sbs-brand img{display:block;width:74px;height:35px;object-fit:contain}.brand-divider{width:1px;height:28px;background:#c5d1bf}.brand-lockup .logo{line-height:1}.header .repo{white-space:nowrap}@media(max-width:850px){.header .product{display:none}}@media(max-width:640px){.header{gap:12px}.brand-lockup{gap:14px}.sbs-brand img{width:61px;height:29px}.brand-divider{height:24px}}
+
+/* Reviewed research and linked evidence */
+.analysis-provenance{color:var(--muted);font-size:10px!important}.evidence-ref{color:#005192;text-decoration:underline;text-underline-offset:3px}.evidence-panel{margin-top:25px;padding:17px;border:1px solid #cbd6c1;border-radius:8px}.evidence-panel summary{cursor:pointer;font-weight:700;font-size:12px}.evidence-entry{padding:15px 0;border-top:1px solid var(--line);margin-top:15px;scroll-margin-top:10px}.evidence-entry b{font-size:11px}.evidence-entry p{font-size:11px}.evidence-entry .external{font-size:10px;padding:7px 10px;margin:3px 0}.evidence-entry:target{background:#e9efdf}

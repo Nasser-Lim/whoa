@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime, timezone, timedelta
-from collect import growth, duration_seconds
+from collect import growth, duration_seconds, preserve_analysis
 
 
 class MetricsTest(unittest.TestCase):
@@ -20,6 +20,14 @@ class MetricsTest(unittest.TestCase):
         self.assertEqual(duration_seconds("PT3M5S"), 185)
         self.assertEqual(duration_seconds("PT1H"), 3600)
         self.assertIsNone(duration_seconds("unknown"))
+
+    def test_refresh_preserves_only_reviewed_analysis(self):
+        row = {"miStatus": "pending", "analysis": None}
+        preserve_analysis(row, {"miStatus": "complete", "analysis": {"hypothesis": "draft"}})
+        self.assertEqual(row["miStatus"], "pending")
+        preserve_analysis(row, {"miStatus": "complete", "analysis": {"hypothesis": "reviewed"}, "reviewedAt": "2026-12-09", "secret": "not exported"})
+        self.assertEqual(row["analysis"]["hypothesis"], "reviewed")
+        self.assertNotIn("secret", row)
 
 
 if __name__ == "__main__":

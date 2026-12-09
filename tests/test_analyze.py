@@ -1,5 +1,9 @@
 import unittest
-from unittest.mock import patch
+from unittest.mock import patch, MagicMock
+import json
+from pathlib import Path
+import tempfile
+import urllib.error
 import analyze
 
 
@@ -29,6 +33,34 @@ class QwenTest(unittest.TestCase):
         report = {k: "근거 [scene1]" for k in ("observation", "hypothesis", "comparison", "limitations")}
         report.update(evidenceIds=["scene1"], unwanted="not public")
         self.assertNotIn("unwanted", analyze.validate_report(report, {"scene1"}))
+
+    def test_qwen_call_is_bounded_and_does_not_publish(self):
+        evidence = {"videoId": "abcdefghijk", "evidence": [{"id": "scene1", "type": "mi_scene", "text": "A family scene"}]}
+        report = {k: "관찰 [scene1]" for k in ("observation", "hypothesis", "comparison", "limitations")}
+        report["evidenceIds"] = ["scene1"]
+        raw = {"choices": [{"finish_reason": "stop", "message": {"content": json.dumps(report)}}], "usage": {"total_tokens": 200}}
+        opener = MagicMock()
+        opener.open.return_value.__enter__.return_value.read.return_value = json.dumps(raw).encode()
+        cfg = {"maxEvidenceCharacters": 24000, "maxOutputTokens": 3000, "enableThinking": False}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(analyze, "ROOT", Path(tmp)), patch.object(analyze, "settings", return_value=(cfg, "qwen4-max", "test-key", "https://dashscope-intl.aliyuncs.com/compatible-mode/v1")), patch("urllib.request.build_opener", return_value=opener):
+            result = analyze.analyze(evidence)
+            request = opener.open.call_args.args[0]
+            body = json.loads(request.data)
+            self.assertFalse(body["enable_thinking"])
+            self.assertEqual(body["max_tokens"], 3000)
+            self.assertTrue(result["needsReview"])
+            self.assertFalse((Path(tmp) / "docs").exists())
+            self.assertNotIn("test-key", (Path(tmp) / ".private/llm_calls.jsonl").read_text())
+
+    def test_forbidden_response_does_not_retry_or_fallback(self):
+        evidence = {"videoId": "abcdefghijk", "evidence": [{"id": "scene1", "type": "mi_scene", "text": "Scene"}]}
+        cfg = {"maxEvidenceCharacters": 24000, "maxOutputTokens": 3000}
+        opener = MagicMock()
+        opener.open.side_effect = urllib.error.HTTPError("https://example.test", 403, "Forbidden", {}, None)
+        with patch.object(analyze, "settings", return_value=(cfg, "qwen4-max", "test-key", "https://dashscope-intl.aliyuncs.com/compatible-mode/v1")), patch("urllib.request.build_opener", return_value=opener):
+            with self.assertRaisesRegex(RuntimeError, "403"):
+                analyze.analyze(evidence)
+            self.assertEqual(opener.open.call_count, 1)
 
 
 if __name__ == "__main__":
