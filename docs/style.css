@@ -49,3 +49,23 @@ dialog{border:1px solid var(--line);border-radius:12px;padding:0;width:min(900px
 @media(max-width:640px){.hero-title h1{font-size:clamp(15px,4.5vw,29px);letter-spacing:-.7px}h2{font-size:22px}.research-synthesis h2{font-size:20px}.board h2{font-size:20px}.research-card-top h3{font-size:18px}.card-conclusion{font-size:19px}.film-name{font-size:12px}.video-title{font-size:14px}.synthesis-video{font-size:12px}.research-synthesis .disclosure>summary{font-size:14px}#detail-title{font-size:21px;line-height:1.6}dialog h3{font-size:19px}dialog h4{font-size:15px}dialog .comparison-headline{font-size:25px!important}.comparison-study .film-name{font-size:13px}.scene-quote-label{font-size:17px}.scene-quote-headline{font-size:24px;line-height:1.6;letter-spacing:-.5px}.scene-cell h4,.insight-grid h4{font-size:15px}.scene-question{font-size:14px!important}.scene-reading b{font-size:12px}.reaction-chart>b,.chart-caption{font-size:14px}dialog .disclosure>summary,dialog .mechanism>summary,dialog .evidence-panel>summary{font-size:14px}.research-verdict>b{font-size:14px}.evidence-entry b{font-size:12px}.visual-method .method-hero h1{font-size:36px}.method-section-head h2{font-size:23px}.method-trio b{font-size:14px}.method-route h3{font-size:15px}.visual-method .method-lenses h3{font-size:15px}.method-example figcaption b{font-size:13px}.method-evidence-flow b{font-size:14px}.method-depth>summary{font-size:15px}.visual-method .theory-card h3{font-size:16px}.theory-source h4,.visual-method .method-detail-row h3{font-size:14px}}
 /* Research actions: a quiet pulse and clear pointer/focus feedback. */
 .research-action{transition:transform .2s ease,box-shadow .2s ease;animation:research-pulse 3.2s ease-in-out infinite}.research-action .button-arrow{display:inline-block;transition:transform .2s ease}.research-action:hover,.research-action:focus-visible{transform:translateY(-2px);box-shadow:0 5px 14px #183b3320}.research-action:hover .button-arrow,.research-action:focus-visible .button-arrow{transform:translate(2px,-2px)}.research-action:active{transform:translateY(0)}@keyframes research-pulse{0%,65%,100%{box-shadow:0 0 0 0 #b7dd5c00}80%{box-shadow:0 0 0 5px #b7dd5c35}}.analysis-case-top{display:grid;grid-template-columns:112px 1fr;align-items:center;gap:12px;margin:10px 0}.analysis-case-top .card-brief{margin:0}.analysis-case-verdict{font-size:14px;line-height:1.8;margin:12px 0 16px}@media(max-width:640px){.analysis-case-top{grid-template-columns:96px 1fr}.analysis-case-verdict{font-size:13px;margin:10px 0 12px}}@media(prefers-reduced-motion:reduce){.research-action{animation:none;transition:none}.research-action .button-arrow{transition:none}.research-action:hover,.research-action:focus-visible,.research-action:hover .button-arrow,.research-action:focus-visible .button-arrow{transform:none}}
+
+/* Space the summary title independently of optional introduction graphics. */
+.research-synthesis>.section-heading{margin-bottom:28px}
+.research-synthesis h2{line-height:1.5}
+@media(max-width:640px){
+ .research-synthesis>.section-heading{margin-bottom:24px}
+ .synthesis-video{font-size:13px;line-height:1.6;min-height:44px;overflow-wrap:anywhere}
+ .synthesis-video>span:not(.row-arrow){min-width:0}
+ .synthesis-table tbody tr{grid-template-columns:88px minmax(0,1fr);column-gap:8px}
+ .synthesis-table tbody th,.synthesis-table tbody td{padding:11px 0}
+ .synthesis-difference>b,.synthesis-difference>span{font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+ .film-name,.comparison-study .film-name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal;overflow-wrap:anywhere;line-height:1.5;min-height:36px}
+ .role-tag{line-height:1.6}
+ .card-brief,.comparison-brief{font-size:13px!important;line-height:1.8}
+ .research-action,.scene-tab,.scene-source{min-height:44px}
+ .dialog-top button{width:44px;height:44px;flex-shrink:0}
+ .scene-summary,.scene-cell p,.scene-reading p{font-size:13px!important;line-height:1.8}
+ .scene-film{overflow-wrap:anywhere}
+ .comparison-study,.research-card,.scene-cell,.hero>div{min-width:0}
+}
