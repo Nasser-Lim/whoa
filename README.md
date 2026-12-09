@@ -80,3 +80,16 @@ The old SBS PoC is independent and its media, credentials and raw results must n
 ```powershell
 python -m unittest discover -s tests
 ```
+
+
+## Research v2 (2026-12-09)
+
+The report now focuses on popularity mechanisms; SBS adaptation suggestions have been removed. The public [method page](https://nasser-lim.github.io/whoa/method.html) documents five research lenses, their transfer limits, the comparison design and evidence levels. Source definitions live in `docs/data/research.json` and are also supplied to Qwen.
+
+Reports distinguish existing demand/exposure, viewing, discussion and sharing. Each of 3–4 mechanisms must include a claim, supporting evidence, a competing explanation and a falsifiable test. Validators reject unknown inline evidence and theory IDs. A paper is a lens, not proof that a mechanism caused this video's performance. No synthetic virality score is produced.
+
+The two initial cases reuse the 2026-12-09 10:28 KST snapshot. All 60 sampled comments per video were read, versus eight excerpts in v1. A single AI reviewer used explicit multi-label coding rules; counts are descriptive of these non-probability samples only. Independent double coding and inter-rater reliability have not been done. Unverified personal claims were excluded from quotation and causal interpretation. Timing mentions are string matches, not replay counts. Private codebooks preserve sample indices; public evidence provides rules, counts by sampling order and traceable sample IDs.
+
+`research_evidence.py VIDEO_ID` rebuilds cached evidence without an API call. `evidence.py` also includes all bounded comment samples and derived descriptive ratios on new collections. Coding is optional and must correspond to the exact cached sample; it is never transferred to new comments. Qwen drafts and raw responses remain private until `review.py --approve` validates and publishes the allowed fields. The output cap is 6,500 tokens with thinking disabled; no paid fallback or automatic retry.
+
+Next research design: prospectively sample ordinary and low-performing videos alongside popular ones, match format/franchise/language/age, observe 1h/6h/24h/48h/72h/7d, obtain owner Analytics if available, and test alternative explanations. These are a design, not a completed matched study or a running schedule. Public cumulative counts cannot reconstruct missing historic observations or identify a sharing cascade.

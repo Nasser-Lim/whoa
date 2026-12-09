@@ -80,8 +80,10 @@ def build(vid):
     except (RuntimeError, KeyError, IndexError):
         pass
     save(base / "comparisons" / (vid+".json"), comparison)
-    add("limitations", "method", "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 검증할 가설과 SBS 적용 실험을 제시하라.")
+    add("limitations", "method", "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 인기 요인별 경쟁 설명과 반증할 수 있는 관측을 제시하라.")
     output = {"videoId": vid, "snapshotAt": board["collectedAt"], "evidence": evidence}
+    from research_evidence import enrich
+    output = enrich(output, video, samples)
     from analyze import validate_evidence
     validate_evidence(output, 24000)
     save(base / "evidence" / (vid+".json"), output)

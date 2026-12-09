@@ -26,8 +26,21 @@ function details(video){
   body.append(node('div','callout',video.growthStatus==='measured'?`관측 구간의 시간당 조회 증가: ${number(video.viewsPerHour)}회. 인기 원인은 영상 분석 및 비교 검증이 필요합니다.`:'증가 속도는 아직 계산하지 않았습니다. 누적 조회수만으로 현재 급상승을 확정하지 않습니다.'));
   body.append(node('h3',null,'왜 화제가 되었을까?'));
   if(video.miStatus==='complete' && video.analysis){
-    body.append(node('p','analysis-provenance',`MI 장면 분석 · ${video.analysisModel || 'Qwen'} · 분석 기준 ${date(video.analysisSnapshotAt || video.analyzedAt)} KST`));
-    for(const [label,key] of [['영상 관찰','observation'],['인기 요인 가설·적용 실험','hypothesis'],['비교 근거','comparison'],['아직 모르는 것','limitations']]){body.append(node('h3',null,label),cited(video.analysis[key] || '추가 검토가 필요합니다.'));}
+    body.append(node('p','analysis-provenance',`MI 장면 분석 · ${video.analysisModel || 'Qwen'} 초안·근거 검토 · 분석 기준 ${date(video.analysisSnapshotAt || video.analyzedAt)} KST`));
+    const analysis=video.analysis;
+    if(analysis.researchVersion===2){
+      const verdict=node('div','research-verdict');verdict.append(node('b',null,'현재 판단 · 공유 확산은 미확인'),cited(analysis.verdict));body.append(verdict);
+      body.append(node('h3',null,'인기를 설명하는 가설과 경쟁 설명'));
+      const theories={arousal:'감정 각성',curiosity:'정보 격차',distribution:'내용 외 요인',structural:'구조적 바이럴',platform:'선택·시청·만족'};
+      for(const mechanism of analysis.mechanisms || []){
+        const card=node('article','mechanism');card.append(node('span','pill',mechanism.stage),node('h4',null,mechanism.title));
+        const theory=node('a','theory-link',`${theories[mechanism.theory]||'연구 이론'} · 이론과 적용 한계 ↗`);theory.href=`./method.html#${encodeURIComponent(mechanism.theory)}`;theory.target='_blank';theory.rel='noopener noreferrer';card.append(theory);
+        for(const [label,key] of [['어떻게 작동할 수 있나','claim'],['어떤 근거가 있나','support'],['다르게 설명하면','alternative'],['무엇을 보면 판별되나','test']])card.append(node('b','mechanism-label',label),cited(mechanism[key]));
+        body.append(card);
+      }
+    }
+    for(const [label,key] of [['관측 결과와 반응 분포','observation'],['종합 해석','hypothesis'],['비교로 확인해야 할 것','comparison'],['판단의 한계와 다음 관측','limitations']]){body.append(node('h3',null,label),cited(analysis[key] || '추가 검토가 필요합니다.'));}
+    const methodLink=node('a','theory-link','전체 연구 방법·출처 보기 ↗');methodLink.href='./method.html';methodLink.target='_blank';methodLink.rel='noopener noreferrer';body.append(methodLink);
     if(Array.isArray(video.evidence)&&video.evidence.length){
       const panel=node('details','evidence-panel');panel.append(node('summary',null,`분석 근거 ${video.evidence.length}개 펼쳐보기`),node('p','analysis-provenance','MI 장면 요약은 자동 인식 결과입니다. 인물명·자막 등에 오류가 있을 수 있으므로 원본과 함께 확인하세요. 댓글은 표본이며 전체 시청자의 반응을 대표하지 않습니다.'));
       const labels={mi_scene:'MI 장면',metric:'관측 지표',comment:'댓글 표본',method:'분석 범위',comparison_metadata:'참고 영상'};

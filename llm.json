@@ -4,7 +4,7 @@
   "purpose": "Explain trend hypotheses from MI evidence and observed metrics",
   "requiresFreeQuotaOnlyConfirmation": true,
   "paidFallback": false,
-  "maxOutputTokens": 3000,
+  "maxOutputTokens": 6500,
   "enableThinking": false,
   "maxEvidenceCharacters": 24000,
   "publishAutomatically": false

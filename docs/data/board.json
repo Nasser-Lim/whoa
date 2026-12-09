@@ -114,28 +114,68 @@
       "miStatus": "complete",
       "source": "mostPopular",
       "analysis": {
-        "observation": "소니픽쳐스코리아의 공식 티저는 수집 시점 누적 조회 711,409회, 좋아요 10,484건, 댓글 1,185건을 기록했다 [metrics]. 약 26분 관측 구간의 시간당 조회 증가 환산값은 약 4,707회로, 하루 전체 추세를 뜻하지 않는다 [growth]. MI는 가족의 과거와 감정으로 시작해 위기와 화려한 액션으로 전환되는 구성을 포착했다. 끝부분의 인물명·개봉 자막 등 자동 인식의 세부 정확도는 원본 확인이 필요하다 [scene_1][scene_2][scene_8][scene_10][mi_scope]. 인용한 댓글에서는 속편을 오래 기다렸다는 기대와 이전 작품에 대한 애정이 확인된다 [comment_relevance_2][comment_relevance_3][comment_relevance_4].",
-        "hypothesis": "오랫동안 기다린 속편이라는 기대감이 영상에 관심을 갖게 한 요인일 수 있다. 다만 댓글 표본만으로 팬덤과 편집 중 어느 쪽의 기여가 더 큰지는 판단할 수 없다 [comment_relevance_4][comment_time_1][limitations]. 가족의 감정에서 위기와 액션으로 이어지는 구성도 다음 전개에 대한 궁금증을 만들었을 가능성이 있지만, 실제 시청 유지 효과는 미확인이다 [scene_1][scene_8]. 광고·외부 이슈·추천 노출도 대안 설명이다 [limitations]. SBS 적용 실험: 동일 프로그램·길이·제목·썸네일을 유지하고 감정 중심 도입과 결과 선공개 도입을 비교한다. 가능하면 무작위로 나눈 시청자에게 노출하고 초반 유지율·완주율을 보며, 단순히 두 영상을 동시에 올리는 방식은 통제 실험으로 해석하지 않는다.",
-        "comparison": "같은 채널의 최근 60~300초 영상 중 참고 메타데이터 3건을 수집했다 [comparison_1][comparison_2][comparison_3]. 같은 제목의 다른 영상 ID도 포함되어 있어 별도 편집본인지 중복 업로드인지 먼저 확인해야 한다 [comparison_2]. 다른 작품과는 팬덤·게시 경과시간·마케팅 조건이 달라 누적 조회수만으로 편집 효과를 비교할 수 없다. 영상 내용이나 동일 경과시간 성과를 비교한 대조군은 아직 확보하지 못했다.",
-        "limitations": "시청 유지율, 공유·저장 수, 광고 집행 내역, 추천 알고리즘 유입 비율, 외부 링크 트래픽, 팬덤 규모 사전 데이터가 모두 미확보 상태이므로 인과적 성공 요인을 확정할 수 없다 [limitations]. 댓글은 relevance/time 각 최대 4개씩 총 8개만 인용되었으며 전체 1,185건의 반응 분포를 대표하지 않는다 [comment_method]. MI 장면 요약은 인물명·자막 인식 오류 가능성이 있고 900자 제한으로 일부 내용이 생략되었으므로 플롯 해석에 불확실성이 존재한다 [mi_scope]. 브랜드 인지도·시리즈 기대감·개봉 시기 효과와 영상 편집 자체의 영향을 현 자료만으로는 분리할 수 없으며, 제목·썸네일의 클릭 기여도 역시 실험 없이 판단 불가하다 [limitations].",
+        "observation": "게시 후 약 41시간 시점의 단일 스냅샷에서 누적 조회 711,409회, 좋아요 10,484건, 댓글 1,185건이며 조회 1,000회당 좋아요 14.74건·댓글 1.67건이다 [metrics][research_metrics]. 실제 관측 구간은 약 26분으로 시간당 4,706.9회는 그 구간의 평균 증가일 뿐이며, 누적 성과와 현재 성장 속도는 서로 다른 지표다 [growth]. 표본 60개(관련도순 30·최신순 30) 중 후속작 공개·기다림 표현이 21건, 구체적 작화·음악·연출 감상이 13건, 이야기 추측 4건, 남에게 알리고 싶은 의향 2건으로 단일 검토자의 탐색적 복수 코딩이다 [comment_coding][comment_method]. 표본에는 제작 과정에 대한 미확인 주장과 지연 불만과 무관한 농담도 섞여 있어 일방적 호응으로만 읽을 수 없다 [sample_36][sample_60].",
+        "hypothesis": "이 사례는 ‘가족의 감동이 바이럴을 만들었다’보다 두 층으로 읽는 편이 근거에 맞는다. 첫째, 팬에게 새 티저는 기다리던 후속작 소식이다. 21/60건의 기다림 표현은 그 수요가 표본에 존재함을 보여주지만, 노출되기 전 클릭 동기까지 측정한 것은 아니다 [comment_coding]. 둘째, 작화·음악·색채를 특정한 감상 13건과 전개 추측 4건은 이미 관심을 가진 사람이 영상에서 더 보고 이야기할 소재를 찾는다는 정황이다 [sample_21][sample_25][sample_30][sample_17]. 따라서 유입을 만드는 기존 수요와 시청 후 감상을 만드는 영상의 세부를 분리해서 검증해야 한다. 두 기능을 ‘좋아서 떴다’ 하나로 합치면 편집의 기여를 과대평가하기 쉽다 [limitations].",
+        "comparison": "같은 제목·길이의 별도 업로드가 약 8분 차이로 게시되어 누적 688,240회를 기록했다는 점이 우선 확인할 비교 단서다 [comparison_2][metrics]. 단, 같은 영상인지 다른 버전인지 원본 확인이 먼저이며 확인 전에는 중복 업로드로 단정하지 않는다. 사실상 같은 내용이면 내용의 우열보다 업로드 위치·홍보·유입 경로 차이를 탐색하는 짝으로 쓸 수 있지만, 업로드별 무작위 노출이 아니므로 인과 실험은 아니다. 다른 작품 예고편은 팬덤과 게시 경과시간이 달라 현재 누적 수치로 편집 효과를 비교할 수 없다 [comparison_1][comparison_3]. 동일 작품·형식·경과시간으로 맞춘 자료가 생길 때까지 초과 성과는 계산하지 않는다.",
+        "limitations": "이 영상은 이미 게시 약 41시간이 지난 스냅샷이다. 과거 24시간 조회수는 확보하지 않았으므로 복원하지 않고, 앞으로의 실제 관측 간격으로 증가 곡선을 쌓아야 한다 [research_metrics][growth]. 유입원·CTR·유지율·공유는 채널 소유자의 Analytics가 필요하며, 공개 지표와 구체적 감상 댓글로 대신 추정하지 않는다 [limitations]. 같은 게시 기간의 댓글 전체 목록이 확보되면 그 목록 안에서 무작위 추출하고 관련도순/최신순 표본과 비교하되, 여전히 댓글 작성자만의 자료라는 점은 남는다 [comment_method]. 현재 코딩은 단일 AI 검토이며 원본 확인과 독립 재코딩이 필요하다 [comment_coding][mi_scope]. 남에게 알리고 싶다는 2건 중 한 댓글은 더 알려지면 표 예매가 어렵다는 상반된 마음도 표현하므로, 팬의 호감이 자동으로 공유 행동으로 이어진다고 볼 수 없다 [sample_6][sample_14].",
         "evidenceIds": [
-          "metrics",
-          "growth",
-          "scene_1",
-          "scene_2",
-          "scene_5",
-          "scene_8",
-          "scene_10",
-          "comment_relevance_2",
-          "comment_relevance_3",
-          "comment_relevance_4",
-          "comment_time_1",
+          "comment_coding",
           "comment_method",
           "comparison_1",
           "comparison_2",
           "comparison_3",
+          "growth",
           "limitations",
-          "mi_scope"
+          "metrics",
+          "mi_scope",
+          "research_metrics",
+          "sample_14",
+          "sample_17",
+          "sample_18",
+          "sample_21",
+          "sample_25",
+          "sample_30",
+          "sample_36",
+          "sample_39",
+          "sample_43",
+          "sample_46",
+          "sample_50",
+          "sample_6",
+          "sample_60",
+          "scene_1",
+          "scene_2",
+          "scene_3"
+        ],
+        "researchVersion": 2,
+        "verdict": "현재 가장 뚜렷한 것은 오래 기다린 팬의 반응이다. 작화·음악의 세부를 찾아 설명하는 반응도 있어, 단순한 속편 공지 이상의 감상·해석 가치는 보인다. 어느 쪽이 조회 증가를 얼마나 만들었는지는 미확인이다. [comment_coding]",
+        "mechanisms": [
+          {
+            "title": "기다리던 소식 자체가 유입 동기가 되었을 가능성",
+            "stage": "유입",
+            "theory": "distribution",
+            "claim": "기존 팬에게 후속작 티저 공개는 확인하고 싶은 새 소식이다. 공개 알림이나 커뮤니티 글을 접했을 때 재생할 동기가 될 수 있지만 실제 노출 경로는 아직 모른다.",
+            "support": "표본 60건 중 21건이 공개·기다림을 명시하고 '드디어', '몇 년 기다렸다'가 반복된다 [comment_coding][sample_39][sample_46]. 다만 이는 시청 후 선택적 반응이므로 클릭 원인의 직접 증거는 아니고 지지 강도는 중간이다.",
+            "alternative": "전작 팬의 자발적 대기 외에 유료 홍보나 추천 노출 확대가 같은 조회 증가를 만들 수 있다. 같은 제목의 별도 업로드도 있어 영상 하나의 내용만으로 설명하기 어렵다 [comparison_2][limitations].",
+            "test": "팬 여부를 별도로 확인한 표본에서 같은 노출 조건의 재생 선택을 비교한다. 팬에서 선택이 더 강하고 공개 전 대기·검색 자료도 맞물리면 설명이 보강된다. 그 차이가 없으면 ‘기다림’만으로 유입을 설명하기 어렵다. 비구독자도 팬일 수 있어 비구독 추천 유입만으로 반증하지 않는다."
+          },
+          {
+            "title": "짧은 순간을 찾아 설명하게 만드는 시각·음악의 보상",
+            "stage": "시청 지속",
+            "theory": "arousal",
+            "claim": "장면을 멋지다고 느끼는 데서 끝나지 않고, 어떤 색·의상·음악의 연결이 인상적인지 짚어 설명하는 반응이 있다. 이러한 놀라움·감탄은 자세히 보기와 대화의 동기가 될 수 있다. 감정 각성 이론은 이 가능성을 설명하는 틀이며 각성이나 공유가 실제 측정된 것은 아니다.",
+            "support": "작화·음악·연출 감상은 13/60건이다. 소리와 컷의 연결, 의상 전환, 조명 색을 지목한 댓글이 구체적 관찰에 해당한다. 해당 장면에 대한 시청자의 해석이지 모두 원본에서 검증된 사실은 아니다 [sample_21][sample_25][sample_30][comment_coding]. 내용과 반응의 연결은 보이지만 실제 시청 지속 효과에 대한 지지는 약하다.",
+            "alternative": "팬이 원래 음악을 찾아듣거나 화면을 캡처하러 오는 목적성 시청일 수 있고, 화려하다는 인상만으로 유지율이 높다고 볼 수 없다 [sample_18][limitations].",
+            "test": "댓글이 지목한 구간의 재시청/유지 패턴과 별도로 수집한 감탄·놀라움 평정을 확인한다. 그 구간에서 반응이 재현되지 않으면 ‘세부 연출의 보상’ 설명이 약해진다. 반복 재생이 있어도 혼란 때문에 되돌아본 것인지 감상 목적이었는지 추가 확인한다."
+          },
+          {
+            "title": "기존 설정을 아는 팬이 미해결 문제를 풀어보는 참여",
+            "stage": "토론·공유",
+            "theory": "curiosity",
+            "claim": "가족의 과거를 보여준 뒤 아버지를 구하는 문제와 위기를 연결한다. 전작의 설정을 아는 팬은 ‘어떻게 둘 다 해결할까’라는 빈칸을 채우며 추측할 수 있다. 이는 시청 후 해석 참여의 가설이며, 영상 안 장면이 최초 클릭을 만들었다고 소급하지 않는다. [scene_1][scene_2][scene_3]",
+            "support": "아버지를 구하려는 장면 설명과, 두 조건을 함께 만족시키는 전개를 제안한 댓글이 대응한다. 다만 추측 분류는 4/60건으로 표본의 작은 부분이다 [scene_2][scene_3][sample_17][sample_43][comment_coding]. MI 자막은 인식 오류 가능성이 있어 정확한 설정은 보류한다 [mi_scope].",
+            "alternative": "같은 댓글은 정보 격차보다 오랜 기다림의 흥분이나 전작 지식 과시일 수 있고, 신규 시청자에게는 맥락 없는 모호함으로 작동해 오히려 이탈을 낳을 수도 있다 [sample_50][mi_scope].",
+            "test": "팬과 비팬에게 같은 장면을 보여주고 어떤 질문이 남는지, 추가 설명을 찾아보는지 관찰한다. 팬에서 해당 딜레마를 이해하고 해석 참여가 늘면 팬 대상 정보 격차 설명이 지지된다. 팬조차 질문을 재현하지 못하거나 단순 액션만 기억하면 약해진다. 비팬에서도 통하는지는 별도 일반화 문제다."
+          }
         ]
       },
       "evidence": [
@@ -235,59 +275,6 @@
           "text": "MI 장면 요약 10개를 사용한다. MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
         },
         {
-          "id": "comment_relevance_1",
-          "type": "comment",
-          "text": "relevance 정렬 표본 댓글: “그냥 이 시리즈가 스파이더맨 영상물 고트임 ㅋㅋ” (수집 시 좋아요 1245). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "ZW6yxa1uVLw"
-        },
-        {
-          "id": "comment_relevance_2",
-          "type": "comment",
-          "text": "relevance 정렬 표본 댓글: “마일스 도대체 몇년 묶여있냐” (수집 시 좋아요 2014). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "ZW6yxa1uVLw"
-        },
-        {
-          "id": "comment_relevance_3",
-          "type": "comment",
-          "text": "relevance 정렬 표본 댓글: “님들 그거 앎? 이거 개봉할때면 1편이 9년전임” (수집 시 좋아요 2928). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "ZW6yxa1uVLw"
-        },
-        {
-          "id": "comment_relevance_4",
-          "type": "comment",
-          "text": "relevance 정렬 표본 댓글: “진짜 3편만 잘 나온다면 역대 히어로 영화 트릴로지 중 1등으로 꼽고 싶을 정도의 영화 ㅠㅠㅠㅠㅠ 1, 2편 너무 재밌게 봤는데 드디어 3편이 나오는구나” (수집 시 좋아요 1049). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "ZW6yxa1uVLw"
-        },
-        {
-          "id": "comment_time_1",
-          "type": "comment",
-          "text": "time 정렬 표본 댓글: “이것만기다려왔다면...믿어줄래?” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "ZW6yxa1uVLw"
-        },
-        {
-          "id": "comment_time_2",
-          "type": "comment",
-          "text": "time 정렬 표본 댓글: “1:52 토드 맥컬레인 스타일 슈트” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "ZW6yxa1uVLw"
-        },
-        {
-          "id": "comment_time_3",
-          "type": "comment",
-          "text": "time 정렬 표본 댓글: “뭔가 좀 더 아케인깔이 들어간 느낌이네” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "ZW6yxa1uVLw"
-        },
-        {
-          "id": "comment_time_4",
-          "type": "comment",
-          "text": "time 정렬 표본 댓글: “개 ㅈ같고 맘에 안드는 '스파이더맨은 불행해야한다'를 온 힘을 다해 이겨보려고 하는거 같은 주인공이라 맘에 듬.” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "ZW6yxa1uVLw"
-        },
-        {
-          "id": "comment_method",
-          "type": "method",
-          "text": "댓글은 relevance/time 각 최대 30개를 요청해 중복 제거 후 60개를 확보하고 각 정렬 앞부분 최대 4개씩 인용했다. 답글은 수집하지 않았다. 표본 편향·중복 응답이 있어 반응 비율, 전수 빈도, 반응의 원인을 추정할 수 없다. 수집 오류 0건."
-        },
-        {
           "id": "comparison_1",
           "type": "comparison_metadata",
           "text": "동일 채널의 최근 업로드 중 길이 60~300초 조건의 참고 영상: [더 초즌: 그 십자가] 공식 예고편. 게시 2026-12-08T01:40:21Z, 길이 139초, 누적 조회 340. 영상 내용·동일 경과시간 성과는 분석하지 않았고 매칭된 대조군이 아니다.",
@@ -308,12 +295,387 @@
         {
           "id": "limitations",
           "type": "method",
-          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 검증할 가설과 SBS 적용 실험을 제시하라."
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 검증할 가설과 경쟁 설명·반증 조건을 제시하라."
+        },
+        {
+          "id": "sample_1",
+          "type": "comment",
+          "text": "relevance 표본 1: 그냥 이 시리즈가 스파이더맨 영상물 고트임 ㅋㅋ",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_2",
+          "type": "comment",
+          "text": "relevance 표본 2: 마일스 도대체 몇년 묶여있냐",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_3",
+          "type": "comment",
+          "text": "relevance 표본 3: 님들 그거 앎? 이거 개봉할때면 1편이 9년전임",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_4",
+          "type": "comment",
+          "text": "relevance 표본 4: 진짜 3편만 잘 나온다면 역대 히어로 영화 트릴로지 중 1등으로 꼽고 싶을 정도의 영화 ㅠㅠㅠㅠㅠ 1, 2편 너무 재밌게 봤는데 드디어 3편이 나오는구나",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_5",
+          "type": "comment",
+          "text": "relevance 표본 5: 마무리만 잘 되면 시리즈가 아니라 시네마 전체 역사상 고트 트릴로지 중 하나로 평가받을 수 있음. 그만큼 1, 2편 완벽했음.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_6",
+          "type": "comment",
+          "text": "relevance 표본 6: 진짜 이 초초초초띵작들을 많은 사람들이 봐줬으면 좋겠음 ㅠㅠ 애니메이션이라서 음.. 하고 안보는 사람들이 넘 많더라",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_7",
+          "type": "comment",
+          "text": "relevance 표본 7: 브뉴데 이후 다음을 부탁한다. \"마일즈\"",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_8",
+          "type": "comment",
+          "text": "relevance 표본 8: 작화를 20년은 미리 앞당겨서 만든것같네.. 널 4년 기다렸다",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_9",
+          "type": "comment",
+          "text": "relevance 표본 9: 솔직히 둠스데이보다 이것만 기다렸으면 개추 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_10",
+          "type": "comment",
+          "text": "relevance 표본 10: 이것만 기다려왔다면...믿어줄래??",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_11",
+          "type": "comment",
+          "text": "relevance 표본 11: 1:13 (이부분 진짜 감동)",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_12",
+          "type": "comment",
+          "text": "relevance 표본 12: 0:57 이와중에 놓치지 않는 마블식 유머 ㅋㅋ",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_13",
+          "type": "comment",
+          "text": "relevance 표본 13: 스파이더맨 트릴로지 goat되기까지 6개월 남았네",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_14",
+          "type": "comment",
+          "text": "relevance 표본 14: 이거 진심 우리나라에서 더 많이 알려져야 하는데...아냐 그러면 아이맥스 예매 힘들어...아냐 그래도 더 알려져야 되...아냐 예매 힘들어...",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_15",
+          "type": "comment",
+          "text": "relevance 표본 15: 2:06 1편 낙하씬이랑 오마주 되는거 지리네..",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_16",
+          "type": "comment",
+          "text": "relevance 표본 16: 큰거 온다. 숨 참아라.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_17",
+          "type": "comment",
+          "text": "relevance 표본 17: 프라울러 마일즈가 스파이디 마일즈 아빠 구해주고 영웅이 되면 마일즈 모랄레스가 소중한 사람을 잃는 캐논 이벤트 성립 + 아버지 생존 두 조건 모두 가능하겠네",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_18",
+          "type": "comment",
+          "text": "relevance 표본 18: 예고편만 어디 캡쳐해도 내 컴퓨터 메인화면으로 쓸수 있을듯",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_19",
+          "type": "comment",
+          "text": "relevance 표본 19: 1:54 벌써 노래 좋은거 봐라",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_20",
+          "type": "comment",
+          "text": "relevance 표본 20: 1:54 superhero 나올때 진짜 걍 지려버림;;; 빌런 마일즈랑 찰떡이네",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_21",
+          "type": "comment",
+          "text": "relevance 표본 21: 1:28 줄 끊어지는 소리에 팅 하고 끊는거 미쳤다 이 시리즈는 뭔 음악으로 예술을 두배이벤트 해버리네",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_22",
+          "type": "comment",
+          "text": "relevance 표본 22: 이 집도 어머니 덕분에 다시 뭉치는 그림이네 개봉일이 무진장 늦춰졌지만 그래도 나와서 다행",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_23",
+          "type": "comment",
+          "text": "relevance 표본 23: 살아갈 이유가 또 하나 생겼네",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_24",
+          "type": "comment",
+          "text": "relevance 표본 24: 미국 애니 역사상 goat",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_25",
+          "type": "comment",
+          "text": "relevance 표본 25: 1:27 전작부터 느끼지만 진짜 그림 연출로 캐릭터를 표현하는게 진짜 감탄나온다. 손 짚기 전까지는 평범한 털코트 였다가 닿는 순간 펑크룩으로 바뀌면서 캐릭터가 변한걸 예고편에서 이렇게 설명하네",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_26",
+          "type": "comment",
+          "text": "relevance 표본 26: 진짜..마스터피스 각잡고 퀄 뽑아줘서 고맙다..더 기다릴 일은 없겠지만..! 기대 잔득 할게..N차 제대로 해줄게 ㅠㅠ",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_27",
+          "type": "comment",
+          "text": "relevance 표본 27: 결말만 잘 내면 히어로물 goat급 가능하다 본다",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_28",
+          "type": "comment",
+          "text": "relevance 표본 28: 쿠키 예상 : 다 끝나고 쿠키로 이제 애니에서 현실로 변하면서 마일로는 스파이더맨으로 돌아옵니다 라고 뜨고 마무리",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_29",
+          "type": "comment",
+          "text": "relevance 표본 29: 마일스 스타일은 9년 전에 나온 1편을 지금 봐도 까리할 거 같음 조던1 하이 신은게 존나 까리해서 조던 사러 홍대 조던 매장 간 기억 나네",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_30",
+          "type": "comment",
+          "text": "relevance 표본 30: 2:16 얼굴에 비치는 조명이 파랑과 빨강인 연출을 보면 해당 지구의 마일즈가 원래 스파이더맨이 됐어야했다는걸 의미하는 연출인듯 참고로 1편에서 마일즈가 거미에 물린 후 처음 피터파커를 만나 스파이더센스가 감지될때 마일즈의 배경색상이 프라울러색상인 초록과보라였음",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_31",
+          "type": "comment",
+          "text": "time 표본 31: 이것만기다려왔다면...믿어줄래?",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_32",
+          "type": "comment",
+          "text": "time 표본 32: 1:52 토드 맥컬레인 스타일 슈트",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_33",
+          "type": "comment",
+          "text": "time 표본 33: 뭔가 좀 더 아케인깔이 들어간 느낌이네",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_34",
+          "type": "comment",
+          "text": "time 표본 34: 개 ㅈ같고 맘에 안드는 '스파이더맨은 불행해야한다'를 온 힘을 다해 이겨보려고 하는거 같은 주인공이라 맘에 듬.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_35",
+          "type": "comment",
+          "text": "time 표본 35: 아무래도 1.43 비율로 나올 것 같은데... 용아맥 박터지겠지? 시간대를 많이 받지 않을 것 같아서 예매가 생각보다 힘들 것 같은 느낌이...",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_36",
+          "type": "comment",
+          "text": "time 표본 36: 이거 3d 담당자들 빤스런(퇴직) 한거로 아는데 머가리가 문제여서 그런거로 아는데 이거머 해결됨? 희안하게 2 나왔을때는 와 퇴직해서 ㅈ망했다 !! 아니 먼 이상한 헌트릭스 같은걸 만들고있냐? 였는데 지금은 와 스파이더맨 늦게 나와서 헌트릭스2도 늦게 나온다 !! 우효옷!! 가 되었다 소니 돈 번거 다 이상한 마블 드라마 영화로 까먹어서 이러는건가? 지가 젤 돈 많이 버는 스파이더맨 갖고 있",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_37",
+          "type": "comment",
+          "text": "time 표본 37: 드디어!!!!!",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_38",
+          "type": "comment",
+          "text": "time 표본 38: 인류 역사상 영상물 GOAT",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_39",
+          "type": "comment",
+          "text": "time 표본 39: 와 3편이 드디어 나오는구나 ㅠㅠㅠㅠㅠ",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_40",
+          "type": "comment",
+          "text": "time 표본 40: 다들 to me my X-Men 할 때 나는 마일스 모랄레스면 개추",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_41",
+          "type": "comment",
+          "text": "time 표본 41: 이편이 벐서 사년전인가...ㅋㅋ샘스파보다 위라 생각함 이 시리즈가",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_42",
+          "type": "comment",
+          "text": "time 표본 42: 이것만 기다렸다!! 흑흑",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_43",
+          "type": "comment",
+          "text": "time 표본 43: 마일스-1610 : 안 돼! 너가 나 대신 죽게 둘 수는 없어! 어째서? 마일스-42 : 네가 그랬지 내가 영웅이라고. 난 영웅이 하는 일을 하려는 것뿐이야. 너도 네 할 일을 해. 아빠를 구해.",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_44",
+          "type": "comment",
+          "text": "time 표본 44: 아 보고싶다!!!",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_45",
+          "type": "comment",
+          "text": "time 표본 45: 아니 뭐 어떻게 해야 3편이 이렇게 오래걸림",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_46",
+          "type": "comment",
+          "text": "time 표본 46: 아 존나 기다렸다고!!!!!!",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_47",
+          "type": "comment",
+          "text": "time 표본 47: 아 드디어나오는구나 진짜 쌉기대중 서사 스토리 빌드업 캐릭터 개성 뒤지게 맛있게 뽑힌 작품인데 진짜 결말 잘 마무리되었으면함",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_48",
+          "type": "comment",
+          "text": "time 표본 48: 내가 진짜 이거 기다렸는데 이게 드디어 나오네",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_49",
+          "type": "comment",
+          "text": "time 표본 49: 아 좋다 .....",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_50",
+          "type": "comment",
+          "text": "time 표본 50: 1편은 기억나는데 2편이 가물가물하네 한 번 더 봐야지",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_51",
+          "type": "comment",
+          "text": "time 표본 51: 미쳤다 그냥",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_52",
+          "type": "comment",
+          "text": "time 표본 52: 제발저지금보고싶어요지금당장보여주세요제발보고샆어요제발",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_53",
+          "type": "comment",
+          "text": "time 표본 53: 이것만 기다렸다면 믿어줄래?",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_54",
+          "type": "comment",
+          "text": "time 표본 54: 와 드디어",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_55",
+          "type": "comment",
+          "text": "time 표본 55: 죽겠다 시바..",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_56",
+          "type": "comment",
+          "text": "time 표본 56: 또 노래 레전드로 냈노 ㅠㅠ",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_57",
+          "type": "comment",
+          "text": "time 표본 57: 아니... 내가 몇년을 기다렸는데 또 기다려야 되냐ㅠㅠ",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_58",
+          "type": "comment",
+          "text": "time 표본 58: 제발 네오파르돈",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_59",
+          "type": "comment",
+          "text": "time 표본 59: 인간이 그린게 맞나 싶을정도의 작화",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "sample_60",
+          "type": "comment",
+          "text": "time 표본 60: 처음에 애기 안겨있을때 메시가 야말 안고있는건줄 ㅋㅋ",
+          "sourceVideoId": "ZW6yxa1uVLw"
+        },
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "중복 댓글 ID 제거 후 60개; 관련도순 30, 최신순 30. 서로 다른 댓글 ID가 같은 작성자인지는 확인하지 않았다. 전체 표본을 검토하되 공개 인용은 220자로 제한한다. 답글 미수집, 비확률 표본, 정렬별 편향이 있다. 표본 내 건수만 계산하며 전체 시청자 비율·인과·통계적 유의성을 주장하지 않는다. 미확인 인물 근황을 포함한 0개는 내용 인용에서 제외했지만 수집 분모에는 남긴다."
+        },
+        {
+          "id": "research_metrics",
+          "type": "metric",
+          "text": "스냅샷 기준 게시 후 40.96시간. 조회 1,000회당 좋아요 14.74건, 조회 1,000회당 댓글 1.67건. 단순 누적 건수 비율로 중복 재생·댓글 및 노출 차이가 남는다. CTR, 유지율, 고유 시청자의 반응 확률 또는 인과 효과가 아니다."
+        },
+        {
+          "id": "comment_coding",
+          "type": "method",
+          "text": "전체 표본을 읽은 단일 AI 검토자의 탐색적 복수 코딩. 독립 이중 코딩·신뢰도 검증 미실시. 미분류는 표현이 없다는 뜻이며 반대 감정이라는 뜻이 아니다. 범주별 합은 중복될 수 있다. 후속작 공개·기다림: 21/60 (관련도 9/30, 최신 12/30). 기준: 공개/완결 시점, 오래 기다림, 드디어 나온다는 표현을 명시한 댓글. 일반적 칭찬·기대만으로는 포함하지 않음.. 해당 표본 ID: sample_2, sample_3, sample_4, sample_8, sample_9, sample_10, sample_13, sample_22, sample_26, sample_31, sample_37, sample_39, sample_41, sample_42, sample_45, sample_46, sample_47, sample_48, sample_53, sample_54, sample_57 | 구체적 작화·음악·연출 감상: 13/60 (관련도 9/30, 최신 4/30). 기준: 작화, 화면 구성, 색, 의상, 음악 또는 전작 시각적 연결을 특정. 작품 전체에 대한 최고/명작 칭찬은 제외.. 해당 표본 ID: sample_8, sample_15, sample_18, sample_19, sample_20, sample_21, sample_25, sample_29, sample_30, sample_32, sample_33, sample_56, sample_59 | 이야기·설정 추측: 4/60 (관련도 3/30, 최신 1/30). 기준: 앞으로의 전개나 시각적 단서의 의미를 해석·예측. 단순 인물 식별은 제외.. 해당 표본 ID: sample_17, sample_28, sample_30, sample_43 | 남에게 알리고 싶은 의향: 2/60 (관련도 2/30, 최신 0/30). 기준: 더 많은 사람에게 알려지거나 보기를 바란다는 명시적 표현. 실제 공유 행동으로 보지 않음.. 해당 표본 ID: sample_6, sample_14 | 시간표기 포함 댓글: 9/60. 자동 문자열 검출이며 실제 반복 재생의 측정치가 아니다."
         }
       ],
       "analysisModel": "qwen4-max",
-      "analyzedAt": "2026-12-09T01:34:19.797170+00:00",
-      "reviewedAt": "2026-12-09T01:36:13.728347+00:00",
+      "analyzedAt": "2026-12-09T02:01:38.697226+00:00",
+      "reviewedAt": "2026-12-09T02:05:13.907347+00:00",
       "analysisSnapshotAt": "2026-12-09T01:28:34.909043+00:00"
     },
     {
@@ -381,25 +743,88 @@
       "miStatus": "complete",
       "source": "mostPopular",
       "analysis": {
-        "observation": "워너브라더스코리아의 공식 예고편은 수집 시점 길이 176초, 누적 조회 223,401회, 좋아요 1,566건, 댓글 518건이었다 [metrics]. 약 26분 관측 구간의 시간당 조회 증가 환산값은 약 64,728회이며, 실시간 속도나 하루 전체 추세는 아니다 [growth]. MI는 파괴된 도시에서 익숙한 괴수의 위기와 행방에 관한 질문을 제시한 뒤, 새로운 위협과 전투 장면을 보여주는 구성을 포착했다 [scene_1][scene_2][scene_3][scene_4]. 인용한 댓글에는 이전 배우에 대한 추모 표현과 캐릭터·세계관 관련 유머가 나타나지만, 댓글의 사실 관계와 전체 시청자의 반응은 별도 검증이 필요하다 [comment_relevance_1][comment_relevance_2][comment_relevance_4][comment_method].",
-        "hypothesis": "기존 캐릭터가 위기에 처했다는 설정과 익숙한 세계관의 확장이 팬들의 궁금증을 만들었을 가능성이 있다 [scene_2][scene_3][comment_relevance_2]. 댓글에서 보이는 팬덤의 정서적 관심도 확산에 기여했을 가설이 있지만, 공유나 재방문이 실제로 늘었는지는 알 수 없다 [comment_relevance_1][limitations]. 광고 집행과 외부 마케팅, 추천 노출도 대안 설명이며 인기 차트에 포함됐다는 사실만으로 유입 경로를 알 수는 없다 [metrics][limitations]. SBS 적용 실험: 동일 소재의 짧은 클립에서 액션·결과만 먼저 보여주는 버전과 인물의 위기를 질문으로 제시하는 버전을 비교한다. 가능하면 시청자를 무작위로 나누고 노출 조건을 맞춰 초반 유지율과 완주율을 측정하며, 공개 채널에 동시 게시한 성과 차이는 탐색 결과로만 해석한다.",
-        "comparison": "동일 채널의 최근 60~300초 영상 중 다른 작품의 예고편·홍보 영상 메타데이터를 참고로 수집했다 [comparison_2][comparison_3]. 작품과 팬덤, 게시 시기, 노출 조건이 달라 누적 조회수를 직접 비교해 편집 효과를 판단할 수 없다. 참고 영상의 실제 내용과 동일 경과시간 성과를 분석한 매칭 대조군은 없으므로 인과적 비교는 아직 불가능하다.",
-        "limitations": "시청 유지율, 공유·저장 수, 광고 집행량, 추천 알고리즘 유입 비율, 외부 링크 유입, 팬덤 규모 및 제작사 마케팅 노출량이 확보되지 않았다 [limitations]. MI 장면 요약은 인물 이름·작품 설정·화면 자막 인식에 오류가 있을 수 있으며 일부 문장이 생략되었으므로 플롯을 단정하지 않는다 [mi_scope]. 댓글은 relevance/time 각 최대 30개 표본으로 전체 시청자 반응을 대표하지 않으며, 반응 비율·원인을 추정할 수 없다 [comment_method]. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없고, 제목·썸네일을 직접 실험하지 않았으므로 인과적 성공 요인을 확정할 수 없다 [limitations].",
+        "observation": "Warner Bros. Korea 채널에 2026-12-08T17:00Z 게시된 176초 예고편으로, 스냅샷 기준 게시 후 약 8.48시간 경과 시점에 누적 조회 223,401회, 좋아요 1,566건, 댓글 518건이다 [metrics]. 관측 구간(약 26분) 동안 시간당 조회 증가 약 64,728회가 계산되었으나 이는 짧은 구간의 평균이며 24시간 추세가 아니다 [growth]. 조회 1,000회당 좋아요 7.01건·댓글 2.32건은 단순 비율로 CTR이나 만족도 측정이 아니다 [research_metrics]. 60개 댓글 표본(관련도순 30, 최신순 30)에서 명시적 비판·우려가 13건, 제목 노래 연상 농담이 6건(전부 최신순), 구원-파괴 모순 농담이 5건, 새 설정 질문·추측이 3건으로 분포하며, 미확인 인물 근황 포함 8건은 인용에서 제외되었다 [comment_coding][comment_method].",
+        "hypothesis": "사전 기대를 표현한 댓글은 있지만 그것만으로 팬덤이 초기 조회의 주원인이라고 순위를 매길 수는 없다 [sample_13][sample_24]. 더 구체적인 특징은 익숙한 캐릭터의 위기를 두고 질문·농담·불만이 동시에 나온다는 점이다. 새 설정 질문·추측은 3/60건, CG·외형·캐릭터 비중 등에 대한 비판·우려는 13/60건이므로 ‘좋은 반응이 많아서 인기’로 요약하면 중요한 반응을 놓친다 [comment_coding]. 구원과 도시 파괴의 모순을 농담으로 바꾸는 5건과 제목의 노래·가수 연상 6건은 이야기 전체를 해설하지 않아도 대화에 끼어들 소재가 있다는 정황이다 [sample_4][sample_5][sample_44][comment_coding]. 다만 농담 6건이 최신순에만 있다는 사실은 정렬별 표본 차이이며, 후기 일반 시청자 유입이나 시청하지 않은 반응이라는 증거는 아니다 [comment_method].",
+        "comparison": "같은 제목의 다른 영상 ID와 다른 작품 예고편 메타데이터가 있지만 동일 경과시간 성과나 내용 대조가 없어 매칭 대조군은 아니다 [comparison_1][comparison_2][comparison_3]. 먼저 같은 제목 영상이 동일 편집인지 확인하고, 동일 작품의 티저/1차 예고편 구분과 홍보 노출 조건을 기록한다. 이전 시리즈의 예고편과 비교할 때도 팬층·배급·개봉 시기·노출량이 바뀌므로 조회 차이를 편집 효과나 팬덤 성장으로 바로 분해할 수 없다. 비슷한 조건에서 낮은 성과를 낸 예고편도 포함해 위기 설정·시각적 규모·댓글 유머가 흔한 특징인지 확인해야 한다.",
+        "limitations": "약 8.5시간 시점의 누적 지표와 약 26분 조회 증가만 있어 성장 단계와 유입원을 확정할 수 없다 [research_metrics][growth]. 앞으로 같은 게시 경과시간의 비교 관측을 쌓고, 가능하면 채널 소유자의 노출·CTR·유지율·유입원·공유 자료와 연결한다 [limitations]. 검색·추천·알림은 팬 여부와 같지 않으므로 팬덤 효과를 가르려면 사전 관심을 별도로 확인해야 한다. 공개 댓글은 의견 표현의 자료일 뿐 공유 경로가 아니며, 외부 링크 유입도 대형 계정의 한 번 노출인지 다단계 전달인지 구분해야 한다 [comment_method][limitations]. 단일 AI 코딩, MI의 자막·인물 인식 오류, 미확인 근황 주장 제외가 해석 범위에 영향을 준다 [comment_coding][mi_scope][comment_method].",
         "evidenceIds": [
-          "metrics",
-          "growth",
-          "scene_1",
-          "scene_2",
-          "scene_3",
-          "scene_4",
-          "comment_relevance_1",
-          "comment_relevance_2",
-          "comment_relevance_4",
+          "comment_coding",
+          "comment_method",
+          "comparison_1",
           "comparison_2",
           "comparison_3",
+          "growth",
           "limitations",
+          "metrics",
           "mi_scope",
-          "comment_method"
+          "research_metrics",
+          "sample_13",
+          "sample_17",
+          "sample_18",
+          "sample_24",
+          "sample_30",
+          "sample_32",
+          "sample_33",
+          "sample_34",
+          "sample_38",
+          "sample_4",
+          "sample_40",
+          "sample_43",
+          "sample_44",
+          "sample_47",
+          "sample_48",
+          "sample_49",
+          "sample_5",
+          "sample_50",
+          "sample_54",
+          "sample_56",
+          "sample_9",
+          "scene_10",
+          "scene_2",
+          "scene_3",
+          "scene_6",
+          "scene_7",
+          "scene_8"
+        ],
+        "researchVersion": 2,
+        "verdict": "기존 팬의 기대, 새 설정에 대한 질문, 농담과 비판이 함께 나타난다. ‘웅장해서 호평을 받아 확산’이라는 설명보다, 관심과 의견 충돌이 함께 생기는 영상이라는 해석이 표본에 맞는다. 조회 증가의 유입원과 실제 공유 확산은 미확인이다. [comment_coding][limitations]",
+        "mechanisms": [
+          {
+            "title": "이미 기다리던 팬과 배급사의 노출을 구분해야 하는 초기 수요",
+            "stage": "유입",
+            "theory": "distribution",
+            "claim": "공개 시점을 기다렸다고 말하는 사람과 시리즈 팬이라고 밝히는 사람이 있다. 이들의 관심이 초기 재생 동기였을 수 있으나, 같은 시점의 홍보·추천 노출이 함께 작동했을 가능성도 크다. [sample_13][sample_24]",
+            "support": "공개를 기다렸다는 표현과 팬의 기대는 표본에서 확인된다 [sample_13][sample_17][sample_24]. 기존 수요가 존재한다는 정황은 있으나, 그 규모와 조회 증가 기여는 측정되지 않았다 [metrics][growth].",
+            "alternative": "팬덤 대기 없이도 워너 브라더스 채널의 대규모 구독자 알림과 유튜브 홈페이지 추천 노출만으로 유사한 초기 조회가 발생할 수 있다. 또한 '고질라'라는 IP 자체의 검색량이 예고편과 무관하게 높을 수 있어, 사전 팬 대기인지 일반적 IP 관심인지 구분되지 않는다.",
+            "test": "공개 전 관심·검색과 팬 여부를 따로 확인하고 유입원 변화와 대조한다. 같은 노출 조건에서 팬의 재생 선택이 더 강하면 사전 수요 설명을 보강한다. 그런 차이가 없고 성장이 홍보 노출량 변화와만 맞으면 설명력이 약해진다. 전작과 조회수를 단순 비교하는 것으로 팬덤 성장 효과를 분리할 수는 없다."
+          },
+          {
+            "title": "익숙한 강자가 위기에 처했을 때 생기는 구체적인 질문",
+            "stage": "시청 지속·토론",
+            "theory": "curiosity",
+            "claim": "MI는 쓰러진 콩, 고질라의 행방을 묻는 대사, 변형된 괴수의 모습을 포착했다. 익숙한 인물이 왜 이런 상태인지 설명을 보류하면 시청 중 답을 찾고 싶어질 수 있다. 영상 내부의 장면은 재생 후 경험이므로 썸네일 등에서 먼저 노출됐다는 근거 없이 최초 클릭 원인으로 쓰지 않는다. [scene_2][scene_3][scene_10]",
+            "support": "좀비 콩인지 묻거나 새로운 형태를 추측하는 댓글이 장면의 위기·변형 단서와 대응한다 [sample_34][sample_56][scene_2][scene_10]. 질문·추측은 3/60건이며, 내용과 반응의 연결은 있지만 시청 지속을 실제로 높였다는 증거는 없다 [comment_coding].",
+            "alternative": "설정의 궁금증보다 큰 괴수의 액션 자체가 시선을 끌었을 수 있다. 반대로 콩의 비중이나 시리즈 분위기에 대한 불만은 팬의 기대를 어겼을 가능성을 보여준다 [scene_6][scene_8][sample_38][sample_47].",
+            "test": "팬/비팬의 사전 지식을 구분해 해당 질문의 이해·추가 정보 탐색을 관찰하고, 실제 유지율 자료가 있으면 장면 구간과 연결한다. 팬에게서도 질문 이해나 추가 탐색이 없으면 정보 격차 설명은 약해진다. 유지율 변화만으로 호기심과 액션의 효과를 분리하지 않는다."
+          },
+          {
+            "title": "큰 스케일이 감탄과 불만을 함께 만들 수 있다",
+            "stage": "토론·공유",
+            "theory": "arousal",
+            "claim": "괴수 전투와 도시 파괴는 놀라움과 경외를 유발할 수 있다. 그러나 강한 반응은 호평과 동일하지 않고, 불만이나 조롱도 대화를 늘릴 수 있다. 감정 각성 연구를 적용하더라도 장면의 규모를 시청자 각성의 측정치로 취급하지 않는다. [scene_6][scene_7][scene_8]",
+            "support": "스케일에 대한 기대와 극장 사운드를 듣고 싶다는 표현이 있는 동시에, CG와 크기에 대한 부정적 반응도 있다 [sample_18][sample_43][sample_9][sample_30]. 비판·우려 13/60건은 높은 관심이 보편적 만족을 의미하지 않음을 보여준다. 실제 각성·공유 효과에 대한 지지는 약하다 [comment_coding].",
+            "alternative": "비판은 강한 각성보다 익숙한 작품에 대한 낮은 만족이나 팬의 취향 차이일 수 있다. 감탄도 기존 팬의 기대 표현일 수 있어 액션 자체의 효과와 구분되지 않는다 [sample_17][sample_40][sample_48].",
+            "test": "감정의 긍정/부정과 흥분 정도를 따로 측정하고, 공유가 있다면 칭찬·조롱 등 그 맥락도 본다. 각성이 높은 사람에게 추가 시청·전달 행동이 늘지 않으면 행동 연결 가설은 약해진다. 비판적 공유가 많다는 이유만으로 각성 이론을 반증하거나, 공유가 억제됐다고 해석하지 않는다."
+          },
+          {
+            "title": "영화의 내용을 다 몰라도 참여할 수 있는 농담",
+            "stage": "토론·공유",
+            "theory": "structural",
+            "claim": "제목의 익숙한 소리와 ‘구한다면서 도시를 부순다’는 모순은 짧은 농담으로 바꾸기 쉽다. 이런 표현은 댓글 참여를 설명할 수 있으나, 농담이 퍼지는 것과 원본 영상이 공유되는 것은 별개의 결과다. [sample_4][sample_44]",
+            "support": "노래·가수 연상 6/60건, 구원과 파괴의 모순 농담 5/60건이 있다 [comment_coding][sample_5][sample_32][sample_54]. 댓글에서 재생산 가능한 소재가 보인다는 정황이며 다단계 전달 증거는 아니다.",
+            "alternative": "제목과 유명 노래의 연상은 영상을 다른 사람에게 보여주지 않아도 가능하다. 비슷한 농담이 독립적으로 생겼을 수도 있어 같은 표현의 반복만으로 공유 경로를 추론할 수 없다. [sample_33][sample_49][sample_50]",
+            "test": "외부 게시물에서 같은 농담과 원본 영상 링크가 함께 전파되는지, 게시 시점·전달 연결·유입 증가를 확인한다. 문구만 반복되고 원본 링크나 시청 유입이 늘지 않으면 ‘대화 참여’ 설명은 남아도 ‘영상 확산’ 설명은 약해진다."
+          }
         ]
       },
       "evidence": [
@@ -507,59 +932,6 @@
           "text": "MI 장면 요약 11개를 사용한다. MI의 인물 이름·작품 설정·화면 자막 인식은 오류가 있을 수 있어, 공식 제목에서 확인되지 않는 고유명사나 플롯을 단정하지 않는다. 장면별 최대 900자로 제한했으므로 일부 문장은 생략될 수 있다."
         },
         {
-          "id": "comment_relevance_1",
-          "type": "comment",
-          "text": "relevance 정렬 표본 댓글: “전편의 지아(콩과 수화로 의사소통하던 아이) 역을 맡은 '케일리 호틀' 배우님 교통사고 세상을 떠나님 ㅠㅠ 고인의 명복을 빕니다 ㅠㅠ” (수집 시 좋아요 612). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "dqxmkJU2FA8"
-        },
-        {
-          "id": "comment_relevance_2",
-          "type": "comment",
-          "text": "relevance 정렬 표본 댓글: “0:40 우리의 영원한 그랜트 박사님...... 꼭 보러 갈게요...” (수집 시 좋아요 277). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "dqxmkJU2FA8"
-        },
-        {
-          "id": "comment_relevance_3",
-          "type": "comment",
-          "text": "relevance 정렬 표본 댓글: “고질라와 콩은 어벤져스: 둠스데이로 돌아온다.” (수집 시 좋아요 147). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "dqxmkJU2FA8"
-        },
-        {
-          "id": "comment_relevance_4",
-          "type": "comment",
-          "text": "relevance 정렬 표본 댓글: “구한다고만 했지, 안 부신다곤 안했다” (수집 시 좋아요 298). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "dqxmkJU2FA8"
-        },
-        {
-          "id": "comment_time_1",
-          "type": "comment",
-          "text": "time 정렬 표본 댓글: “1:03 스파이디센서 무엇?” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "dqxmkJU2FA8"
-        },
-        {
-          "id": "comment_time_2",
-          "type": "comment",
-          "text": "time 정렬 표본 댓글: “아니 저 지구는 뭐하러 빌딩들을 건설하지? 괴수들에게 파괴당하기 위해 건설하나” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "dqxmkJU2FA8"
-        },
-        {
-          "id": "comment_time_3",
-          "type": "comment",
-          "text": "time 정렬 표본 댓글: “수수수 수퍼노바” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "dqxmkJU2FA8"
-        },
-        {
-          "id": "comment_time_4",
-          "type": "comment",
-          "text": "time 정렬 표본 댓글: “뭐여 좀비 콩이야 ?ㅋ” (수집 시 좋아요 0). 표본의 개인 반응이며 전체 시청자를 대표하지 않는다.",
-          "sourceVideoId": "dqxmkJU2FA8"
-        },
-        {
-          "id": "comment_method",
-          "type": "method",
-          "text": "댓글은 relevance/time 각 최대 30개를 요청해 중복 제거 후 60개를 확보하고 각 정렬 앞부분 최대 4개씩 인용했다. 답글은 수집하지 않았다. 표본 편향·중복 응답이 있어 반응 비율, 전수 빈도, 반응의 원인을 추정할 수 없다. 수집 오류 0건."
-        },
-        {
           "id": "comparison_1",
           "type": "comparison_metadata",
           "text": "동일 채널의 최근 업로드 중 길이 60~300초 조건의 참고 영상: [고질라 X 콩: 슈퍼노바] 1차 예고편. 게시 2026-12-09T01:10:22Z, 길이 171초, 누적 조회 155. 영상 내용·동일 경과시간 성과는 분석하지 않았고 매칭된 대조군이 아니다.",
@@ -580,12 +952,387 @@
         {
           "id": "limitations",
           "type": "method",
-          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 검증할 가설과 SBS 적용 실험을 제시하라."
+          "text": "조회수는 노출·재생 등의 결과 지표다. 시청 유지율, 공유·저장, 광고 집행, 추천 알고리즘 유입, 외부 링크 유입, 팬덤 규모와 제작사의 마케팅 노출량은 확보하지 못했다. 브랜드·시리즈·개봉 시기 영향과 영상 편집 자체의 영향을 분리할 수 없다. 제목·썸네일을 직접 실험하지 않았다. 인과적 성공 요인을 확정하지 말고 검증할 가설과 경쟁 설명·반증 조건을 제시하라."
+        },
+        {
+          "id": "sample_1",
+          "type": "comment",
+          "text": "relevance 표본 1: 인물 근황에 대한 미확인 주장 포함: 인용과 인기 원인 판단에서 제외.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_2",
+          "type": "comment",
+          "text": "relevance 표본 2: 0:40 우리의 영원한 그랜트 박사님...... 꼭 보러 갈게요...",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_3",
+          "type": "comment",
+          "text": "relevance 표본 3: 고질라와 콩은 어벤져스: 둠스데이로 돌아온다.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_4",
+          "type": "comment",
+          "text": "relevance 표본 4: 구한다고만 했지, 안 부신다곤 안했다",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_5",
+          "type": "comment",
+          "text": "relevance 표본 5: 2:30 그럼 누가 우릴 구하죠? 직후 인류 도시 다 작살내면서 나오는데 누가 누굴 지켜ㅋㅋㅋㅋㅋㅋㅋ",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_6",
+          "type": "comment",
+          "text": "relevance 표본 6: 9년을 기다린 끝에 드디어 스페이스고질라가 등장했습니다! [미확인 인물 근황을 포함한 나머지 문장 생략]",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_7",
+          "type": "comment",
+          "text": "relevance 표본 7: 괴수들을 좀 더 파괴적이고 거대한 범접할 수 없는 존재처럼 연출했으면 좋겠다 고질라1이 인간의 시점에서 바라보는듯하는 연출들 좋았는데",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_8",
+          "type": "comment",
+          "text": "relevance 표본 8: 2:42 고질라 작아진거같냐 왜",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_9",
+          "type": "comment",
+          "text": "relevance 표본 9: 2:40 이 끔찍한 cg 뭐지요?",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_10",
+          "type": "comment",
+          "text": "relevance 표본 10: 하 진짜 예고편 맛있게 짰네...오늘 영상은 너다",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_11",
+          "type": "comment",
+          "text": "relevance 표본 11: 인물 근황에 대한 미확인 주장 포함: 인용과 인기 원인 판단에서 제외.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_12",
+          "type": "comment",
+          "text": "relevance 표본 12: 호불호가 이번에도 확실히 갈리긴 할 것 같은데.. 일단은 샘 닐을 다시 볼 수 있다는게 뭉클해지네요..ㅠ",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_13",
+          "type": "comment",
+          "text": "relevance 표본 13: 와.. 슈퍼노바 예고편까지ㄷㄷ 이제 팬으로써 기다릴건 마이너스제로 넷플릭스 공개뿐이다",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_14",
+          "type": "comment",
+          "text": "relevance 표본 14: 인물 근황에 대한 미확인 주장 포함: 인용과 인기 원인 판단에서 제외.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_15",
+          "type": "comment",
+          "text": "relevance 표본 15: 이거보니 닥터 둠이 귀엽게 보이는 착각이 일어난다 ㅋㅋ",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_16",
+          "type": "comment",
+          "text": "relevance 표본 16: 특촬물스러운 재미와 진지한 밀리터리를 동시에 맛볼 수 있을 것 같기도 하고...",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_17",
+          "type": "comment",
+          "text": "relevance 표본 17: 고질라 팔 부분이 시리즈 지날때 마다 조금씩 변하더니 이젠 사람 인체 처럼 되어 있는 것 같네... 그리고 덩치가 뭔가 왜소해 보이는건 착각이겠지... 어쨌든 오랫동안 기다린 괴수물 팬으로서 이번에도 기대가 크다",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_18",
+          "type": "comment",
+          "text": "relevance 표본 18: 막장이지만 스케일 ㅈㄴ 커져서 기대되면 개추 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ❤",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_19",
+          "type": "comment",
+          "text": "relevance 표본 19: 와... 고형 진짜 간지네",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_20",
+          "type": "comment",
+          "text": "relevance 표본 20: 1:04 스파이더 센서가 여기서?",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_21",
+          "type": "comment",
+          "text": "relevance 표본 21: 인물 근황에 대한 미확인 주장 포함: 인용과 인기 원인 판단에서 제외.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_22",
+          "type": "comment",
+          "text": "relevance 표본 22: 콩시리즈는 극장가서 봤을때 그 웅장함과 사운드가 지렸던게 아직도 생생하네 특히 스컬아일랜드가 가장 지렸음",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_23",
+          "type": "comment",
+          "text": "relevance 표본 23: 인물 근황에 대한 미확인 주장 포함: 인용과 인기 원인 판단에서 제외.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_24",
+          "type": "comment",
+          "text": "relevance 표본 24: 새벽 2시까지 이거 기다린 사람 개추ㅋㅋ",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_25",
+          "type": "comment",
+          "text": "relevance 표본 25: 지구....살려줘.......",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_26",
+          "type": "comment",
+          "text": "relevance 표본 26: 오~ 신기하네요 예고편을 위한 예고편을 보고 나오니 알고리즘이 진짜 예고편을 보여줌 ㅎㅎ",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_27",
+          "type": "comment",
+          "text": "relevance 표본 27: 인물 근황에 대한 미확인 주장 포함: 인용과 인기 원인 판단에서 제외.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_28",
+          "type": "comment",
+          "text": "relevance 표본 28: 우리가 알던 킹콩을 돌려내라!!",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_29",
+          "type": "comment",
+          "text": "relevance 표본 29: 2:02 이거 나중에 우주 대 지구 구도로 확장 되려나 가이강 같은 원작의 외계괴수들하고 몬스터버스의 외계괴수들 추가되서 물론 지금은 단순 추측이지만",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_30",
+          "type": "comment",
+          "text": "relevance 표본 30: 고질라 왜케 미니미니해졌냐.... 아니면 가로수가 큰겨 뭐여...",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_31",
+          "type": "comment",
+          "text": "time 표본 31: 1:03 스파이디센서 무엇?",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_32",
+          "type": "comment",
+          "text": "time 표본 32: 아니 저 지구는 뭐하러 빌딩들을 건설하지? 괴수들에게 파괴당하기 위해 건설하나",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_33",
+          "type": "comment",
+          "text": "time 표본 33: 수수수 수퍼노바",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_34",
+          "type": "comment",
+          "text": "time 표본 34: 뭐여 좀비 콩이야 ?ㅋ",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_35",
+          "type": "comment",
+          "text": "time 표본 35: 인물 근황에 대한 미확인 주장 포함: 인용과 인기 원인 판단에서 제외.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_36",
+          "type": "comment",
+          "text": "time 표본 36: 인물 근황에 대한 미확인 주장 포함: 인용과 인기 원인 판단에서 제외.",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_37",
+          "type": "comment",
+          "text": "time 표본 37: 이리 약해보이는 고질라가..",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_38",
+          "type": "comment",
+          "text": "time 표본 38: 아니 근데... 일단 예고편만 보면 콩이 너무 들러리로 나오는데... 살짝 걱정되네..",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_39",
+          "type": "comment",
+          "text": "time 표본 39: ???: 감히 듣고 보지도 못한 놈이 날아 들어와서 내 안방에서 깽판이야?",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_40",
+          "type": "comment",
+          "text": "time 표본 40: 고질라 킹오브몬스터까진 참 재밌었는데 코쟁이들이 콩 위주로 만들면서 좆노잼 별개 시리즈로 가야했다",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_41",
+          "type": "comment",
+          "text": "time 표본 41: 음 이영화가 또나오네 보는사람이 있긴한가 ㅋㅋ",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_42",
+          "type": "comment",
+          "text": "time 표본 42: 참 저 세계관은 도시 부서지고 또 건축하고 부서지고 건축하고....개미집도 아니구 인간들 불쌍하다",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_43",
+          "type": "comment",
+          "text": "time 표본 43: 아 ㅋㅋㅋ 고질라 사운드 빵빵하게 들으러 극장 가야겠제",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_44",
+          "type": "comment",
+          "text": "time 표본 44: 에스파도 나오나요? 슈퍼노바",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_45",
+          "type": "comment",
+          "text": "time 표본 45: 그건 그냥 고질라랑 콩이 아니었어... '사악한' 고질라와 콩이었지...",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_46",
+          "type": "comment",
+          "text": "time 표본 46: 콩이 정신차료ㅠ",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_47",
+          "type": "comment",
+          "text": "time 표본 47: 고질라1이나 킹오몬 느낌나게좀 만들어주면 좋겠네 갈수록 너무 가벼워져",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_48",
+          "type": "comment",
+          "text": "time 표본 48: 왜 영화가 가면 갈 수록 퇴화가 되냐..",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_49",
+          "type": "comment",
+          "text": "time 표본 49: 수수수",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_50",
+          "type": "comment",
+          "text": "time 표본 50: 슈슈슈 슈퍼노바",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_51",
+          "type": "comment",
+          "text": "time 표본 51: 한국엔 디워가 있다. 디워 vs 고질라 x 콩",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_52",
+          "type": "comment",
+          "text": "time 표본 52: 슈슈슈슈퍼노파~",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_53",
+          "type": "comment",
+          "text": "time 표본 53: 콩도 우한 바이러스 걸리노 ㅋㅋ",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_54",
+          "type": "comment",
+          "text": "time 표본 54: 구한다 = 다 죽지는 않게 해준다",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_55",
+          "type": "comment",
+          "text": "time 표본 55: 미국 vs 일본 인가?😮😮😮",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_56",
+          "type": "comment",
+          "text": "time 표본 56: 머야 콩질라 로 변신한거??😮😮😮😮",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_57",
+          "type": "comment",
+          "text": "time 표본 57: 저거 꼭 보러 가야 겠네",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_58",
+          "type": "comment",
+          "text": "time 표본 58: 슈... 슈...슈슈퍼 노바~",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_59",
+          "type": "comment",
+          "text": "time 표본 59: 이제 일본 고질라쪽을 기대할수밖에 없나",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "sample_60",
+          "type": "comment",
+          "text": "time 표본 60: 1:04 스파이더맨?",
+          "sourceVideoId": "dqxmkJU2FA8"
+        },
+        {
+          "id": "comment_method",
+          "type": "method",
+          "text": "중복 댓글 ID 제거 후 60개; 관련도순 30, 최신순 30. 서로 다른 댓글 ID가 같은 작성자인지는 확인하지 않았다. 전체 표본을 검토하되 공개 인용은 220자로 제한한다. 답글 미수집, 비확률 표본, 정렬별 편향이 있다. 표본 내 건수만 계산하며 전체 시청자 비율·인과·통계적 유의성을 주장하지 않는다. 미확인 인물 근황을 포함한 8개는 내용 인용에서 제외했지만 수집 분모에는 남긴다."
+        },
+        {
+          "id": "research_metrics",
+          "type": "metric",
+          "text": "스냅샷 기준 게시 후 8.48시간. 조회 1,000회당 좋아요 7.01건, 조회 1,000회당 댓글 2.32건. 단순 누적 건수 비율로 중복 재생·댓글 및 노출 차이가 남는다. CTR, 유지율, 고유 시청자의 반응 확률 또는 인과 효과가 아니다."
+        },
+        {
+          "id": "comment_coding",
+          "type": "method",
+          "text": "전체 표본을 읽은 단일 AI 검토자의 탐색적 복수 코딩. 독립 이중 코딩·신뢰도 검증 미실시. 미분류는 표현이 없다는 뜻이며 반대 감정이라는 뜻이 아니다. 범주별 합은 중복될 수 있다. 명시적 비판·우려·개선 요구: 13/60 (관련도 6/30, 최신 7/30). 기준: CG/크기/캐릭터 비중/분위기/시리즈 품질의 부정적 판단, 걱정 또는 개선 요구. 단순 웃음·농담은 제외.. 해당 표본 ID: sample_7, sample_8, sample_9, sample_17, sample_28, sample_30, sample_37, sample_38, sample_40, sample_41, sample_47, sample_48, sample_59 | 슈퍼노바 제목을 이용한 노래·가수 연상: 6/60 (관련도 0/30, 최신 6/30). 기준: 수수수/슈슈슈 반복구 또는 에스파 언급. 제목을 말한 것만으로 포함하지 않음.. 해당 표본 ID: sample_33, sample_44, sample_49, sample_50, sample_52, sample_58 | 구원과 도시 파괴의 모순에 대한 농담: 5/60 (관련도 2/30, 최신 3/30). 기준: 구한다면서 파괴함, 도시를 반복 재건함, 전부 죽이지는 않는다는 식의 구체적 모순 지적.. 해당 표본 ID: sample_4, sample_5, sample_32, sample_42, sample_54 | 새 설정에 관한 질문·추측: 3/60 (관련도 1/30, 최신 2/30). 기준: 세계관 확장, 좀비/감염/변형된 콩에 대한 질문 또는 예상. 단순 외형 비판은 제외.. 해당 표본 ID: sample_29, sample_34, sample_56 | 시간표기 포함 댓글: 8/60. 자동 문자열 검출이며 실제 반복 재생의 측정치가 아니다."
         }
       ],
       "analysisModel": "qwen4-max",
-      "analyzedAt": "2026-12-09T01:34:16.396543+00:00",
-      "reviewedAt": "2026-12-09T01:36:13.918042+00:00",
+      "analyzedAt": "2026-12-09T02:04:43.269512+00:00",
+      "reviewedAt": "2026-12-09T02:05:14.101811+00:00",
       "analysisSnapshotAt": "2026-12-09T01:28:34.909043+00:00"
     },
     {
