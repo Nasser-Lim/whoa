@@ -1,0 +1,10 @@
+{
+  "provider": "alibaba-model-studio",
+  "model": "qwen4-max",
+  "purpose": "Explain trend hypotheses from MI evidence and observed metrics",
+  "requiresFreeQuotaOnlyConfirmation": true,
+  "paidFallback": false,
+  "maxOutputTokens": 2000,
+  "maxEvidenceCharacters": 24000,
+  "publishAutomatically": false
+}
