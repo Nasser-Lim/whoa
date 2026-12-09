@@ -1,6 +1,7 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
 let board = null;
+let synthesis = null;
 const number = (value) => value == null ? '비공개' : new Intl.NumberFormat('ko-KR').format(value);
 const compact = (value) => value == null ? '—' : new Intl.NumberFormat('ko-KR', {notation:'compact',maximumFractionDigits:1}).format(value);
 const date = (value) => new Date(value).toLocaleString('ko-KR', {timeZone:'Asia/Seoul',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
@@ -46,6 +47,22 @@ function comparePanel(video){
  const scenes=node('div');for(const e of c.scenes){const a=external(e.id,`${movieTitle(e.label)} · ${duration(Math.floor(e.startMs/1000))} 장면 ↗`);a.href+=`&t=${Math.floor(e.startMs/1000)}`;scenes.append(fold(`${movieTitle(e.label)} · ${duration(Math.floor(e.startMs/1000))}`,a,node('p',null,e.text)));}more.append(fold('비교 장면 근거',scenes));
  const pool=node('div','pool-list');for(const row of c.selectionPool)pool.append(external(row.id,`${row.title} · ${number(row.views)}회 ↗`));more.append(fold(`검토한 후보 ${c.selectionPool.length}편`,pool));
  panel.append(fold('비교 조건·원문 근거 자세히 보기',more));return panel;
+}
+function renderSynthesis(){
+ const section=$('research-synthesis');const content=$('synthesis-content');content.replaceChildren();section.hidden=true;
+ if(!synthesis||synthesis.version!==1||!Array.isArray(synthesis.cases))return;
+ const entries=synthesis.cases.map(row=>({row,video:board.videos.find(v=>v.id===row.videoId&&v.miStatus==='complete'&&v.reviewedAt)})).filter(x=>x.video);
+ if(!entries.length)return;
+ $('synthesis-title').textContent=`${entries.length}편의 관심 포인트, 한눈에`;
+ content.append(node('p','synthesis-headline',synthesis.headline));
+ const flow=node('ol','common-patterns');
+ for(const [i,p] of synthesis.patterns.entries()){const li=node('li');const mark=node('span','pattern-mark',String(i+1).padStart(2,'0'));const text=node('div');text.append(node('b',null,p.label),node('span',null,p.text));li.append(mark,text);flow.append(li);}content.append(flow);
+ const table=node('table','synthesis-table');const caption=node('caption','sr-only','검토한 영상의 차별점과 댓글 반응 비교. 영상 이름을 누르면 상세 근거를 볼 수 있습니다.');table.append(caption);
+ const head=node('thead');const header=node('tr');for(const label of ['영상','차별점 · 설명 후보','댓글에서 확인한 반응']){const th=node('th',null,label);th.scope='col';header.append(th);}head.append(header);table.append(head);
+ const body=node('tbody');for(const {row,video} of entries){const tr=node('tr');const th=node('th');th.scope='row';const button=node('button','synthesis-video');button.setAttribute('aria-label',`${row.name} 상세 근거 보기`);const img=node('img');img.src=`https://i.ytimg.com/vi/${row.videoId}/mqdefault.jpg`;img.alt='';img.width=48;img.height=27;img.loading='lazy';button.append(img,node('span',null,row.name),node('span','row-arrow','↗'));button.addEventListener('click',()=>details(video));th.append(button);
+ const diff=node('td','synthesis-difference');diff.append(node('b',null,row.tag),node('span',null,row.difference));tr.append(th,diff,node('td','synthesis-reaction',row.reaction));body.append(tr);}table.append(body);content.append(table,node('p','synthesis-scope',synthesis.scope));
+ const why=synthesis.comparisonPurpose;const boxes=node('div','comparison-purpose');for(const kind of ['high','low']){const box=node('article',kind);box.append(node('b',null,why[kind+'Title']),node('p',null,why[kind+'Text']));boxes.append(box);}content.append(fold('왜 고조회·저조회 영상을 함께 비교하나요?',boxes,node('p','purpose-limit',why.limit)));
+ section.hidden=false;
 }
 function renderResearch(){const container=$('research-cards');container.replaceChildren();for(const v of board.videos.filter(v=>v.comparisonStudy)){const c=v.comparisonStudy;const view=c.presentation||presentation[v.id];const card=node('article','research-card');const head=node('div','research-card-top');head.append(node('h3',null,view?.name||movieTitle(v.title)),node('span','pill','3편 비교'));card.append(head,filmstrip(c),node('h4','card-conclusion',view?.headline||c.headline),node('p','card-brief',view?.brief||c.takeaway));const bottom=node('div','research-card-bottom');bottom.append(node('span','card-hint','MI 장면 + 공개 지표'));const button=node('button','secondary','비교 보기 ↗');button.setAttribute('aria-label',`${view?.name||v.title} 비교 결과 보기`);button.addEventListener('click',()=>details(v));bottom.append(button);card.append(bottom);container.append(card);}}
 function details(video){
@@ -116,13 +133,13 @@ function render(){
 }
 async function load(){
   $('refresh').disabled=true;
-  try{const response=await fetch(`./data/board.json?t=${Date.now()}`,{cache:'no-store'});if(!response.ok)throw new Error('fetch');const data=await response.json();if(data.schemaVersion!==1||!Array.isArray(data.videos))throw new Error('schema');board=data;
+  try{const stamp=Date.now();const [response,summaryResponse]=await Promise.all([fetch(`./data/board.json?t=${stamp}`,{cache:'no-store'}),fetch(`./data/synthesis.json?t=${stamp}`,{cache:'no-store'}).catch(()=>null)]);if(!response.ok)throw new Error('fetch');const data=await response.json();synthesis=summaryResponse?.ok?await summaryResponse.json().catch(()=>null):null;if(data.schemaVersion!==1||!Array.isArray(data.videos))throw new Error('schema');board=data;
     $('total').textContent=board.videos.length;$('measured').textContent=board.videos.filter(v=>v.growthStatus==='measured').length;$('analyzed').textContent=board.videos.filter(v=>v.miStatus==='complete').length;$('study-count').textContent=board.videos.filter(v=>v.comparisonStudy).length;$('region').textContent=board.region;
     $('updated').textContent=`${date(board.collectedAt)} KST · ${board.source}`;
     const stale=Date.now()-new Date(board.collectedAt).getTime()>86400000;
     $('notice').textContent=stale?'마지막 수집 후 24시간이 지났습니다. 현재 실시간 순위와 다를 수 있습니다.': (board.source==='YouTube Data API · mostPopular'?'한국 지역 인기 차트에서 수집한 후보입니다. ':'등록한 후보 영상의 공개 지표입니다. ')+'3분 이하 필터는 길이 기준이며 Shorts 여부를 확정하지 않습니다. 증가 속도는 실제 관측 간격의 평균입니다.';
-    renderResearch();render();
-  }catch{board=null;$('updated').textContent='데이터 연결 확인 필요';$('videos').replaceChildren(node('p','empty','결과를 불러오지 못했습니다. 잠시 후 결과 새로고침을 눌러주세요.'));}
+    renderSynthesis();renderResearch();render();
+  }catch{board=null;$('research-synthesis').hidden=true;$('updated').textContent='데이터 연결 확인 필요';$('videos').replaceChildren(node('p','empty','결과를 불러오지 못했습니다. 잠시 후 결과 새로고침을 눌러주세요.'));}
   finally{$('refresh').disabled=false;}
 }
 for(const id of ['query','length','sort'])$(id).addEventListener(id==='query'?'input':'change',render);

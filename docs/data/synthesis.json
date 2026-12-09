@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "title": "5편의 관심 포인트, 한눈에",
+  "headline": "익숙한 관심에 새로 볼 이유와 말할 거리가 붙는다",
+  "scope": "5건의 장면·댓글을 묶은 설명 가설입니다. 실제 유입·시청 지속·공유 효과는 미확인입니다.",
+  "patterns": [
+    {
+      "label": "관심의 입구",
+      "text": "아는 캐릭터·일상의 상황",
+      "icon": "entry"
+    },
+    {
+      "label": "새로 볼 이유",
+      "text": "의외의 장면·구체적 디테일",
+      "icon": "spark"
+    },
+    {
+      "label": "말할 거리",
+      "text": "감탄·해석·농담·논쟁",
+      "icon": "chat"
+    }
+  ],
+  "cases": [
+    {
+      "videoId": "ZW6yxa1uVLw",
+      "name": "스파이더맨",
+      "tag": "기다림 · 디테일",
+      "difference": "기다리던 속편과 작화·음악의 세부",
+      "reaction": "공개 기대, 구간 감상, 전개 추측",
+      "evidenceIds": [
+        "comment_coding",
+        "sample_21",
+        "sample_25",
+        "sample_17"
+      ]
+    },
+    {
+      "videoId": "dqxmkJU2FA8",
+      "name": "고질라×콩",
+      "tag": "위기 · 의견 충돌",
+      "difference": "익숙한 강자의 위기와 변형",
+      "reaction": "새 설정 질문, 파괴 농담, CG·외형 비판",
+      "evidenceIds": [
+        "scene_2",
+        "scene_3",
+        "comment_coding",
+        "sample_34"
+      ]
+    },
+    {
+      "videoId": "iUmHyeNfcXo",
+      "name": "어벤져스",
+      "tag": "팬 지식 · 반복 노출",
+      "difference": "기억 속 캐릭터의 표현과 재회",
+      "reaction": "과거 작품 비교, 반복 장면에 기대와 피로",
+      "evidenceIds": [
+        "scene_4",
+        "sample_2",
+        "sample_9",
+        "sample_37",
+        "sample_50"
+      ]
+    },
+    {
+      "videoId": "EOuNoYhI-7g",
+      "name": "결혼식 공연",
+      "tag": "의외성 · 풀영상 수요",
+      "difference": "결혼식에서 펼쳐진 두 사람의 공연",
+      "reaction": "실력에 놀람, 릴스에서 풀영상을 찾았다는 진술",
+      "evidenceIds": [
+        "scene_7",
+        "scene_10",
+        "sample_5",
+        "sample_43",
+        "sample_51",
+        "sample_59"
+      ]
+    },
+    {
+      "videoId": "Vt-iCfowxfI",
+      "name": "유령열차",
+      "tag": "시각 단서 · 해석",
+      "difference": "흑백 세계와 컬러 인물의 대비",
+      "reaction": "색 변화 해석, 구간 감상, GIF 언급",
+      "evidenceIds": [
+        "scene_6",
+        "sample_12",
+        "sample_23",
+        "sample_6"
+      ]
+    }
+  ],
+  "comparisonPurpose": {
+    "highTitle": "고조회: 공통점 후보 찾기",
+    "highText": "잘된 영상끼리 어떤 장면·반응이 반복되는지 봅니다. 공통점이 보여도 인기 원인으로 확정하지는 않습니다.",
+    "lowTitle": "저조회: 쉬운 설명 점검하기",
+    "lowText": "같은 특징이 낮은 조회 영상에도 있는지 봅니다. 저조회에도 궁금증이 있다면, 궁금증의 존재만으로 조회 차이를 설명하기 어렵습니다.",
+    "limit": "현재는 같은 채널·유사 형식을 일부 맞춘 탐색 비교입니다. 공개 후 경과시간·소재·노출량이 달라 인과 대조군이 아니며, 고·저는 선정 비교군 안의 상대적 구분입니다."
+  }
+}
