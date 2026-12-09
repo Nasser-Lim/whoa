@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "title": "5편의 관심 포인트, 한눈에",
-  "headline": "익숙한 관심에 새로 볼 이유와 말할 거리가 붙는다",
+  "title": "12편의 관심 포인트, 한눈에",
+  "headline": "화면의 매력과 이미 있던 관심, 둘을 나눠 봅니다",
   "patterns": [
     {
       "label": "관심의 입구",
-      "text": "아는 캐릭터·일상의 상황",
+      "text": "아는 작품·가수·상황",
       "icon": "entry"
     },
     {
-      "label": "새로 볼 이유",
-      "text": "의외의 장면·구체적 디테일",
+      "label": "다시 볼 이유",
+      "text": "장면 디테일·해석·새 편곡",
       "icon": "spark"
     },
     {
-      "label": "말할 거리",
-      "text": "감탄·해석·농담·논쟁",
+      "label": "확인할 반응",
+      "text": "구체적 감상·비판·반응 부재",
       "icon": "chat"
     }
   ],
@@ -86,6 +86,149 @@
         "sample_12",
         "sample_23",
         "sample_6"
+      ]
+    },
+    {
+      "videoId": "o_iqqiJFSyY",
+      "name": "파스텔",
+      "tag": "가수 신뢰 · 위로",
+      "difference": "대상은 푸른 추상 화면, 대박 사례는 인물, 폭망 사례는 방송 표지입니다. 대상 댓글은 화면보다 가수에 대한 신뢰와 위로를 말합니다.",
+      "reaction": "시험 중 위로·삶에 대한 설렘·가수 신뢰. 대박 사례에도 음색과 반복 청취 반응이 있습니다.",
+      "evidenceIds": [
+        "comparison_design",
+        "v_C_H4zNo713c_comment_3",
+        "v_C_H4zNo713c_metrics",
+        "v_C_H4zNo713c_scene_1",
+        "v_YSA8N2PuwFc_comment_1",
+        "v_YSA8N2PuwFc_metrics",
+        "v_YSA8N2PuwFc_scene_1",
+        "v_o_iqqiJFSyY_comment_1",
+        "v_o_iqqiJFSyY_comment_2",
+        "v_o_iqqiJFSyY_comment_5",
+        "v_o_iqqiJFSyY_metrics",
+        "v_o_iqqiJFSyY_scene_1"
+      ]
+    },
+    {
+      "videoId": "-phHkuvt2N4",
+      "name": "Deep White",
+      "tag": "겨울 이미지 · 반응 미확인",
+      "difference": "트리와 설원, 영화 OST의 두 인물, 노을 바다를 비교했습니다. 계절·작품 맥락은 다르지만, 화면 효과를 뒷받침할 댓글은 확보되지 않았습니다.",
+      "reaction": "대상 공개 댓글 수 0건. 비교군 댓글 조회도 실패해 감상 반응은 비교할 수 없습니다.",
+      "evidenceIds": [
+        "comparison_design",
+        "v_-phHkuvt2N4_metrics",
+        "v_-phHkuvt2N4_sampling",
+        "v_-phHkuvt2N4_scene_1",
+        "v_PfR7t1IWpe4_metrics",
+        "v_PfR7t1IWpe4_sampling",
+        "v_PfR7t1IWpe4_scene_1",
+        "v_cxAaWOYDi_M_metrics",
+        "v_cxAaWOYDi_M_sampling",
+        "v_cxAaWOYDi_M_scene_1"
+      ]
+    },
+    {
+      "videoId": "12s3TIigzeI",
+      "name": "Love is Blind",
+      "tag": "같은 화면 · 다른 피처링",
+      "difference": "세 곡 모두 침대 위 인물과 Prankstar 표지가 반복됩니다. 화면·공개 시점이 비슷한데 성과가 달라, 피처링과 곡별 수요를 검토할 수 있는 비교입니다.",
+      "reaction": "대상은 ARMY·정국 응원, 대박 사례는 DPR IAN 음색, 폭망 사례는 DeVita와의 조합을 언급합니다.",
+      "evidenceIds": [
+        "comparison_design",
+        "v_12s3TIigzeI_comment_1",
+        "v_12s3TIigzeI_comment_2",
+        "v_12s3TIigzeI_comment_5",
+        "v_12s3TIigzeI_metrics",
+        "v_12s3TIigzeI_scene_1",
+        "v_OqoHxg-Tvtc_comment_2",
+        "v_OqoHxg-Tvtc_comment_6",
+        "v_OqoHxg-Tvtc_metrics",
+        "v_OqoHxg-Tvtc_scene_1",
+        "v_fKUKduhTP9I_comment_3",
+        "v_fKUKduhTP9I_metrics",
+        "v_fKUKduhTP9I_scene_1"
+      ]
+    },
+    {
+      "videoId": "YtJZUTNCie0",
+      "name": "FOREVER FOR RIVER",
+      "tag": "편곡 기대 · 우연한 발견",
+      "difference": "불 켜진 창문, 회색 글자 콜라주, 강렬한 색채를 비교했습니다. 대상은 편곡·피아노 반응, 폭망 사례에도 매장과 자동재생에서 발견했다는 진술이 있습니다.",
+      "reaction": "대상은 좋아하던 곡의 편곡과 피아노를 언급. 대박 사례는 음색·반복 청취, 폭망 사례는 매장·자동재생에서의 발견을 진술합니다.",
+      "evidenceIds": [
+        "comparison_design",
+        "v_22vIaXN3eo8_comment_6",
+        "v_22vIaXN3eo8_metrics",
+        "v_22vIaXN3eo8_scene_1",
+        "v_E52AXA2ue_4_comment_2",
+        "v_E52AXA2ue_4_comment_6",
+        "v_E52AXA2ue_4_metrics",
+        "v_E52AXA2ue_4_scene_1",
+        "v_YtJZUTNCie0_comment_1",
+        "v_YtJZUTNCie0_comment_4",
+        "v_YtJZUTNCie0_metrics",
+        "v_YtJZUTNCie0_scene_1"
+      ]
+    },
+    {
+      "videoId": "jogPRI91no4",
+      "name": "I'm Not Needed",
+      "tag": "정적 표지 · 가사 전재",
+      "difference": "밝은 언덕, 어두운 창가, 흑백 인물을 비교했습니다. 화면 차이는 보이지만 대상 댓글 1건은 가사 전재여서 공감이나 이탈의 근거로 쓰지 않았습니다.",
+      "reaction": "대상 1건은 가사 전재. 대박 사례는 꾸준히 듣는다는 짧은 반응, 폭망 사례는 가사와 꽃 이모지입니다.",
+      "evidenceIds": [
+        "comparison_design",
+        "v_c-2dtUEQvjE_comment_1",
+        "v_c-2dtUEQvjE_metrics",
+        "v_c-2dtUEQvjE_scene_1",
+        "v_jogPRI91no4_comment_1",
+        "v_jogPRI91no4_metrics",
+        "v_jogPRI91no4_scene_1",
+        "v_xRY1Em4iv_o_comment_1",
+        "v_xRY1Em4iv_o_comment_2",
+        "v_xRY1Em4iv_o_metrics",
+        "v_xRY1Em4iv_o_scene_1"
+      ]
+    },
+    {
+      "videoId": "3ojUPaBrsOI",
+      "name": "One Love Heals Another",
+      "tag": "겨울 감상 · 비판도 함께",
+      "difference": "대상과 대박 사례는 여성 클로즈업, 폭망 사례는 소파의 남성입니다. 대상에는 겨울 감상, 대박 사례에는 음질 불만도 있어 조회와 평가를 구분했습니다.",
+      "reaction": "대상은 겨울에 어울린다는 감상과 호평. 대박 사례에는 음질이 거슬린다는 불만도 있으며 폭망 사례의 댓글은 수집되지 않았습니다.",
+      "evidenceIds": [
+        "comparison_design",
+        "v_3K8b80qpKqA_comment_5",
+        "v_3K8b80qpKqA_metrics",
+        "v_3K8b80qpKqA_scene_1",
+        "v_3ojUPaBrsOI_comment_1",
+        "v_3ojUPaBrsOI_comment_2",
+        "v_3ojUPaBrsOI_metrics",
+        "v_3ojUPaBrsOI_scene_1",
+        "v_TxXqhFcl3kA_metrics",
+        "v_TxXqhFcl3kA_sampling",
+        "v_TxXqhFcl3kA_scene_1"
+      ]
+    },
+    {
+      "videoId": "MHrfdsWllwA",
+      "name": "I See You",
+      "tag": "같은 공개 시각 · 기존 청취 이력",
+      "difference": "겨울 마을, 흑백 인물, 투명 조형물을 비교했습니다. 대박 사례에는 다른 플랫폼에서 듣다가 사라졌다는 진술이 있어 현재 게시일과 곡의 이력을 나눠 봤습니다.",
+      "reaction": "대상 1건은 초기화 관련 불만으로 의미를 확정하기 어렵습니다. 대박 사례는 기존 청취와 음원 소실에 관한 진술, 폭망 사례는 댓글 0건입니다.",
+      "evidenceIds": [
+        "comparison_design",
+        "v_2zg2_mUQjEM_comment_2",
+        "v_2zg2_mUQjEM_comment_3",
+        "v_2zg2_mUQjEM_metrics",
+        "v_2zg2_mUQjEM_scene_1",
+        "v_MHrfdsWllwA_comment_1",
+        "v_MHrfdsWllwA_metrics",
+        "v_MHrfdsWllwA_scene_1",
+        "v_vIXUVf-ejGY_metrics",
+        "v_vIXUVf-ejGY_sampling",
+        "v_vIXUVf-ejGY_scene_1"
       ]
     }
   ],

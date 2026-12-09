@@ -1187,6 +1187,1287 @@
           ]
         }
       ]
+    },
+    {
+      "videoId": "o_iqqiJFSyY",
+      "headline": "화려한 편집보다, 믿고 듣는 목소리를 보러 왔을까",
+      "summary": "대상은 푸른 추상 화면, 대박 사례는 인물, 폭망 사례는 방송 표지입니다. 대상 댓글은 화면보다 가수에 대한 신뢰와 위로를 말합니다.",
+      "dimensions": [
+        {
+          "key": "opening",
+          "label": "도입",
+          "question": "어떤 관심에서 시작하나",
+          "reading": "대상은 사람 얼굴 없이 가수와 곡을 알립니다. 비교군은 인물 또는 방송 맥락을 먼저 알려줍니다.",
+          "cells": [
+            {
+              "videoId": "C_H4zNo713c",
+              "title": "얼굴에서 시작",
+              "text": "야외 인물 클로즈업과 이무진 이름·곡명이 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 13960
+                }
+              ]
+            },
+            {
+              "videoId": "o_iqqiJFSyY",
+              "title": "가수 이름과 푸른빛",
+              "text": "푸른빛·흰빛의 추상 무늬에 파스텔과 Lee Mujin 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 26800
+                }
+              ]
+            },
+            {
+              "videoId": "YSA8N2PuwFc",
+              "title": "프로그램을 앞세움",
+              "text": "붉은 배경에 세 남성, 유명가수전·PART.4·방송 로고가 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 19640
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "development",
+          "label": "전개",
+          "question": "어떤 정보와 상황이 바뀌나",
+          "reading": "대상과 폭망 사례는 표지가 반복됩니다. 대박 사례의 인물 관계와 차이는 있지만, 곡과 게시 나이도 달라 편집 효과로 확정할 수 없습니다.",
+          "cells": [
+            {
+              "videoId": "C_H4zNo713c",
+              "title": "마주 보는 두 사람",
+              "text": "야외에서 남성과 여성이 마주 보고, 이무진 이름과 곡명이 중앙에 보입니다.",
+              "sources": [
+                {
+                  "scene": 4,
+                  "startMs": 57800,
+                  "endMs": 93400
+                }
+              ]
+            },
+            {
+              "videoId": "o_iqqiJFSyY",
+              "title": "인물 사건 대신 같은 무늬",
+              "text": "푸른빛·흰빛의 추상 무늬에 파스텔과 Lee Mujin 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 3,
+                  "startMs": 68240,
+                  "endMs": 88920
+                }
+              ]
+            },
+            {
+              "videoId": "YSA8N2PuwFc",
+              "title": "세 인물과 표지가 반복",
+              "text": "붉은 배경에 세 남성, 유명가수전·PART.4·방송 로고가 보입니다.",
+              "sources": [
+                {
+                  "scene": 6,
+                  "startMs": 78600,
+                  "endMs": 88440
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "emphasis",
+          "label": "강조",
+          "question": "어떤 시각 단서를 강조하나",
+          "reading": "차가운 추상 색감, 따뜻한 인물, 붉은 방송 그래픽이 다릅니다. 댓글에서 직접 확인된 것은 주로 목소리와 청취 감상입니다.",
+          "cells": [
+            {
+              "videoId": "C_H4zNo713c",
+              "title": "따뜻한 빛과 표정",
+              "text": "따뜻한 야외에서 남성이 정면을 바라보고 여성의 뒷모습이 함께 보입니다.",
+              "sources": [
+                {
+                  "scene": 7,
+                  "startMs": 130200,
+                  "endMs": 163520
+                }
+              ]
+            },
+            {
+              "videoId": "o_iqqiJFSyY",
+              "title": "색과 질감에 집중",
+              "text": "푸른빛·흰빛의 추상 무늬에 파스텔과 Lee Mujin 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 6,
+                  "startMs": 147640,
+                  "endMs": 179040
+                }
+              ]
+            },
+            {
+              "videoId": "YSA8N2PuwFc",
+              "title": "글자와 낙서 그래픽",
+              "text": "붉은 배경에 세 남성, 유명가수전·PART.4·방송 로고가 보입니다.",
+              "sources": [
+                {
+                  "scene": 11,
+                  "startMs": 137560,
+                  "endMs": 153480
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ending",
+          "label": "마무리",
+          "question": "어떤 상태와 질문을 남기나",
+          "reading": "반전이나 다음 장면을 약속하지 않아도 청취 반응이 있습니다. 이야기의 결말 대신 곡을 듣는 형식으로 읽는 편이 맞습니다.",
+          "cells": [
+            {
+              "videoId": "C_H4zNo713c",
+              "title": "관계 이미지를 남김",
+              "text": "어스름한 야외에서 마주한 두 인물과 따뜻한 빛망울이 남습니다.",
+              "sources": [
+                {
+                  "scene": 10,
+                  "startMs": 213640,
+                  "endMs": 233120
+                }
+              ]
+            },
+            {
+              "videoId": "o_iqqiJFSyY",
+              "title": "같은 표지로 마침",
+              "text": "푸른빛·흰빛의 추상 무늬에 파스텔과 Lee Mujin 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 8,
+                  "startMs": 189000,
+                  "endMs": 199000
+                }
+              ]
+            },
+            {
+              "videoId": "YSA8N2PuwFc",
+              "title": "방송 표지가 남음",
+              "text": "붉은 배경에 세 남성, 유명가수전·PART.4·방송 로고가 보입니다.",
+              "sources": [
+                {
+                  "scene": 16,
+                  "startMs": 216200,
+                  "endMs": 235920
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "videoId": "-phHkuvt2N4",
+      "headline": "겨울 분위기는 선명하다. 그것이 조회를 만든 걸까",
+      "summary": "트리와 설원, 영화 OST의 두 인물, 노을 바다를 비교했습니다. 계절·작품 맥락은 다르지만, 화면 효과를 뒷받침할 댓글은 확보되지 않았습니다.",
+      "dimensions": [
+        {
+          "key": "opening",
+          "label": "도입",
+          "question": "어떤 관심에서 시작하나",
+          "reading": "대상은 크리스마스 이미지를 바로 전합니다. 대박 사례는 영화와 두 참여자를 함께 알리는 다른 관심 입구를 갖습니다.",
+          "cells": [
+            {
+              "videoId": "PfR7t1IWpe4",
+              "title": "영화 제목과 두 얼굴",
+              "text": "밝은 야외에 두 인물이 나란히 앉고 영화 제목·OST·진영&다현 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 30680
+                }
+              ]
+            },
+            {
+              "videoId": "-phHkuvt2N4",
+              "title": "트리와 설원",
+              "text": "눈 덮인 들판 중앙의 트리에 조명과 붉은 리본이 달리고 발자국이 이어집니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 20960
+                }
+              ]
+            },
+            {
+              "videoId": "cxAaWOYDi_M",
+              "title": "노을 바다와 곡명",
+              "text": "노을이 비친 바다와 별똥별 배경에 한글 곡명·가수 이름이 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 31040
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "development",
+          "label": "전개",
+          "question": "어떤 정보와 상황이 바뀌나",
+          "reading": "세 영상 모두 표지의 정서를 이어갑니다. 트리가 있다는 사실만으로 다음 장면을 궁금하게 만들거나 완청을 늘렸다고 볼 수 없습니다.",
+          "cells": [
+            {
+              "videoId": "PfR7t1IWpe4",
+              "title": "같은 인물 구도 유지",
+              "text": "밝은 야외에 두 인물이 나란히 앉고 영화 제목·OST·진영&다현 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 5,
+                  "startMs": 84640,
+                  "endMs": 99960
+                }
+              ]
+            },
+            {
+              "videoId": "-phHkuvt2N4",
+              "title": "같은 겨울 풍경 유지",
+              "text": "눈 덮인 들판 중앙의 트리에 조명과 붉은 리본이 달리고 발자국이 이어집니다.",
+              "sources": [
+                {
+                  "scene": 5,
+                  "startMs": 79480,
+                  "endMs": 109280
+                }
+              ]
+            },
+            {
+              "videoId": "cxAaWOYDi_M",
+              "title": "같은 바다 풍경 유지",
+              "text": "노을이 비친 바다와 별똥별 배경에 한글 곡명·가수 이름이 보입니다.",
+              "sources": [
+                {
+                  "scene": 5,
+                  "startMs": 82400,
+                  "endMs": 102640
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "emphasis",
+          "label": "강조",
+          "question": "어떤 시각 단서를 강조하나",
+          "reading": "계절·작품·풍경이라는 시각 단서가 다릅니다. 어느 단서가 클릭을 더 만들었는지는 노출과 선택 자료가 필요합니다.",
+          "cells": [
+            {
+              "videoId": "PfR7t1IWpe4",
+              "title": "작품명과 참여자 강조",
+              "text": "밝은 야외에 두 인물이 나란히 앉고 영화 제목·OST·진영&다현 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 9,
+                  "startMs": 166920,
+                  "endMs": 196400
+                }
+              ]
+            },
+            {
+              "videoId": "-phHkuvt2N4",
+              "title": "흰 눈과 따뜻한 불빛",
+              "text": "눈 덮인 들판 중앙의 트리에 조명과 붉은 리본이 달리고 발자국이 이어집니다.",
+              "sources": [
+                {
+                  "scene": 8,
+                  "startMs": 139960,
+                  "endMs": 158960
+                }
+              ]
+            },
+            {
+              "videoId": "cxAaWOYDi_M",
+              "title": "노을과 별빛 강조",
+              "text": "노을이 비친 바다와 별똥별 배경에 한글 곡명·가수 이름이 보입니다.",
+              "sources": [
+                {
+                  "scene": 9,
+                  "startMs": 164360,
+                  "endMs": 174640
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ending",
+          "label": "마무리",
+          "question": "어떤 상태와 질문을 남기나",
+          "reading": "세 편 모두 감정적 이미지를 남기지만 반응 비교 자료가 없습니다. 이미지의 인상과 실제 인기를 구분해야 합니다.",
+          "cells": [
+            {
+              "videoId": "PfR7t1IWpe4",
+              "title": "영화 이미지로 마침",
+              "text": "밝은 야외에 두 인물이 나란히 앉고 영화 제목·OST·진영&다현 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 13,
+                  "startMs": 237960,
+                  "endMs": 255360
+                }
+              ]
+            },
+            {
+              "videoId": "-phHkuvt2N4",
+              "title": "트리와 발자국이 남음",
+              "text": "눈 덮인 들판 중앙의 트리에 조명과 붉은 리본이 달리고 발자국이 이어집니다.",
+              "sources": [
+                {
+                  "scene": 12,
+                  "startMs": 188760,
+                  "endMs": 208680
+                }
+              ]
+            },
+            {
+              "videoId": "cxAaWOYDi_M",
+              "title": "풍경으로 마침",
+              "text": "노을이 비친 바다와 별똥별 배경에 한글 곡명·가수 이름이 보입니다.",
+              "sources": [
+                {
+                  "scene": 13,
+                  "startMs": 238240,
+                  "endMs": 258161
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "videoId": "12s3TIigzeI",
+      "headline": "거의 같은 화면, 비슷한 공개 시각. 반응은 정국에게 모였다",
+      "summary": "세 곡 모두 침대 위 인물과 Prankstar 표지가 반복됩니다. 화면·공개 시점이 비슷한데 성과가 달라, 피처링과 곡별 수요를 검토할 수 있는 비교입니다.",
+      "dimensions": [
+        {
+          "key": "opening",
+          "label": "도입",
+          "question": "어떤 관심에서 시작하나",
+          "reading": "세 편의 도입 이미지가 비슷합니다. 도입 화면이 특별해서 대상만 잘됐다는 설명은 지지가 약합니다.",
+          "cells": [
+            {
+              "videoId": "fKUKduhTP9I",
+              "title": "침대와 앨범 표기",
+              "text": "밝은 침실의 침대 위 인물을 내려다보며 Prankstar 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 13240
+                }
+              ]
+            },
+            {
+              "videoId": "12s3TIigzeI",
+              "title": "비교군과 비슷한 도입",
+              "text": "침대 위 웅크린 인물과 Prankstar 표기가 처음부터 후반까지 관찰됩니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 27960
+                }
+              ]
+            },
+            {
+              "videoId": "OqoHxg-Tvtc",
+              "title": "침대와 앨범 표기",
+              "text": "밝은 침실의 침대 위 인물과 Prankstar 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 27960
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "development",
+          "label": "전개",
+          "question": "어떤 정보와 상황이 바뀌나",
+          "reading": "세 곡 모두 눈에 띄는 사건 전개가 관찰되지 않습니다. 영상의 서사보다 곡·참여자·유통의 차이를 함께 봐야 합니다.",
+          "cells": [
+            {
+              "videoId": "fKUKduhTP9I",
+              "title": "같은 침실 구도 유지",
+              "text": "밝은 침실의 침대 위 인물을 내려다보며 Prankstar 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 7,
+                  "startMs": 79320,
+                  "endMs": 89200
+                }
+              ]
+            },
+            {
+              "videoId": "12s3TIigzeI",
+              "title": "시각적 사건 변화 적음",
+              "text": "침대 위 웅크린 인물과 Prankstar 표기가 처음부터 후반까지 관찰됩니다.",
+              "sources": [
+                {
+                  "scene": 5,
+                  "startMs": 82880,
+                  "endMs": 98960
+                }
+              ]
+            },
+            {
+              "videoId": "OqoHxg-Tvtc",
+              "title": "같은 침실 구도 유지",
+              "text": "밝은 침실의 침대 위 인물과 Prankstar 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 4,
+                  "startMs": 68200,
+                  "endMs": 87720
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "emphasis",
+          "label": "강조",
+          "question": "어떤 시각 단서를 강조하나",
+          "reading": "공통인 화면보다 제목에 적힌 피처링과 댓글의 관심 대상이 다릅니다. 댓글은 관심의 표현이며 클릭 원인의 직접 측정은 아닙니다.",
+          "cells": [
+            {
+              "videoId": "fKUKduhTP9I",
+              "title": "인물과 흰 침구 강조",
+              "text": "밝은 침실의 침대 위 인물을 내려다보며 Prankstar 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 13,
+                  "startMs": 168520,
+                  "endMs": 178440
+                }
+              ]
+            },
+            {
+              "videoId": "12s3TIigzeI",
+              "title": "같은 인물·같은 표기",
+              "text": "침대 위 웅크린 인물과 Prankstar 표기가 처음부터 후반까지 관찰됩니다.",
+              "sources": [
+                {
+                  "scene": 10,
+                  "startMs": 139960,
+                  "endMs": 153960
+                }
+              ]
+            },
+            {
+              "videoId": "OqoHxg-Tvtc",
+              "title": "흰 침구와 큰 글자",
+              "text": "밝은 침실의 침대 위 인물과 Prankstar 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 7,
+                  "startMs": 107200,
+                  "endMs": 118960
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ending",
+          "label": "마무리",
+          "question": "어떤 상태와 질문을 남기나",
+          "reading": "결말의 반전도 공통 설명이 되기 어렵습니다. 비슷한 시각 형식에서 갈린 성과는 음악과 수요·노출 자료로 더 좁혀야 합니다.",
+          "cells": [
+            {
+              "videoId": "fKUKduhTP9I",
+              "title": "같은 표지로 끝남",
+              "text": "밝은 침실의 침대 위 인물을 내려다보며 Prankstar 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 19,
+                  "startMs": 228040,
+                  "endMs": 238000
+                }
+              ]
+            },
+            {
+              "videoId": "12s3TIigzeI",
+              "title": "같은 구도가 남음",
+              "text": "침대 위 웅크린 인물과 Prankstar 표기가 처음부터 후반까지 관찰됩니다.",
+              "sources": [
+                {
+                  "scene": 14,
+                  "startMs": 188040,
+                  "endMs": 198000
+                }
+              ]
+            },
+            {
+              "videoId": "OqoHxg-Tvtc",
+              "title": "같은 표지로 끝남",
+              "text": "밝은 침실의 침대 위 인물과 Prankstar 표기가 반복됩니다.",
+              "sources": [
+                {
+                  "scene": 10,
+                  "startMs": 146360,
+                  "endMs": 156000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "videoId": "YtJZUTNCie0",
+      "headline": "팬은 새 편곡을 반겼다. 비교군에서는 다른 발견 경로가 보인다",
+      "summary": "불 켜진 창문, 회색 글자 콜라주, 강렬한 색채를 비교했습니다. 대상은 편곡·피아노 반응, 폭망 사례에도 매장과 자동재생에서 발견했다는 진술이 있습니다.",
+      "dimensions": [
+        {
+          "key": "opening",
+          "label": "도입",
+          "question": "어떤 관심에서 시작하나",
+          "reading": "대박 사례는 한 창문의 빛, 대상은 글자, 폭망 사례는 색채를 내세웁니다. 시각적 첫인상은 확실히 다릅니다.",
+          "cells": [
+            {
+              "videoId": "22vIaXN3eo8",
+              "title": "어두운 건물과 불빛",
+              "text": "푸른 밤의 건물 외벽에 주황빛 창문 하나가 두드러집니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 29080
+                }
+              ]
+            },
+            {
+              "videoId": "YtJZUTNCie0",
+              "title": "글자와 질감에서 시작",
+              "text": "회색 질감 바탕에 검은 글자가 흩어지고 FOREVER·FOR RIVER 문구가 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 17240
+                }
+              ]
+            },
+            {
+              "videoId": "E52AXA2ue_4",
+              "title": "색과 질감이 먼저 보임",
+              "text": "검정 바탕에 분홍·보라·빨강 질감과 식물 같은 실루엣이 겹칩니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 15960
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "development",
+          "label": "전개",
+          "question": "어떤 정보와 상황이 바뀌나",
+          "reading": "사건 전개보다 분위기가 유지됩니다. NAVER MI의 일부 구간은 정보 부족 응답이어서, 이 비교에는 시각 설명이 있는 구간만 연결했습니다.",
+          "cells": [
+            {
+              "videoId": "22vIaXN3eo8",
+              "title": "같은 건물 구도 반복",
+              "text": "푸른 밤의 건물 외벽에 주황빛 창문 하나가 두드러집니다.",
+              "sources": [
+                {
+                  "scene": 4,
+                  "startMs": 58200,
+                  "endMs": 77600
+                }
+              ]
+            },
+            {
+              "videoId": "YtJZUTNCie0",
+              "title": "같은 타이포그래피 유지",
+              "text": "회색 질감 바탕에 검은 글자가 흩어지고 FOREVER·FOR RIVER 문구가 보입니다.",
+              "sources": [
+                {
+                  "scene": 5,
+                  "startMs": 84760,
+                  "endMs": 103840
+                }
+              ]
+            },
+            {
+              "videoId": "E52AXA2ue_4",
+              "title": "추상 콜라주가 이어짐",
+              "text": "검정 바탕에 분홍·보라·빨강 질감과 식물 같은 실루엣이 겹칩니다.",
+              "sources": [
+                {
+                  "scene": 6,
+                  "startMs": 98880,
+                  "endMs": 121200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "emphasis",
+          "label": "강조",
+          "question": "어떤 시각 단서를 강조하나",
+          "reading": "구체적 장소·타이포그래피·추상 질감이라는 차이입니다. 대상의 차별적 반응은 화면보다 편곡과 피아노에 연결됩니다.",
+          "cells": [
+            {
+              "videoId": "22vIaXN3eo8",
+              "title": "차가운 벽과 따뜻한 창",
+              "text": "푸른 밤의 건물 외벽에 주황빛 창문 하나가 두드러집니다.",
+              "sources": [
+                {
+                  "scene": 8,
+                  "startMs": 125960,
+                  "endMs": 135840
+                }
+              ]
+            },
+            {
+              "videoId": "YtJZUTNCie0",
+              "title": "흩어진 글자 강조",
+              "text": "회색 질감 바탕에 검은 글자가 흩어지고 FOREVER·FOR RIVER 문구가 보입니다.",
+              "sources": [
+                {
+                  "scene": 9,
+                  "startMs": 148520,
+                  "endMs": 160960
+                }
+              ]
+            },
+            {
+              "videoId": "E52AXA2ue_4",
+              "title": "강한 색 대비와 실루엣",
+              "text": "검정 바탕에 분홍·보라·빨강 질감과 식물 같은 실루엣이 겹칩니다.",
+              "sources": [
+                {
+                  "scene": 9,
+                  "startMs": 148320,
+                  "endMs": 190840
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ending",
+          "label": "마무리",
+          "question": "어떤 상태와 질문을 남기나",
+          "reading": "결말의 사건보다 곡을 듣는 형식이 공통입니다. 반복 청취와 새 유입의 실제 비중은 공개 조회수로 나눌 수 없습니다.",
+          "cells": [
+            {
+              "videoId": "22vIaXN3eo8",
+              "title": "불 켜진 창문이 남음",
+              "text": "푸른 밤의 건물 외벽에 주황빛 창문 하나가 두드러집니다.",
+              "sources": [
+                {
+                  "scene": 11,
+                  "startMs": 155240,
+                  "endMs": 165000
+                }
+              ]
+            },
+            {
+              "videoId": "YtJZUTNCie0",
+              "title": "글자 표지로 끝남",
+              "text": "회색 질감 바탕에 검은 글자가 흩어지고 FOREVER·FOR RIVER 문구가 보입니다.",
+              "sources": [
+                {
+                  "scene": 13,
+                  "startMs": 198040,
+                  "endMs": 208000
+                }
+              ]
+            },
+            {
+              "videoId": "E52AXA2ue_4",
+              "title": "질감 이미지가 남음",
+              "text": "검정 바탕에 분홍·보라·빨강 질감과 식물 같은 실루엣이 겹칩니다.",
+              "sources": [
+                {
+                  "scene": 13,
+                  "startMs": 236560,
+                  "endMs": 276920
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "videoId": "jogPRI91no4",
+      "headline": "어두워서 덜 봤다? 비교만으로는 그 결론이 나오지 않는다",
+      "summary": "밝은 언덕, 어두운 창가, 흑백 인물을 비교했습니다. 화면 차이는 보이지만 대상 댓글 1건은 가사 전재여서 공감이나 이탈의 근거로 쓰지 않았습니다.",
+      "dimensions": [
+        {
+          "key": "opening",
+          "label": "도입",
+          "question": "어떤 관심에서 시작하나",
+          "reading": "대박 사례는 열린 야외, 대상은 닫힌 실내, 폭망 사례는 인물로 시작합니다. 관심의 입구는 다르지만 선택 자료는 없습니다.",
+          "cells": [
+            {
+              "videoId": "c-2dtUEQvjE",
+              "title": "언덕길과 두 인물",
+              "text": "푸른 하늘 아래 언덕길에 두 사람이 서고 나를 찾아서 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 19760
+                }
+              ]
+            },
+            {
+              "videoId": "jogPRI91no4",
+              "title": "사람보다 공간에서 시작",
+              "text": "어두운 실내의 창에서 빛이 들어오고 바닥·벽에 그림자가 드리웁니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 22720
+                }
+              ]
+            },
+            {
+              "videoId": "xRY1Em4iv_o",
+              "title": "정면의 흑백 인물",
+              "text": "검은 정장과 넥타이 차림 남성에 TAEK WOO 표기, 겹친 얼굴 효과가 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 10960
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "development",
+          "label": "전개",
+          "question": "어떤 정보와 상황이 바뀌나",
+          "reading": "대상에는 새 사건보다 공간의 분위기가 이어집니다. 이 형식이 청취를 돕는지 지루하게 하는지는 유지율로 확인해야 합니다.",
+          "cells": [
+            {
+              "videoId": "c-2dtUEQvjE",
+              "title": "같은 야외 인물 구도",
+              "text": "푸른 하늘 아래 언덕길에 두 사람이 서고 나를 찾아서 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 4,
+                  "startMs": 78600,
+                  "endMs": 97640
+                }
+              ]
+            },
+            {
+              "videoId": "jogPRI91no4",
+              "title": "같은 실내 정서 유지",
+              "text": "어두운 실내의 창에서 빛이 들어오고 바닥·벽에 그림자가 드리웁니다.",
+              "sources": [
+                {
+                  "scene": 4,
+                  "startMs": 60280,
+                  "endMs": 76960
+                }
+              ]
+            },
+            {
+              "videoId": "xRY1Em4iv_o",
+              "title": "인물과 잔상 효과 반복",
+              "text": "검은 정장과 넥타이 차림 남성에 TAEK WOO 표기, 겹친 얼굴 효과가 보입니다.",
+              "sources": [
+                {
+                  "scene": 4,
+                  "startMs": 49160,
+                  "endMs": 82360
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "emphasis",
+          "label": "강조",
+          "question": "어떤 시각 단서를 강조하나",
+          "reading": "밝기·공간·인물 유무가 다릅니다. 다른 곡과 다른 공개 시점을 함께 비교하므로 시각 요소 하나의 효과를 떼어낼 수 없습니다.",
+          "cells": [
+            {
+              "videoId": "c-2dtUEQvjE",
+              "title": "푸른 하늘과 넓은 공간",
+              "text": "푸른 하늘 아래 언덕길에 두 사람이 서고 나를 찾아서 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 6,
+                  "startMs": 120200,
+                  "endMs": 135280
+                }
+              ]
+            },
+            {
+              "videoId": "jogPRI91no4",
+              "title": "빛과 그림자의 대비",
+              "text": "어두운 실내의 창에서 빛이 들어오고 바닥·벽에 그림자가 드리웁니다.",
+              "sources": [
+                {
+                  "scene": 8,
+                  "startMs": 126480,
+                  "endMs": 136200
+                }
+              ]
+            },
+            {
+              "videoId": "xRY1Em4iv_o",
+              "title": "얼굴과 겹침 효과",
+              "text": "검은 정장과 넥타이 차림 남성에 TAEK WOO 표기, 겹친 얼굴 효과가 보입니다.",
+              "sources": [
+                {
+                  "scene": 8,
+                  "startMs": 113280,
+                  "endMs": 127960
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ending",
+          "label": "마무리",
+          "question": "어떤 상태와 질문을 남기나",
+          "reading": "세 영상의 형식은 감정적 여운을 남길 수 있지만, 대상의 가사 전재 한 건이 그 효과를 입증하지는 않습니다.",
+          "cells": [
+            {
+              "videoId": "c-2dtUEQvjE",
+              "title": "언덕길 인물이 남음",
+              "text": "푸른 하늘 아래 언덕길에 두 사람이 서고 나를 찾아서 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 9,
+                  "startMs": 181040,
+                  "endMs": 203000
+                }
+              ]
+            },
+            {
+              "videoId": "jogPRI91no4",
+              "title": "조용한 공간이 남음",
+              "text": "어두운 실내의 창에서 빛이 들어오고 바닥·벽에 그림자가 드리웁니다.",
+              "sources": [
+                {
+                  "scene": 11,
+                  "startMs": 188960,
+                  "endMs": 204360
+                }
+              ]
+            },
+            {
+              "videoId": "xRY1Em4iv_o",
+              "title": "같은 인물로 마침",
+              "text": "검은 정장과 넥타이 차림 남성에 TAEK WOO 표기, 겹친 얼굴 효과가 보입니다.",
+              "sources": [
+                {
+                  "scene": 11,
+                  "startMs": 154280,
+                  "endMs": 185280
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "videoId": "3ojUPaBrsOI",
+      "headline": "여성 클로즈업은 공통이다. 겨울 감상과 음질 비판은 따로 읽는다",
+      "summary": "대상과 대박 사례는 여성 클로즈업, 폭망 사례는 소파의 남성입니다. 대상에는 겨울 감상, 대박 사례에는 음질 불만도 있어 조회와 평가를 구분했습니다.",
+      "dimensions": [
+        {
+          "key": "opening",
+          "label": "도입",
+          "question": "어떤 관심에서 시작하나",
+          "reading": "대상과 대박 사례는 얼굴, 폭망 사례는 휴식하는 인물로 시작합니다. 시각적 유사성만으로 인기 기여를 확정할 수 없습니다.",
+          "cells": [
+            {
+              "videoId": "3K8b80qpKqA",
+              "title": "실내의 얼굴 클로즈업",
+              "text": "은은한 실내 조명 아래 짧은 머리 여성의 얼굴과 어깨가 가까이 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 13520
+                }
+              ]
+            },
+            {
+              "videoId": "3ojUPaBrsOI",
+              "title": "야외의 얼굴 클로즈업",
+              "text": "도시 거리에서 여성의 얼굴이 가까이 보이고 바람에 머리카락이 흩날립니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 13200
+                }
+              ]
+            },
+            {
+              "videoId": "TxXqhFcl3kA",
+              "title": "휴식하는 남성",
+              "text": "밝은 실내의 소파에서 남성이 줄무늬 쿠션을 안고 눈을 감고 있습니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 20160
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "development",
+          "label": "전개",
+          "question": "어떤 정보와 상황이 바뀌나",
+          "reading": "세 편 모두 새 사건보다 인물의 분위기를 유지합니다. 요약 구간 수를 컷 수나 편집 속도로 읽지 않았습니다.",
+          "cells": [
+            {
+              "videoId": "3K8b80qpKqA",
+              "title": "비슷한 인물 구도 유지",
+              "text": "은은한 실내 조명 아래 짧은 머리 여성의 얼굴과 어깨가 가까이 보입니다.",
+              "sources": [
+                {
+                  "scene": 5,
+                  "startMs": 90880,
+                  "endMs": 103800
+                }
+              ]
+            },
+            {
+              "videoId": "3ojUPaBrsOI",
+              "title": "같은 거리와 인물 유지",
+              "text": "도시 거리에서 여성의 얼굴이 가까이 보이고 바람에 머리카락이 흩날립니다.",
+              "sources": [
+                {
+                  "scene": 5,
+                  "startMs": 70000,
+                  "endMs": 87080
+                }
+              ]
+            },
+            {
+              "videoId": "TxXqhFcl3kA",
+              "title": "같은 소파 구도 유지",
+              "text": "밝은 실내의 소파에서 남성이 줄무늬 쿠션을 안고 눈을 감고 있습니다.",
+              "sources": [
+                {
+                  "scene": 6,
+                  "startMs": 86880,
+                  "endMs": 96520
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "emphasis",
+          "label": "강조",
+          "question": "어떤 시각 단서를 강조하나",
+          "reading": "대상은 거리의 바람과 불빛, 대박 사례는 실내 얼굴, 폭망 사례는 쿠션과 휴식을 강조합니다. 음질 평가는 별도 근거가 필요합니다.",
+          "cells": [
+            {
+              "videoId": "3K8b80qpKqA",
+              "title": "얼굴과 조명 강조",
+              "text": "은은한 실내 조명 아래 짧은 머리 여성의 얼굴과 어깨가 가까이 보입니다.",
+              "sources": [
+                {
+                  "scene": 10,
+                  "startMs": 172480,
+                  "endMs": 182280
+                }
+              ]
+            },
+            {
+              "videoId": "3ojUPaBrsOI",
+              "title": "머리카락과 도시 불빛",
+              "text": "도시 거리에서 여성의 얼굴이 가까이 보이고 바람에 머리카락이 흩날립니다.",
+              "sources": [
+                {
+                  "scene": 8,
+                  "startMs": 118440,
+                  "endMs": 130961
+                }
+              ]
+            },
+            {
+              "videoId": "TxXqhFcl3kA",
+              "title": "쿠션과 398KM 표기",
+              "text": "밝은 실내의 소파에서 남성이 줄무늬 쿠션을 안고 눈을 감고 있습니다.",
+              "sources": [
+                {
+                  "scene": 10,
+                  "startMs": 135160,
+                  "endMs": 153560
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ending",
+          "label": "마무리",
+          "question": "어떤 상태와 질문을 남기나",
+          "reading": "대상에는 겨울 감상, 대박 사례에는 호평과 음질 비판이 함께 있습니다. 조회 규모와 개별 품질 평가는 다른 정보입니다.",
+          "cells": [
+            {
+              "videoId": "3K8b80qpKqA",
+              "title": "실내 인물이 남음",
+              "text": "은은한 실내 조명 아래 짧은 머리 여성의 얼굴과 어깨가 가까이 보입니다.",
+              "sources": [
+                {
+                  "scene": 14,
+                  "startMs": 237960,
+                  "endMs": 253640
+                }
+              ]
+            },
+            {
+              "videoId": "3ojUPaBrsOI",
+              "title": "거리의 표정이 남음",
+              "text": "도시 거리에서 여성의 얼굴이 가까이 보이고 바람에 머리카락이 흩날립니다.",
+              "sources": [
+                {
+                  "scene": 12,
+                  "startMs": 189000,
+                  "endMs": 205880
+                }
+              ]
+            },
+            {
+              "videoId": "TxXqhFcl3kA",
+              "title": "실내 휴식 이미지",
+              "text": "밝은 실내의 소파에서 남성이 줄무늬 쿠션을 안고 눈을 감고 있습니다.",
+              "sources": [
+                {
+                  "scene": 15,
+                  "startMs": 220120,
+                  "endMs": 231760
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "videoId": "MHrfdsWllwA",
+      "headline": "같은 날 올라와도, 처음 세상에 나온 곡은 아닐 수 있다",
+      "summary": "겨울 마을, 흑백 인물, 투명 조형물을 비교했습니다. 대박 사례에는 다른 플랫폼에서 듣다가 사라졌다는 진술이 있어 현재 게시일과 곡의 이력을 나눠 봤습니다.",
+      "dimensions": [
+        {
+          "key": "opening",
+          "label": "도입",
+          "question": "어떤 관심에서 시작하나",
+          "reading": "실사 인물·겨울 풍경·추상 조형물로 관심의 입구가 다릅니다. 그러나 같은 게시 시각이 같은 곡의 이력까지 뜻하지는 않습니다.",
+          "cells": [
+            {
+              "videoId": "2zg2_mUQjEM",
+              "title": "흑백 인물과 독특한 포즈",
+              "text": "밝은 스튜디오에서 선글라스 쓴 두 남성이 업힌 듯 포즈를 취하고 Patek on Wine 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 37360
+                }
+              ]
+            },
+            {
+              "videoId": "MHrfdsWllwA",
+              "title": "설경과 사진 찍는 인물",
+              "text": "노을진 바다를 향해 여성이 휴대전화를 들고 눈 덮인 마을을 바라봅니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 13960
+                }
+              ]
+            },
+            {
+              "videoId": "vIXUVf-ejGY",
+              "title": "유리 같은 구체와 고리",
+              "text": "밝은 바탕에 투명 구체·고리와 주황색 중심부, blended noise·PYRAT 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 1,
+                  "startMs": 0,
+                  "endMs": 16920
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "development",
+          "label": "전개",
+          "question": "어떤 정보와 상황이 바뀌나",
+          "reading": "세 편은 반복되는 구도를 유지합니다. 대상의 풍경이 특별히 완청을 늘렸는지는 장면 묘사만으로 알 수 없습니다.",
+          "cells": [
+            {
+              "videoId": "2zg2_mUQjEM",
+              "title": "같은 두 인물 구도",
+              "text": "밝은 스튜디오에서 선글라스 쓴 두 남성이 업힌 듯 포즈를 취하고 Patek on Wine 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 5,
+                  "startMs": 73840,
+                  "endMs": 97720
+                }
+              ]
+            },
+            {
+              "videoId": "MHrfdsWllwA",
+              "title": "같은 골목 풍경 유지",
+              "text": "노을진 바다를 향해 여성이 휴대전화를 들고 눈 덮인 마을을 바라봅니다.",
+              "sources": [
+                {
+                  "scene": 4,
+                  "startMs": 48040,
+                  "endMs": 73520
+                }
+              ]
+            },
+            {
+              "videoId": "vIXUVf-ejGY",
+              "title": "추상 조형물 구도 유지",
+              "text": "투명한 구체·고리와 주황색 중심부가 보이고 blended·noise·you 글자가 배치됩니다.",
+              "sources": [
+                {
+                  "scene": 3,
+                  "startMs": 38720,
+                  "endMs": 57240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "emphasis",
+          "label": "강조",
+          "question": "어떤 시각 단서를 강조하나",
+          "reading": "시각적 차이는 크지만, 비교군 댓글이 더 구체적으로 알려주는 것은 기존 청취 경험입니다. 화면 효과와 재발견 수요를 나눠 봐야 합니다.",
+          "cells": [
+            {
+              "videoId": "2zg2_mUQjEM",
+              "title": "선글라스와 정장 대비",
+              "text": "밝은 스튜디오에서 선글라스 쓴 두 남성이 업힌 듯 포즈를 취하고 Patek on Wine 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 9,
+                  "startMs": 153280,
+                  "endMs": 165160
+                }
+              ]
+            },
+            {
+              "videoId": "MHrfdsWllwA",
+              "title": "눈·노을·바다의 색",
+              "text": "노을진 바다를 향해 여성이 휴대전화를 들고 눈 덮인 마을을 바라봅니다.",
+              "sources": [
+                {
+                  "scene": 6,
+                  "startMs": 85040,
+                  "endMs": 114240
+                }
+              ]
+            },
+            {
+              "videoId": "vIXUVf-ejGY",
+              "title": "투명 질감과 주황색",
+              "text": "투명 구체와 곡선 구조물, 주황색 중심부와 PYRAT 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 6,
+                  "startMs": 141800,
+                  "endMs": 155440
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ending",
+          "label": "마무리",
+          "question": "어떤 상태와 질문을 남기나",
+          "reading": "대상은 풍경의 여운을 남깁니다. 댓글 한 건의 초기화 불만을 영상미 평가로 옮기거나 신규 유입의 부재로 읽지 않았습니다.",
+          "cells": [
+            {
+              "videoId": "2zg2_mUQjEM",
+              "title": "같은 인물 표지가 남음",
+              "text": "밝은 스튜디오에서 선글라스 쓴 두 남성이 업힌 듯 포즈를 취하고 Patek on Wine 표기가 보입니다.",
+              "sources": [
+                {
+                  "scene": 13,
+                  "startMs": 207200,
+                  "endMs": 224800
+                }
+              ]
+            },
+            {
+              "videoId": "MHrfdsWllwA",
+              "title": "겨울 마을이 남음",
+              "text": "노을진 바다를 향해 여성이 휴대전화를 들고 눈 덮인 마을을 바라봅니다.",
+              "sources": [
+                {
+                  "scene": 9,
+                  "startMs": 153800,
+                  "endMs": 173080
+                }
+              ]
+            },
+            {
+              "videoId": "vIXUVf-ejGY",
+              "title": "조형물과 글자가 남음",
+              "text": "투명 고리·물방울 같은 조형물과 주황색 중심부에 noise, you·PYRAT 표기가 남습니다.",
+              "sources": [
+                {
+                  "scene": 8,
+                  "startMs": 165120,
+                  "endMs": 184600
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

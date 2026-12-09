@@ -29,7 +29,7 @@ def api_key():
 
 
 def fetch(key, resource="videos", **params):
-    if resource not in {"videos", "channels", "playlistItems", "commentThreads"}:
+    if resource not in {"videos", "channels", "playlistItems", "commentThreads", "search"}:
         raise ValueError("Unsupported YouTube resource")
     url = "https://www.googleapis.com/youtube/v3/" + resource + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"X-Goog-Api-Key": key})

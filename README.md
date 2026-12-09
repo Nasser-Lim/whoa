@@ -8,6 +8,27 @@ YouTube trends, explained with evidence.
 - Frontend: plain HTML/CSS/JavaScript, GitHub Pages `main:/docs`
 - Collector: Python 3.11+, standard library only
 
+## Default CLI: comparative research
+
+```powershell
+python research.py VIDEO_ID
+python research.py --pending-comparisons --jobs 3
+# Inspect selection without requesting NAVER MI or Qwen:
+python research.py VIDEO_ID --plan
+# Override the two controls in high/low order:
+python research.py VIDEO_ID --controls HIGH_VIDEO_ID LOW_VIDEO_ID
+# Single-video analysis is an explicit exception:
+python research.py VIDEO_ID --single
+# A video ID beginning with '-' uses the standard argument separator:
+python research.py --publish-reviewed -- -phHkuvt2N4
+```
+
+The default pipeline discovers same-channel controls via YouTube search, filters duration/publication age, excludes instrumental uploads, and keeps recognizable trailer format when the target is a trailer. It chooses the high/low cumulative-view pair within the 12 closest-age eligible uploads. The full eligible pool and selection timestamp are cached privately. It processes NAVER MI for all three videos, collects bounded comments and metrics, then requests a Qwen comparison draft. High/low are relative to the selected control pool; publication-age and song differences remain visible. An insufficient comparison pool raises an error rather than silently changing to single-video research. Format, song identity and marketing still require review.
+
+Cached NAVER MI results are reused. Read timeouts can resume only with a known asset ID. Qwen errors remain in `draft_error.json` for review; there is no automatic paid fallback or repeated inference on resume. CLI state stays `needs_review`, never complete, until the three-video evidence and four scene dimensions are reviewed. The existing `media.py`, `evidence.py`, and `analyze.py` commands are low-level single-target tools; use `research.py` as the project entry point.
+
+After reviewing the draft and actual source intervals, save `.private/research/VIDEO_ID/reviewed.json` with `mode: comparison`, `reviewedAt` and `needsReview: false`. `python research.py VIDEO_ID --publish-reviewed` validates the report citations, three distinct video IDs, NAVER MI evidence for every video and four source-linked scene dimensions before writing the local board and scene comparison data. GitHub publication remains a separate deployment step. A metadata-only reference list cannot pass this gate.
+
 ## Collect public candidates
 
 Create `.env` from `.env.example` locally and set `YOUTUBE_API_KEY`. The key must be restricted to `youtube.googleapis.com`. Never commit `.env` or `.private/`.
@@ -32,7 +53,7 @@ The collector stores a private rolling 30-day SQLite observation history. It exp
 5. Generate a private Qwen draft and review observations, hypotheses, comparison evidence and limitations.
 6. Export only approved public analysis fields to the board.
 
-The board publishes real YouTube metadata and reviewed NAVER MI/Qwen reports. No popular-video cause is inferred from a title or view count. The UI renders `miStatus: complete` plus `analysis.observation`, `hypothesis`, `comparison`, `limitations` and linked evidence when reviewed results are supplied. A metric refresh preserves reviewed reports. There is no scheduler or matched-control evaluation yet.
+The board publishes real YouTube metadata and reviewed NAVER MI/Qwen reports. No popular-video cause is inferred from a title or view count. The UI renders `miStatus: complete` plus `analysis.observation`, `hypothesis`, `comparison`, `limitations` and linked evidence when reviewed results are supplied. A metric refresh preserves reviewed reports. Comparative research is the default, but these exploratory comparisons are not matched-age causal controls. No scheduler is configured.
 
 ## End-to-end pilot
 
@@ -40,16 +61,14 @@ Install `requirements.txt`, ffmpeg and a supported Node runtime for yt-dlp. Add 
 
 ```powershell
 python collect.py --region KR --count 24
-python media.py VIDEO_ID --language KO
-python evidence.py VIDEO_ID
-python analyze.py .private/evidence/VIDEO_ID.json
-# Inspect the actual scenes, draft, citations and limitations before approval:
-python review.py VIDEO_ID --approve
+python research.py VIDEO_ID
+# Review all three videos and four scene dimensions, then export:
+python research.py VIDEO_ID --publish-reviewed
 ```
 
 `media.py` privately caches downloads, proxies, import/index/summary results and resume state. Requests already completed are reused. Media is not published to Pages. NAVER MI is a separate metered NCP service; the Qwen free allocation does not cover NAVER MI charges.
 
-`evidence.py` collects up to 30 relevance-sorted and 30 time-sorted top-level comments, deduplicates them, and includes up to four excerpts per ordering without author information. This is a biased sample, not an estimate of all viewers' reactions. Same-channel recent videos provide metadata-only references; they are **not** matched controls and have no comparable-age view history. Popularity hypotheses remain unproven until controlled content experiments or a stronger comparison design are available.
+The default `research.py` collects up to 30 relevance-sorted and 30 time-sorted top-level comments separately for all three videos, deduplicates them, and selects up to six per ordering without author information for the private draft. This is a biased sample, not an estimate of all viewers' reactions. Zero comments and failed comment requests remain distinct. Long lyrics are not exported as viewer opinions. The legacy low-level `evidence.py` has only metadata references; it cannot create a completed comparative study. Popularity hypotheses remain unproven until controlled content experiments or a stronger comparison design are available.
 
 ## Qwen analysis drafts
 
@@ -77,7 +96,7 @@ The old SBS PoC is independent and its media, credentials and raw results must n
 
 ## Scene comparisons (2026-12-09)
 
-The public viewer presents source-linked text comparisons for five studies with four functional lenses (opening, development, emphasis, ending) and three videos per lens. Sixty observations link to 114 source intervals from cached NAVER MI summaries. Scene captures and the enlarged-image viewer have been removed from the published site, including the method example. Original YouTube thumbnails remain. No cached media or full NAVER MI responses are published.
+The public viewer presents source-linked text comparisons for twelve studies with four functional lenses (opening, development, emphasis, ending) and three videos per lens. There are 144 comparison cells linked to 198 source intervals from cached NAVER MI summaries. The complete studies reference 36 distinct source videos. Scene captures and the enlarged-image viewer have been removed from the published site, including the method example. Original YouTube thumbnails remain. No cached media or full NAVER MI responses are published.
 
 The main board labels controls as 비교군 대박 사례 / 비교군 폭망 사례; the modal uses 대박 사례 / 폭망 사례. Section titles in the modal use a two-line quotation with vertical padding. The title information icon links to `method.html#comparison`; both footers show 임태우 and the requested contact address.
 
@@ -113,6 +132,8 @@ Each new comparison study preserves the screened pool, current metadata, scene r
 
 The middle target tile now has a blue border and pale fill around the full tile in both board cards and modals. Research counts are derived from the completed board entries. No schedule was enabled.
 
-## Seven additional audio cases (2026-12-09)
+## Seven additional comparative audio cases (2026-12-09)
 
-Added seven reviewed single-video studies: Pastel, Deep White, Love is Blind, FOREVER FOR RIVER (BLUE HOUR), I'm Not Needed, One Love Heals Another, and I See You. All seven use actual NAVER MI results and freshly collected comments. Qwen drafts were editorially rewritten to remove unsupported causal rankings, arbitrary retention thresholds, invalid citations, and full lyrics. The board has 12 reviewed videos: five comparative studies and seven single-video studies. Sparse or absent comments are reported explicitly; no matched-control claims or new scene captures are added. Research buttons animate with reduced-motion support.
+Upgraded Pastel, Deep White, Love is Blind, FOREVER FOR RIVER (BLUE HOUR), I'm Not Needed, One Love Heals Another, and I See You to actual three-video research. Fourteen new controls were processed in NAVER MI; the 21 audio sources contain 254 scene summaries and 290 deduplicated sampled comment IDs. The board now has twelve comparative studies and a twelve-case overview. Qwen drafts were editorially rewritten to remove unsupported causal rankings, arbitrary retention thresholds, invalid citations, and full lyrics. Same-time CODE KUNST uploads share a similar visual format, while the PATEKO comments raise prior-listening history as a competing explanation. These are useful contrasts, not causal estimates. Sparse comments, comment-fetch failures and uninformative NAVER MI intervals remain explicit; no new scene captures were added.
+
+`research.py` validates reviewed publication against all three videos' cited evidence and the exact cached NAVER MI scene/start/end intervals. It rejects unchecked extractive placeholders, reuses completed work on rerun, and can register a reviewed new target in the board. Completion state changes only after local board and scene export. Empty pending batches exit successfully. The standard `--` separator supports video IDs beginning with a hyphen. Research buttons retain reduced-motion support.
