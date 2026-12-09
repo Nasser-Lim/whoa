@@ -18,9 +18,22 @@ function cited(text){
 }
 function duration(seconds) {if(seconds==null)return '';const h=Math.floor(seconds/3600);const m=Math.floor(seconds%3600/60);const s=String(seconds%60).padStart(2,'0');return h?`${h}:${String(m).padStart(2,'0')}:${s}`:`${m}:${s}`;}
 function external(id,text){const a=node('a','external',text);a.href=`https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;a.target='_blank';a.rel='noopener noreferrer';return a;}
+function comparePanel(video){
+ const c=video.comparisonStudy;const panel=node('section','comparison-study');
+ panel.append(node('span','pill','고조회 / 저조회 비교'),node('h3',null,c.headline),node('p',null,c.takeaway));
+ const max=Math.max(...c.controls.map(x=>x.views));
+ for(const row of c.controls){const item=node('article','comparison-row');const link=external(row.id,row.label+' · '+row.title+' ↗');item.append(link,node('strong',null,number(row.views)+'회'));
+ const track=node('div','bar-track');const bar=node('div','bar-fill '+row.role);bar.style.width=(row.views/max*100)+'%';track.append(bar);item.append(track,node('small',null,`게시 ${date(row.publishedAt)} · 경과 ${((new Date(c.collectedAt)-new Date(row.publishedAt))/3600000).toFixed(1)}시간 · ${row.duration}초 · 조회 1천 회당 좋아요 ${(row.likes/row.views*1000).toFixed(2)}건`));panel.append(item);}
+ panel.append(node('p','analysis-provenance',`비교군 수집 ${date(c.collectedAt)} KST · 막대는 누적 조회수의 선형 비율 · 고/저는 이 쌍 안의 상대적 구분`));
+ const grid=node('div','finding-grid');for(const f of c.findings){const box=node('article');box.append(node('b',null,f.label),node('p',null,f.text));grid.append(box);}panel.append(grid);
+ const limits=node('details','evidence-panel');limits.append(node('summary',null,'선정 기준·해석 한계·장면 근거'),node('p',null,c.selection),node('p',null,c.limit));
+ for(const e of c.scenes){const a=external(e.id,`${e.label} · ${duration(Math.floor(e.startMs/1000))} 장면 ↗`);a.href+=`&t=${Math.floor(e.startMs/1000)}`;limits.append(a,node('p',null,e.text));}const pool=node('details','evidence-panel');pool.append(node('summary',null,'검토한 후보 목록 '+c.selectionPool.length+'편'));for(const v of c.selectionPool){pool.append(external(v.id,v.title+' · '+number(v.views)+'회'));}limits.append(pool);panel.append(limits);return panel;
+}
+function renderResearch(){const container=$('research-cards');container.replaceChildren();for(const v of board.videos.filter(v=>v.comparisonStudy)){const c=v.comparisonStudy;const card=node('article','research-card');const img=node('img');img.src=v.thumbnail;img.alt='';card.append(img,node('span','pill',v.channel),node('h3',null,c.headline),node('p',null,c.takeaway));const button=node('button','secondary','비교 결과 읽기 ↗');button.addEventListener('click',()=>details(v));card.append(button);container.append(card);}}
 function details(video){
   $('detail-title').textContent=video.title;$('detail-channel').textContent=video.channel;
   const body=$('detail-body');body.replaceChildren();
+  if(video.comparisonStudy)body.append(comparePanel(video));
   body.append(node('h3',null,'확인된 공개 지표'),node('p',null,`조회 ${number(video.views)} · 좋아요 ${number(video.likes)} · 댓글 ${number(video.comments)}`));
   body.append(node('p',null,`게시 ${date(video.publishedAt)} · 수집 ${date(board.collectedAt)} (한국 시간)`));
   body.append(node('div','callout',video.growthStatus==='measured'?`관측 구간의 시간당 조회 증가: ${number(video.viewsPerHour)}회. 인기 원인은 영상 분석 및 비교 검증이 필요합니다.`:'증가 속도는 아직 계산하지 않았습니다. 누적 조회수만으로 현재 급상승을 확정하지 않습니다.'));
@@ -33,7 +46,7 @@ function details(video){
       body.append(node('h3',null,'인기를 설명하는 가설과 경쟁 설명'));
       const theories={arousal:'감정 각성',curiosity:'정보 격차',distribution:'내용 외 요인',structural:'구조적 바이럴',platform:'선택·시청·만족'};
       for(const mechanism of analysis.mechanisms || []){
-        const card=node('article','mechanism');card.append(node('span','pill',mechanism.stage),node('h4',null,mechanism.title));
+        const card=node('details','mechanism');card.append(node('summary',null,mechanism.title));card.append(node('span','pill',mechanism.stage),node('h4',null,mechanism.title));
         const theory=node('a','theory-link',`${theories[mechanism.theory]||'연구 이론'} · 이론과 적용 한계 ↗`);theory.href=`./method.html#${encodeURIComponent(mechanism.theory)}`;theory.target='_blank';theory.rel='noopener noreferrer';card.append(theory);
         for(const [label,key] of [['어떻게 작동할 수 있나','claim'],['어떤 근거가 있나','support'],['다르게 설명하면','alternative'],['무엇을 보면 판별되나','test']])card.append(node('b','mechanism-label',label),cited(mechanism[key]));
         body.append(card);
@@ -66,6 +79,7 @@ function details(video){
 }
 function render(){
   if(!board)return;
+  renderResearch();
   const q=$('query').value.trim().toLocaleLowerCase();const length=$('length').value;
   const videos=board.videos.filter(v=>validId(v.id)&&`${v.title} ${v.channel}`.toLocaleLowerCase().includes(q)&&(length==='all'||(v.durationSeconds!=null&&(length==='short'?v.durationSeconds<=180:v.durationSeconds>180))));
   const sort=$('sort').value;

@@ -123,7 +123,7 @@ def collect(region="KR", count=24, ids=None):
 def preserve_analysis(row, old):
     """A metric refresh must not erase a reviewed report or publish a private draft."""
     if old and old.get("miStatus") == "complete" and old.get("analysis") and old.get("reviewedAt"):
-        for key in ("miStatus", "analysis", "evidence", "analysisModel", "analyzedAt", "reviewedAt", "analysisSnapshotAt"):
+        for key in ("miStatus", "analysis", "evidence", "analysisModel", "analyzedAt", "reviewedAt", "analysisSnapshotAt", "comparisonStudy"):
             if key in old:
                 row[key] = old[key]
 
