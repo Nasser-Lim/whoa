@@ -1,24 +1,6 @@
 {
   "version": 1,
-  "title": "12편의 관심 포인트, 한눈에",
-  "headline": "화면의 매력과 이미 있던 관심, 둘을 나눠 봅니다",
-  "patterns": [
-    {
-      "label": "관심의 입구",
-      "text": "아는 작품·가수·상황",
-      "icon": "entry"
-    },
-    {
-      "label": "다시 볼 이유",
-      "text": "장면 디테일·해석·새 편곡",
-      "icon": "spark"
-    },
-    {
-      "label": "확인할 반응",
-      "text": "구체적 감상·비판·반응 부재",
-      "icon": "chat"
-    }
-  ],
+  "title": "12편의 인기 요인 분석 요약",
   "cases": [
     {
       "videoId": "ZW6yxa1uVLw",
