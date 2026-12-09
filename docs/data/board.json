@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "name": "Whoa",
   "region": "KR",
-  "collectedAt": "2026-12-09T01:28:34.909043+00:00",
-  "source": "YouTube Data API · mostPopular",
+  "collectedAt": "2026-12-09T05:32:08.398661+00:00",
+  "source": "등록 후보 · YouTube Data API",
   "videos": [
     {
       "id": "o_iqqiJFSyY",
@@ -14,17 +14,17 @@
       "publishedAt": "2026-12-08T09:04:51Z",
       "thumbnail": "https://i.ytimg.com/vi/o_iqqiJFSyY/mqdefault.jpg",
       "durationSeconds": 199,
-      "views": 69488,
-      "likes": 855,
-      "comments": 39,
-      "viewsPerHour": 17657.1,
+      "views": 104272,
+      "likes": 1008,
+      "comments": 43,
+      "viewsPerHour": 8569.0,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -36,17 +36,17 @@
       "publishedAt": "2026-12-06T08:27:00Z",
       "thumbnail": "https://i.ytimg.com/vi/Tu6vheGR9e4/mqdefault.jpg",
       "durationSeconds": 914,
-      "views": 1606483,
-      "likes": 9661,
-      "comments": 990,
-      "viewsPerHour": 2246.5,
+      "views": 1615180,
+      "likes": 9683,
+      "comments": 994,
+      "viewsPerHour": 2142.5,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -58,17 +58,17 @@
       "publishedAt": "2026-12-08T07:48:56Z",
       "thumbnail": "https://i.ytimg.com/vi/VKgM3TR0bds/mqdefault.jpg",
       "durationSeconds": 2046,
-      "views": 664503,
-      "likes": 2425,
-      "comments": 623,
-      "viewsPerHour": 26415.4,
+      "views": 768218,
+      "likes": 2688,
+      "comments": 662,
+      "viewsPerHour": 25550.0,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -80,17 +80,17 @@
       "publishedAt": "2026-12-07T09:03:49Z",
       "thumbnail": "https://i.ytimg.com/vi/-phHkuvt2N4/mqdefault.jpg",
       "durationSeconds": 209,
-      "views": 44182,
-      "likes": 662,
+      "views": 49267,
+      "likes": 678,
       "comments": 0,
-      "viewsPerHour": 1968.3,
+      "viewsPerHour": 1252.7,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -102,17 +102,17 @@
       "publishedAt": "2026-12-07T08:30:59Z",
       "thumbnail": "https://i.ytimg.com/vi/ZW6yxa1uVLw/mqdefault.jpg",
       "durationSeconds": 165,
-      "views": 711409,
-      "likes": 10484,
-      "comments": 1185,
-      "viewsPerHour": 4706.9,
+      "views": 729238,
+      "likes": 10628,
+      "comments": 1196,
+      "viewsPerHour": 4392.1,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "complete",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": {
         "observation": "게시 후 약 41시간 시점의 단일 스냅샷에서 누적 조회 711,409회, 좋아요 10,484건, 댓글 1,185건이며 조회 1,000회당 좋아요 14.74건·댓글 1.67건이다 [metrics][research_metrics]. 실제 관측 구간은 약 26분으로 시간당 4,706.9회는 그 구간의 평균 증가일 뿐이며, 누적 성과와 현재 성장 속도는 서로 다른 지표다 [growth]. 표본 60개(관련도순 30·최신순 30) 중 후속작 공개·기다림 표현이 21건, 구체적 작화·음악·연출 감상이 13건, 이야기 추측 4건, 남에게 알리고 싶은 의향 2건으로 단일 검토자의 탐색적 복수 코딩이다 [comment_coding][comment_method]. 표본에는 제작 과정에 대한 미확인 주장과 지연 불만과 무관한 농담도 섞여 있어 일방적 호응으로만 읽을 수 없다 [sample_36][sample_60].",
         "hypothesis": "이 사례는 ‘가족의 감동이 바이럴을 만들었다’보다 두 층으로 읽는 편이 근거에 맞는다. 첫째, 팬에게 새 티저는 기다리던 후속작 소식이다. 21/60건의 기다림 표현은 그 수요가 표본에 존재함을 보여주지만, 노출되기 전 클릭 동기까지 측정한 것은 아니다 [comment_coding]. 둘째, 작화·음악·색채를 특정한 감상 13건과 전개 추측 4건은 이미 관심을 가진 사람이 영상에서 더 보고 이야기할 소재를 찾는다는 정황이다 [sample_21][sample_25][sample_30][sample_17]. 따라서 유입을 만드는 기존 수요와 시청 후 감상을 만드는 영상의 세부를 분리해서 검증해야 한다. 두 기능을 ‘좋아서 떴다’ 하나로 합치면 편집의 기여를 과대평가하기 쉽다 [limitations].",
@@ -876,17 +876,17 @@
       "publishedAt": "2026-12-08T03:47:56Z",
       "thumbnail": "https://i.ytimg.com/vi/3taTw8pegck/mqdefault.jpg",
       "durationSeconds": 2173,
-      "views": 659653,
-      "likes": 2417,
-      "comments": 898,
-      "viewsPerHour": 7475.3,
+      "views": 692427,
+      "likes": 2528,
+      "comments": 925,
+      "viewsPerHour": 8073.8,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -898,17 +898,17 @@
       "publishedAt": "2026-12-03T09:02:33Z",
       "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
       "durationSeconds": 198,
-      "views": 8891878,
-      "likes": 436355,
-      "comments": 33698,
-      "viewsPerHour": 69221.0,
+      "views": 9088580,
+      "likes": 438647,
+      "comments": 33764,
+      "viewsPerHour": 48457.1,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -920,17 +920,17 @@
       "publishedAt": "2026-12-08T17:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/dqxmkJU2FA8/mqdefault.jpg",
       "durationSeconds": 176,
-      "views": 223401,
-      "likes": 1566,
-      "comments": 518,
-      "viewsPerHour": 64728.0,
+      "views": 369177,
+      "likes": 1949,
+      "comments": 675,
+      "viewsPerHour": 35911.6,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "complete",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": {
         "observation": "Warner Bros. Korea 채널에 2026-12-08T17:00Z 게시된 176초 예고편으로, 스냅샷 기준 게시 후 약 8.48시간 경과 시점에 누적 조회 223,401회, 좋아요 1,566건, 댓글 518건이다 [metrics]. 관측 구간(약 26분) 동안 시간당 조회 증가 약 64,728회가 계산되었으나 이는 짧은 구간의 평균이며 24시간 추세가 아니다 [growth]. 조회 1,000회당 좋아요 7.01건·댓글 2.32건은 단순 비율로 CTR이나 만족도 측정이 아니다 [research_metrics]. 60개 댓글 표본(관련도순 30, 최신순 30)에서 명시적 비판·우려가 13건, 제목 노래 연상 농담이 6건(전부 최신순), 구원-파괴 모순 농담이 5건, 새 설정 질문·추측이 3건으로 분포하며, 미확인 인물 근황 포함 8건은 인용에서 제외되었다 [comment_coding][comment_method].",
         "hypothesis": "사전 기대를 표현한 댓글은 있지만 그것만으로 팬덤이 초기 조회의 주원인이라고 순위를 매길 수는 없다 [sample_13][sample_24]. 더 구체적인 특징은 익숙한 캐릭터의 위기를 두고 질문·농담·불만이 동시에 나온다는 점이다. 새 설정 질문·추측은 3/60건, CG·외형·캐릭터 비중 등에 대한 비판·우려는 13/60건이므로 ‘좋은 반응이 많아서 인기’로 요약하면 중요한 반응을 놓친다 [comment_coding]. 구원과 도시 파괴의 모순을 농담으로 바꾸는 5건과 제목의 노래·가수 연상 6건은 이야기 전체를 해설하지 않아도 대화에 끼어들 소재가 있다는 정황이다 [sample_4][sample_5][sample_44][comment_coding]. 다만 농담 6건이 최신순에만 있다는 사실은 정렬별 표본 차이이며, 후기 일반 시청자 유입이나 시청하지 않은 반응이라는 증거는 아니다 [comment_method].",
@@ -1665,17 +1665,17 @@
       "publishedAt": "2026-12-08T10:20:17Z",
       "thumbnail": "https://i.ytimg.com/vi/wF3ujtushFM/mqdefault.jpg",
       "durationSeconds": 1977,
-      "views": 524140,
-      "likes": 7706,
-      "comments": 692,
-      "viewsPerHour": 17153.5,
+      "views": 588502,
+      "likes": 8363,
+      "comments": 704,
+      "viewsPerHour": 15855.4,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1687,17 +1687,17 @@
       "publishedAt": "2026-12-03T09:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/YtJZUTNCie0/mqdefault.jpg",
       "durationSeconds": 208,
-      "views": 135923,
-      "likes": 6403,
+      "views": 141995,
+      "likes": 6418,
       "comments": 7,
-      "viewsPerHour": 1478.5,
+      "viewsPerHour": 1495.8,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1709,18 +1709,731 @@
       "publishedAt": "2026-12-08T02:57:18Z",
       "thumbnail": "https://i.ytimg.com/vi/iUmHyeNfcXo/mqdefault.jpg",
       "durationSeconds": 60,
-      "views": 6026655,
-      "likes": 140061,
-      "comments": 3948,
-      "viewsPerHour": 121435.6,
+      "views": 6469171,
+      "likes": 146683,
+      "comments": 4076,
+      "viewsPerHour": 109012.8,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
-      "miStatus": "pending",
-      "source": "mostPopular",
-      "analysis": null
+      "miStatus": "complete",
+      "source": "registered",
+      "analysis": {
+        "observation": "60초 공식 홍보 영상은 수집 당시 게시 약 26.5시간에 조회 6,460,419회, 좋아요 146,622건이었다 [meta_iUmHyeNfcXo]. 조회 1천 회당 좋아요는 약 22.70건으로, 고조회 서사 클립의 22.92건과 비슷하고 낮은 조회의 스포츠 협업 홍보 61.71건보다 낮다. 이것만으로 팬·비팬의 유입 구성이나 만족도를 판별할 수는 없다 [meta_Grd_L0JjeOk][meta_zilOvePz6wI][design]. 수집 댓글 59건 중 비어 있지 않은 55건에서 업로더 1건을 빼고 54건을 검토했으며, 캐릭터 표현·대사 인용·농담·반복 공개에 대한 불만을 확인했다 [sampling_iUmHyeNfcXo][sample_2][sample_6][sample_37].",
+        "hypothesis": "핵심 설명 후보는 모르는 설정을 처음 알려주는 효과보다 팬이 이미 아는 캐릭터를 어떻게 보여줬는지 평가하게 한다는 점이다. 사이클롭스의 장면을 과거 영화나 코믹스와 비교하는 반응은 단순히 액션이 화려하다는 칭찬보다 구체적이다 [sample_2][sample_8][sample_15]. 그러나 같은 장면의 반복을 아직 공개하지 않은 내용이 많다는 신호로 읽는 사람과, 극장에서 신선함을 잃을까 걱정하는 사람이 모두 있다 [sample_9][sample_37][sample_50]. 팬덤·집중 홍보·추천 노출은 내용 효과와 함께 검토할 경쟁 설명이며 규모나 기여 순위는 현재 자료로 정할 수 없다 [design].",
+        "comparison": "같은 공식 채널·같은 영화의 48초 서사 클립과 87초 스포츠 협업 홍보를 비교했다. 고조회 클립은 약 36시간, 스포츠 협업 영상은 약 129시간이 지난 수치라 같은 나이의 성과 비교는 아니다 [meta_Grd_L0JjeOk][meta_zilOvePz6wI]. MI는 고조회 클립의 인물 대면·미소, 낮은 조회 홍보의 스포츠 유니폼·경기장과 대화 구조를 구분한다. 따라서 같은 제목이라도 같은 편집 형식의 대조군으로 볼 수 없다 [cmp_Grd_L0JjeOk_1][cmp_Grd_L0JjeOk_3][cmp_zilOvePz6wI_3][cmp_zilOvePz6wI_6]. 낮은 조회 홍보의 좋아요 비율이 오히려 높다는 점은 도달 규모와 반응을 나누어 읽어야 함을 보여준다 [meta_zilOvePz6wI].",
+        "limitations": "대상과 비교군 모두 실제 노출·광고·CTR·유지율·공유 경로가 없다 [design]. 과거 시점의 조회수를 현재 누적 수치로 역산하거나 비구독자를 비팬과 같다고 두지 않는다. 다음에는 동일 작품·같은 홍보 형식의 영상을 공개 직후부터 정해진 간격으로 관측하고, 이미 본 장면인지와 캐릭터에 대한 사전 관심을 별도로 확인해야 한다. 댓글 인용과 자기보고 반복 시청은 전체 시청자의 유지율이나 실제 확산 구조가 아니다 [sample_5][sampling_iUmHyeNfcXo].",
+        "evidenceIds": [
+          "cmp_Grd_L0JjeOk_1",
+          "cmp_Grd_L0JjeOk_3",
+          "cmp_zilOvePz6wI_3",
+          "cmp_zilOvePz6wI_6",
+          "comment_zilOvePz6wI_1",
+          "comment_zilOvePz6wI_2",
+          "design",
+          "meta_Grd_L0JjeOk",
+          "meta_iUmHyeNfcXo",
+          "meta_zilOvePz6wI",
+          "sample_10",
+          "sample_15",
+          "sample_16",
+          "sample_2",
+          "sample_23",
+          "sample_37",
+          "sample_5",
+          "sample_50",
+          "sample_6",
+          "sample_8",
+          "sample_9",
+          "sampling_iUmHyeNfcXo",
+          "scene_4"
+        ],
+        "researchVersion": 2,
+        "verdict": "짧은 액션 몽타주가 팬에게는 캐릭터의 대우와 재회를 비교할 재료가 된다. 다만 반복 장면을 기대의 신호로 읽는 반응과 피로하다는 반응이 함께 있어, 높은 조회수를 모두 새로운 장면의 효과로 해석할 수 없다. [scene_4][sample_2][sample_9][sample_37]",
+        "mechanisms": [
+          {
+            "title": "캐릭터를 알아보는 순간이 비교와 감상을 만든다",
+            "stage": "감상·토론",
+            "theory": "curiosity",
+            "claim": "팬은 새 장면을 과거 작품·코믹스의 기억과 연결하며 이번에는 캐릭터를 어떻게 다루는지 확인하려 할 수 있다. MCU 첫 등장 같은 미확인 배경 설정은 전제하지 않는다. [scene_4][sample_2][sample_15]",
+            "support": "과거 영화보다 캐릭터를 잘 보여줬다는 반응과 외형·행동을 구체적으로 짚는 댓글이 있다. 지식과 새 표현의 차이를 살피는 참여 정황이며 공유 효과는 미측정이다. [sample_2][sample_8][sample_10][sample_15]",
+            "alternative": "설정 지식보다 광선과 동작의 시각적 인상이 반응을 만들었을 수 있다. [scene_4][sample_10]",
+            "test": "사전 지식이 다른 시청자가 기억하는 장면과 남기는 질문을 비교한다. 팬에게서도 과거 표현과의 비교나 추가 확인이 재현되지 않으면 지식 격차 설명은 약해진다."
+          },
+          {
+            "title": "같은 장면이 기대감과 피로감을 동시에 만든다",
+            "stage": "시청 지속",
+            "theory": "platform",
+            "claim": "반복된 장면은 아직 숨긴 내용이 많다는 기대가 될 수도, 과도하게 소비한 장면이라는 피로가 될 수도 있다. 이 차이가 재생 후 감상에 영향을 줄 수 있다. [sample_9][sample_37][sample_50]",
+            "support": "같은 장면만 보여줘 더 기대된다는 표현과 너무 자주 봐 극장에서 덜 신선할 것이라는 표현이 공존한다. 어느 반응이 더 큰 집단인지는 추정하지 않는다. [sample_9][sample_37][sample_50][sampling_iUmHyeNfcXo]",
+            "alternative": "농담의 관습적 과장일 수 있다. 실제 이탈이나 관심 감소 없이도 반복을 소재로 댓글을 쓸 수 있다. [sample_16][sample_23]",
+            "test": "실제로 같은 장면을 전에 본 사람을 식별하고 기대·피로 평정과 시청 지속을 함께 본다. 피로 표현이 행동 차이로 이어지지 않으면 반복 공개가 유지율을 떨어뜨렸다는 설명은 약해진다."
+          },
+          {
+            "title": "노출 규모와 시청 후 반응은 다른 축이다",
+            "stage": "유입",
+            "theory": "distribution",
+            "claim": "같은 영화의 홍보라도 액션 몽타주, 서사 클립, 스포츠 협업의 도달 대상과 노출량이 달랐을 수 있다. 누적 조회수만으로 그중 어떤 편집이 더 좋았는지 판정하기 어렵다. [meta_iUmHyeNfcXo][meta_Grd_L0JjeOk][meta_zilOvePz6wI]",
+            "support": "낮은 조회의 스포츠 협업 영상에도 대사·출연을 해석하는 댓글이 있고 좋아요 비율은 더 높다. 낮은 조회가 낮은 관심이나 나쁜 콘텐츠를 곧바로 뜻하지 않는다. [comment_zilOvePz6wI_1][comment_zilOvePz6wI_2][meta_zilOvePz6wI]",
+            "alternative": "형식 차이 외에 게시 시점·프로모션·사전 팬 관심이 조회 차이를 만들었을 수 있다. 현재 자료에서는 각각의 기여를 분리할 수 없다. [design]",
+            "test": "동일 경과시간의 노출 수·유입원·CTR을 확보하고 홍보 형식을 맞춘다. 노출 조건을 맞춘 뒤에도 차이가 반복되면 내용 가설을 보강하고, 차이가 사라지면 노출 설명이 강화된다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "meta_iUmHyeNfcXo",
+          "type": "metric",
+          "text": "{\"id\": \"iUmHyeNfcXo\", \"title\": \"Avengers: Doomsday | In Theaters December 18\", \"channel\": \"Marvel Entertainment\", \"publishedAt\": \"2026-12-08T02:57:18Z\", \"views\": 6460419, \"likes\": 146622, \"comments\": 4076, \"duration\": 60}. Collected 2026-12-09T05:28:54.949378+00:00; age 26.53 hours. Likes per 1000 views 22.70. Not CTR or satisfaction."
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "어두운 실내 공간에서 시작된 장면은 여러 인물의 긴박한 모습과 초현실적인 광경을 교차하여 보여줍니다. 장면 초반에는 후드를 깊게 눌러쓴 인물이 클로즈업된 상태로 등장하며, 이어지는 화면에서는 한 남성이 번개를 일으키며 하늘을 향해 팔을 뻗는 역동적인 모습이 나타납니다. 곧이어 헬멧을 쓴 노인의 얼굴이 클로즈업되며 긴장감을 더하고, 화려한 스테인드글라스가 있는 궁전 같은 실내에는 두 남성이 서 있습니다. 장면 중간에는 계단 아래로 내려가는 인물들의 모습과 함께, 화려한 왕좌에 앉아 있는 인물의 모습이 풀 샷으로 비춰집니다. 이어지는 화면에서는 한 남성의 얼굴이 클로즈업되며, 화면 중앙에는 'STUDIOS'라는 텍스트가 선명하게 나타납니다. 장면 후반부로 갈수록 분위기는 더욱 격렬해집니다. 번개가 치는 황량한 야외 풍경이 펼쳐지고, 한 남성이 번개를 휘두르며 전투",
+          "startMs": 0,
+          "endMs": 18167,
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "scene_2",
+          "type": "mi_scene",
+          "text": "어두운 실내 공간에서 여러 명의 인물이 비장한 표정으로 모여 있습니다. 화면에는 다양한 복장을 한 인물들이 등장하며, 그중 한 남성이 \"우리가 이 세상을 갈기갈기 찢어놓는다면, 우리가 함께 맞서는 것만이 유일한 방법이다\"라고 말하며 결연한 의지를 드러냅니다. 장면은 인물들의 모습을 비추는 다양한 구도로 전환됩니다. 한 남성의 얼굴이 클로즈업되며 진지한 표정이 강조되고, 이어 검은 배경에 'X' 모양의 로고가 나타납니다. 뒤이어 금발의 여성이 강렬한 눈빛으로 정면을 응시하는 모습이 보이며, 화면 중앙에는 숫자 '4'가 그려진 원형 로고가 선명하게 표시됩니다. 이후 장면은 분위기가 바뀌어, 흰색과 하늘색이 섞인 유니폼을 입은 남성이 통로를 걸어 나오는 모습이 미디엄 샷으로 잡힙니다. 마지막으로 카메라는 탁 트인 야외의 거대한 구조물과 그 아래 펼쳐진 모래사장을 넓",
+          "startMs": 18167,
+          "endMs": 29084,
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "scene_3",
+          "type": "mi_scene",
+          "text": "검은 배경에 은색의 어벤져스 로고가 나타나며 장면이 시작됩니다. 이어지는 장면에서는 어두운 실내에서 한 남성이 심각한 표정으로 정면을 응시하고 있으며, 곧이어 슈트를 입은 남성이 긴장된 모습으로 주변을 살핍니다. 장면은 전환되어, 한 남성이 여성의 얼굴을 부드럽게 감싸며 이마에 입을 맞추는 애틋한 모습이 클로즈업으로 담깁니다. 뒤이어 화려한 장식의 갑옷을 입은 여성이 정면을 응시하는 모습이 보이고, 화면 중앙에는 '3 TEAMS'라는 텍스트가 나타납니다. 이후 배경은 불길이 치솟는 혼란스러운 야외 전장으로 바뀝니다. 거대한 체구의 인물이 등장하고, 하늘에서는 한 인물이 붉은 빛의 궤적을 그리며 빠르게 날아갑니다. 화면에는 'WILL STAND AS ONE'이라는 자막이 떠오르며, 마지막으로 연기와 불길이 가득한 전장 속에서 한 남성이 무언가를 응시하는 모습으로",
+          "startMs": 29084,
+          "endMs": 43292,
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "scene_4",
+          "type": "mi_scene",
+          "text": "황량하고 먼지가 자욱한 야외 전장에서 여러 인물이 전투를 벌이고 있습니다. 장면 초반에는 거대한 로봇들이 등장하며 긴박한 분위기를 조성하고, 그 사이로 캡틴 아메리카가 방패를 든 채 전투 태세를 갖추고 있습니다. 이어지는 장면에서는 블랙 위도우가 양팔을 들어 올리며 역동적인 동작을 취하고, 샹치가 팔의 빛나는 고리를 활용하며 전투에 임하는 모습이 보입니다. 전투가 격렬해짐에 따라 토르가 번개를 휘두르며 돌진하고, 뒤이어 사이클롭스가 눈에서 강력한 광선을 뿜어내며 화면을 가득 채웁니다. 이 모든 혼란스러운 전투 장면 위로 'AVENGERS DOOMSDAY'라는 거대한 타이틀이 나타납니다. 장면 후반부에는 화면 중앙에 'IN THEATERS DECEMBER 18'이라는 문구와 함께 'TICKETS NOW'라는 자막이 표시됩니다. 그 아래에는 'Dolby Cinem",
+          "startMs": 43292,
+          "endMs": 60000,
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_2",
+          "type": "comment",
+          "text": "relevance sample: Cyclops already has more aura here than his entire screentime in the Fox movies.",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_3",
+          "type": "comment",
+          "text": "relevance sample: Doom when he kills all of my childhood heroes:",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_4",
+          "type": "comment",
+          "text": "relevance sample: \"to me, my xmen\" is the new thor vs doom scene😭",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_5",
+          "type": "comment",
+          "text": "relevance sample: I've seen that clip of doom pushing thor at least 100 times",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_6",
+          "type": "comment",
+          "text": "relevance sample: \"God, mutant, or man\" hits hard 😭",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_7",
+          "type": "comment",
+          "text": "relevance sample: Magneto aura 🔥🔥",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_8",
+          "type": "comment",
+          "text": "relevance sample: Cyclops got more love from the trailers than he did in all 3 of his films",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_9",
+          "type": "comment",
+          "text": "relevance sample: The fact that we’ve seen essentially the same footage in every trailer makes me so hyped. That means there’s so much more left",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_10",
+          "type": "comment",
+          "text": "relevance sample: Yo that shot of Cyclops jumping in the air to shoot his optic blast was sick!🔥",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_11",
+          "type": "comment",
+          "text": "relevance sample: “They’re doomed.” - Ultron",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_12",
+          "type": "comment",
+          "text": "relevance sample: kevin feige:- more clips 😭",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_13",
+          "type": "comment",
+          "text": "relevance sample: Doom after seeing Captain Man:",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_14",
+          "type": "comment",
+          "text": "relevance sample: This is literally the Taiwanese trailer that was released one day ago 😂",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_15",
+          "type": "comment",
+          "text": "relevance sample: Cyclops looks so comic accurate they did him justice",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_16",
+          "type": "comment",
+          "text": "relevance sample: Thor: Doctor Doom has already blasted me 14,000,605 times in the trailers",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_17",
+          "type": "comment",
+          "text": "relevance sample: “To me My Axe, man…” -Thor probably",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_18",
+          "type": "comment",
+          "text": "relevance sample: Hell answers to me, for I am Doom",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_19",
+          "type": "comment",
+          "text": "relevance sample: \"God, mutant, or man\" - Doom's gonna be dropping bars in this movie🥶🔥",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_20",
+          "type": "comment",
+          "text": "relevance sample: 0:54 I still can’t get over the fact that cap is wearing pajamas to fight doom",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_21",
+          "type": "comment",
+          "text": "relevance sample: \"Doom Will tear this world apart\" He will tear the multi-verse apart bro 😭",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_22",
+          "type": "comment",
+          "text": "relevance sample: I'm watching this to honor Sir Patrick Stewart. Dude's a legend for portraying Prof X perfectly.",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_23",
+          "type": "comment",
+          "text": "relevance sample: Thor getting the jiren treatment every trailer😭✌️",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_24",
+          "type": "comment",
+          "text": "relevance sample: We’re almost there 🥹",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_25",
+          "type": "comment",
+          "text": "relevance sample: “Let’s get started” 🔥",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_26",
+          "type": "comment",
+          "text": "relevance sample: Thor was ready to play the Fantastic Four solo",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_27",
+          "type": "comment",
+          "text": "relevance sample: Its a day of doom... you could even say its a Doomsday.",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_28",
+          "type": "comment",
+          "text": "relevance sample: I can’t waittttt 0:35",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_29",
+          "type": "comment",
+          "text": "relevance sample: \"God, mutant or man\" THE BEST OPENING ISTG",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_30",
+          "type": "comment",
+          "text": "relevance sample: How I feel finally getting GIFs",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_31",
+          "type": "comment",
+          "text": "time sample: Oh so shang-chi was the missing piece in that potrait",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_32",
+          "type": "comment",
+          "text": "time sample: No Guardians Of The Galaxy 😭😭",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_34",
+          "type": "comment",
+          "text": "time sample: Doom sounds so cool.",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_35",
+          "type": "comment",
+          "text": "time sample: ✨",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_37",
+          "type": "comment",
+          "text": "time sample: We get it, Doom can stop Thor's axe with his bare fingers, no need to show us for the 12th time",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_38",
+          "type": "comment",
+          "text": "time sample: 0:12 best part",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_39",
+          "type": "comment",
+          "text": "time sample: Why always villains come alone 😂😂only spiderman is the guy who fought more than 1 villain alone",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_40",
+          "type": "comment",
+          "text": "time sample: Philippines people : hooray we can watch it tonight at theater 10th of December & we will spoiled everything in internet !! 😂😂😂",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_43",
+          "type": "comment",
+          "text": "time sample: Kerala Fans ❤",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_44",
+          "type": "comment",
+          "text": "time sample: It’s possible to have Thing vs Hulk in this movie 🥹",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_45",
+          "type": "comment",
+          "text": "time sample: Gambit com o cartão da Nubank",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_46",
+          "type": "comment",
+          "text": "time sample: Why can't they chill and talk, or just accept their end? I mean doom is not that stupid to destroy everything",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_47",
+          "type": "comment",
+          "text": "time sample: Why are they spamming ts in the trailers😭",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_48",
+          "type": "comment",
+          "text": "time sample: W",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_49",
+          "type": "comment",
+          "text": "time sample: Whos ready tho for the doom",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_50",
+          "type": "comment",
+          "text": "time sample: So many of these scenes are gonna be meh in the theatres because the amount of times I've seen it in clips",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_51",
+          "type": "comment",
+          "text": "time sample: Doom looking at the comments",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_52",
+          "type": "comment",
+          "text": "time sample: Can’t wait for Shuri to die",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_53",
+          "type": "comment",
+          "text": "time sample: Thor: I don't even know who half of you are.\" Thanos: \"Same.\"",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_54",
+          "type": "comment",
+          "text": "time sample: Doctor dooms team : wanda,Hela,jean grey and banner.🤔",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_55",
+          "type": "comment",
+          "text": "time sample: Todo este trailer esta hecho connnn, S de superiorrrrrrrrrrrrrr",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_56",
+          "type": "comment",
+          "text": "time sample: 😅",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_57",
+          "type": "comment",
+          "text": "time sample: Yoo",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_58",
+          "type": "comment",
+          "text": "time sample: the vfx was absolutely good and respect for the production, but i hope we have better in secret wars, more believable set. cant wait!",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sample_59",
+          "type": "comment",
+          "text": "time sample: DC Can never 😂",
+          "sourceVideoId": "iUmHyeNfcXo"
+        },
+        {
+          "id": "sampling_iUmHyeNfcXo",
+          "type": "method",
+          "text": "Comments: 59 deduplicated IDs; 55 nonempty; 1 uploader comments excluded. relevance/time max30 each. Quoted 54 nonempty non-uploader excerpts, <=170 chars each. No random sampling; no population proportions; one author may have several comment IDs; no share data. Collected 2026-12-09T05:29:47.606729+00:00."
+        },
+        {
+          "id": "meta_Grd_L0JjeOk",
+          "type": "metric",
+          "text": "{\"id\": \"Grd_L0JjeOk\", \"title\": \"Avengers: Doomsday | Official Clip: “Thor & Steve”\", \"channel\": \"Marvel Entertainment\", \"publishedAt\": \"2026-12-07T17:04:58Z\", \"views\": 6213643, \"likes\": 142431, \"comments\": 5572, \"duration\": 48}. Collected 2026-12-09T05:28:54.949378+00:00; age 36.40 hours. Likes per 1000 views 22.92. Not CTR or satisfaction."
+        },
+        {
+          "id": "cmp_Grd_L0JjeOk_1",
+          "type": "mi_scene",
+          "text": "어두운 우주선 내부 복도에서 여러 인물이 등장하며 긴장감 넘치는 장면이 펼쳐집니다. 장면 초반에는 우주선의 둥근 통로를 따라 인물들이 이동하는 모습이 보입니다. 한 인물이 불꽃을 일으키며 지나가고, 뒤이어 거대한 바위 같은 피부를 가진 인물의 뒷모습이 클로즈업됩니다. 이어서 카메라는 복도 저편에 서 있는 토르를 비춥니다. 토르는 망치를 양손으로 꽉 쥔 채 경계하는 표정으로 주변을 살피고 있습니다. 화면은 토르의 얼굴과 망치를 든 손을 번갈아 가며 클로즈업하여 그의 긴장된 상태를 보여줍니다. 장면 ",
+          "startMs": 0,
+          "endMs": 20312,
+          "sourceVideoId": "Grd_L0JjeOk"
+        },
+        {
+          "id": "cmp_Grd_L0JjeOk_2",
+          "type": "mi_scene",
+          "text": "어두운 실내 공간에서 두 남자가 마주 보고 있습니다. 먼저 수염을 기른 갈색 머리의 남성인 묠니르를 든 토르가 화면 오른쪽에 서서 망치를 들고 있으며, 왼쪽에는 검은색 상의를 입은 남성이 서 있습니다. 장면 중간에는 두 사람의 모습이 풀 샷으로 잡히며, 강한 빛이 화면 왼쪽에서 비쳐 들어와 두 사람 사이를 가로지릅니다. 토르는 망치를 든 채 손을 뻗으며 무언가 행동을 취하려 하고, 상대 남성 또한 손을 뻗어 대응하는 듯한 모습입니다. 이후 카메라는 토르의 얼굴을 클로즈업하여 그의 진지한 표정을 보",
+          "startMs": 20312,
+          "endMs": 31824,
+          "sourceVideoId": "Grd_L0JjeOk"
+        },
+        {
+          "id": "cmp_Grd_L0JjeOk_3",
+          "type": "mi_scene",
+          "text": "어두운 실내 공간에서 토르가 등장합니다. 처음에는 토르의 얼굴이 클로즈업으로 잡히며, 무언가를 보고 놀란 듯한 표정을 짓습니다. 이어지는 장면에서는 토르가 환하게 웃으며 누군가와 마주하고 있으며, 화면이 빠르게 움직이며 두 인물이 서로를 마주 보는 모습이 나타납니다. 장면이 진행됨에 따라 강렬한 빛이 화면을 가득 채우며 눈부신 효과가 나타나고, 이어서 토르와 다른 인물이 서로를 마주 보며 가까이 서 있는 모습이 실루엣처럼 비춰집니다. 마지막에는 화면 중앙에 'MARVEL STUDIOS AVENGE",
+          "startMs": 31824,
+          "endMs": 47298,
+          "sourceVideoId": "Grd_L0JjeOk"
+        },
+        {
+          "id": "comment_Grd_L0JjeOk_2",
+          "type": "comment",
+          "text": "relevance sample: They just casually dropping the whole movie clip by clip",
+          "sourceVideoId": "Grd_L0JjeOk"
+        },
+        {
+          "id": "comment_Grd_L0JjeOk_3",
+          "type": "comment",
+          "text": "relevance sample: Thor had to do a two step verification",
+          "sourceVideoId": "Grd_L0JjeOk"
+        },
+        {
+          "id": "comment_Grd_L0JjeOk_31",
+          "type": "comment",
+          "text": "time sample: I regonize that music at the beginning!",
+          "sourceVideoId": "Grd_L0JjeOk"
+        },
+        {
+          "id": "comment_Grd_L0JjeOk_32",
+          "type": "comment",
+          "text": "time sample: The sun will shine again on us -“Loki”",
+          "sourceVideoId": "Grd_L0JjeOk"
+        },
+        {
+          "id": "sampling_Grd_L0JjeOk",
+          "type": "method",
+          "text": "Comments: 59 deduplicated IDs; 56 nonempty; 1 uploader comments excluded. relevance/time max30 each. Quoted 4 nonempty non-uploader excerpts, <=170 chars each. No random sampling; no population proportions; one author may have several comment IDs; no share data. Collected 2026-12-09T05:29:48.292334+00:00."
+        },
+        {
+          "id": "meta_zilOvePz6wI",
+          "type": "metric",
+          "text": "{\"id\": \"zilOvePz6wI\", \"title\": \"Avengers: Doomsday | In Theaters December 18\", \"channel\": \"Marvel Entertainment\", \"publishedAt\": \"2026-12-03T20:15:52Z\", \"views\": 1212421, \"likes\": 74819, \"comments\": 1732, \"duration\": 87}. Collected 2026-12-09T05:28:54.949378+00:00; age 129.22 hours. Likes per 1000 views 61.71. Not CTR or satisfaction."
+        },
+        {
+          "id": "cmp_zilOvePz6wI_1",
+          "type": "mi_scene",
+          "text": "어두운 밤, 도시의 불빛이 멀리 보이는 실내 공간에서 두 남자가 마주 앉아 대화를 나누고 있습니다. 처음에는 멀리서 건물의 창문을 통해 두 사람의 모습이 보이며, 한 남성이 \"Jim's Dy is coming We're going to need everyone, out.\"이라고 말하며 긴박한 상황을 알립니다. 이어지는 장면에서는 카메라가 인물들의 얼굴을 클로즈업하며, 다른 남성이 \"Avengers Xmen fantastic form\"이라고 대답합니다. 화면은 다시 전환되어, 파란색과 흰색이 섞인 ",
+          "startMs": 0,
+          "endMs": 22982,
+          "sourceVideoId": "zilOvePz6wI"
+        },
+        {
+          "id": "cmp_zilOvePz6wI_3",
+          "type": "mi_scene",
+          "text": "어두운 밤, 실내에서 남성들이 대화를 나누고 있습니다. 장면 초반에는 푸른색 셔츠를 입은 남성의 얼굴이 클로즈업으로 잡히며, 한 남성이 \"impressive let's see if he's wor\"라고 말합니다. 이어지는 장면에서는 검은색 상의를 입은 남성이 진지한 표정으로 등장하며, 카메라가 그의 얼굴을 가까이 비춥니다. 중반부에는 푸른 셔츠를 입은 남성이 눈을 감거나 시선을 아래로 두는 모습이 보이며, 대화의 흐름이 이어집니다. 이때 한 남성이 \"I wouldn't bother you woul",
+          "startMs": 32366,
+          "endMs": 43085,
+          "sourceVideoId": "zilOvePz6wI"
+        },
+        {
+          "id": "cmp_zilOvePz6wI_5",
+          "type": "mi_scene",
+          "text": "어두운 밤, 도시의 불빛이 창밖으로 보이는 실내 공간에서 두 남자가 대화를 나누고 있습니다. 장면 초반에는 한 남성이 진지한 표정으로 \"All right that's our lineup. That's it You think we need more?\"라고 말하며 상황을 정리합니다. 이어지는 장면에서는 다른 남성이 다소 낙담한 듯한 표정으로 \"Yeah I think we're going to need a miracle.\"이라고 답하며 막막한 심정을 드러냅니다. 잠시 후, 대화를 나누던 남성이 무언가 ",
+          "startMs": 53262,
+          "endMs": 67485,
+          "sourceVideoId": "zilOvePz6wI"
+        },
+        {
+          "id": "cmp_zilOvePz6wI_6",
+          "type": "mi_scene",
+          "text": "어두운 밤, 야외 경기장과 실내 공간을 오가는 다양한 장면들이 이어집니다. 장면은 먼저 경기장으로 보이는 곳에서 마스코트 인형들이 역동적인 동작을 취하는 모습으로 시작됩니다. 검은색과 초록색이 섞인 새 모양의 마스코트와 흰색 유니폼을 입은 캐릭터가 나란히 서서 팔을 들어 올리는 등 활기찬 움직임을 보여줍니다. 이어지는 장면에서는 실내 주방 공간이 비춰집니다. 창밖으로 도시의 야경이 보이는 가운데, 두 남성이 주방 안에서 대화를 나누고 있습니다. 한 남성은 푸른색 셔츠를 입고 있으며, 다른 남성은 ",
+          "startMs": 67485,
+          "endMs": 86086,
+          "sourceVideoId": "zilOvePz6wI"
+        },
+        {
+          "id": "comment_zilOvePz6wI_1",
+          "type": "comment",
+          "text": "relevance sample: Chris, Chris and... Chris?!",
+          "sourceVideoId": "zilOvePz6wI"
+        },
+        {
+          "id": "comment_zilOvePz6wI_2",
+          "type": "comment",
+          "text": "relevance sample: Him randomly dancing while doom destroying multiverse",
+          "sourceVideoId": "zilOvePz6wI"
+        },
+        {
+          "id": "comment_zilOvePz6wI_31",
+          "type": "comment",
+          "text": "time sample: That two mascot's silluette one of them resemble's storm hair, figure and 90's white battle uniform after that mascot's revealed follows the thunder clap and lightning. O",
+          "sourceVideoId": "zilOvePz6wI"
+        },
+        {
+          "id": "comment_zilOvePz6wI_32",
+          "type": "comment",
+          "text": "time sample: Best commercial ever",
+          "sourceVideoId": "zilOvePz6wI"
+        },
+        {
+          "id": "sampling_zilOvePz6wI",
+          "type": "method",
+          "text": "Comments: 60 deduplicated IDs; 60 nonempty; 0 uploader comments excluded. relevance/time max30 each. Quoted 4 nonempty non-uploader excerpts, <=170 chars each. No random sampling; no population proportions; one author may have several comment IDs; no share data. Collected 2026-12-09T05:29:48.987592+00:00."
+        },
+        {
+          "id": "growth",
+          "type": "metric",
+          "text": "Target observed view growth 109012.8/hour during 2026-12-09T01:28:34.909043+00:00 to 2026-12-09T05:32:08.398661+00:00, elapsed-window mean only, not momentary acceleration."
+        },
+        {
+          "id": "design",
+          "type": "method",
+          "text": "Targets are three different genres: Avengers short official promotion, wedding live singing, original animated Vocaloid MV. Each has two same-channel higher/lower cumulative-view comparators. Different publication ages; observational outcome-selected case study, not causal matching. Do not infer CTR, retention, fandom size, ads, sharing chains or satisfaction. Same-channel and similar length reduce some differences, not song/IP/event/time differences. MI may misrecognize speakers, performers, subtitles or lyrics. Refer to visual roles rather than unsupported named people. Comments are quoted reactions, not verified biography or proof that people shared. Do not treat self-reported replays as measured retention. A high arousal image is not measured physiological arousal. No SBS application suggestions. Explain a plausible mechanism specific to the target, and use a lower-view comparator to challenge an easy explanation. Return one report object, never an array. Only the listed evidence IDs are allowed inside square brackets. Do not invent IDs like limitations or metrics if not present."
+        }
+      ],
+      "analysisModel": "qwen4-max",
+      "analyzedAt": "2026-12-09T05:34:02.539963+00:00",
+      "reviewedAt": "2026-12-09T05:39:09.797750+00:00",
+      "analysisSnapshotAt": "2026-12-09T05:28:54.949378+00:00",
+      "comparisonStudy": {
+        "headline": "팬의 장면 해석과 반복 노출의 피로",
+        "selection": "공식 채널 최근 50개 업로드에서 같은 영화 이름을 내세우고 40~100초인 4편을 검토했다. 높은 조회의 Thor & Steve 서사 클립과 낮은 조회의 87초 스포츠 협업 홍보를 비교했다. 같은 제목이어도 영상 형식이 다르다는 것을 MI 장면 분석에서 확인했다.",
+        "limit": "수집 당시 게시 경과는 대상 약 26.5시간, 서사 클립 약 36.4시간, 스포츠 협업 약 129.2시간이다. 조회·좋아요 비율은 노출 조건과 관객 구성을 통제하지 않으며, 낮은 조회도 121만 회 이상인 이 비교군 안의 상대적 구분이다. 광고·추천·팬 규모와 유지율은 미확보다.",
+        "findings": [
+          {
+            "label": "팬의 구체적인 감상",
+            "text": "선호 캐릭터의 장면·외형·과거 작품에서의 대우를 비교하는 반응이 있다. 미확인된 첫 등장이나 작품 설정을 분석 전제로 삼지 않았다."
+          },
+          {
+            "label": "반복 공개에 대한 양면 반응",
+            "text": "댓글 59개 ID 중 비어 있지 않은 55개에서 업로더 1건을 제외했다. 같은 장면만 보여줘 더 기대된다는 반응과 극장에서 신선함을 잃을 것이라는 반응을 모두 확인했다."
+          },
+          {
+            "label": "낮은 조회에도 높은 반응 비율",
+            "text": "스포츠 협업 홍보의 조회 1천 회당 좋아요는 약 61.71건으로 대상의 22.70건보다 높다. 낮은 도달 규모를 낮은 만족도로 해석할 수 없다."
+          }
+        ],
+        "presentation": {
+          "name": "어벤져스: 둠스데이",
+          "headline": "팬의 장면 해석과 반복 노출의 피로",
+          "brief": "익숙한 캐릭터를 비교하는 재미와 너무 많이 봤다는 반응이 공존합니다.",
+          "points": [
+            [
+              "공통점",
+              "같은 영화의 짧은 공식 홍보",
+              "같은 채널·영화, 48~87초 영상입니다. 다만 서사 클립·스포츠 협업·액션 몽타주로 형식은 다릅니다."
+            ],
+            [
+              "차이",
+              "기억 속 캐릭터와 비교한다",
+              "사이클롭스의 표현을 과거 영화·코믹스와 비교하는 댓글이 있습니다. 팬의 지식이 감상 소재가 됩니다."
+            ],
+            [
+              "해석",
+              "기대와 피로가 함께 생긴다",
+              "같은 장면이 남은 내용에 대한 기대가 되기도, 과한 반복이 되기도 합니다. 실제 시청 지속 효과는 미확인입니다."
+            ]
+          ]
+        },
+        "takeaway": "익숙한 캐릭터를 비교하는 재미와 너무 많이 봤다는 반응이 공존합니다.",
+        "collectedAt": "2026-12-09T05:28:54.949378+00:00",
+        "controls": [
+          {
+            "id": "Grd_L0JjeOk",
+            "title": "Avengers: Doomsday | Official Clip: “Thor & Steve”",
+            "channel": "Marvel Entertainment",
+            "publishedAt": "2026-12-07T17:04:58Z",
+            "views": 6213643,
+            "likes": 142431,
+            "comments": 5572,
+            "duration": 48,
+            "role": "high",
+            "label": "고조회 비교군",
+            "shortTitle": "Thor & Steve 클립"
+          },
+          {
+            "id": "iUmHyeNfcXo",
+            "title": "Avengers: Doomsday | In Theaters December 18",
+            "channel": "Marvel Entertainment",
+            "publishedAt": "2026-12-08T02:57:18Z",
+            "views": 6460419,
+            "likes": 146622,
+            "comments": 4076,
+            "duration": 60,
+            "role": "target",
+            "label": "분석 대상",
+            "shortTitle": "둠스데이 60초 홍보"
+          },
+          {
+            "id": "zilOvePz6wI",
+            "title": "Avengers: Doomsday | In Theaters December 18",
+            "channel": "Marvel Entertainment",
+            "publishedAt": "2026-12-03T20:15:52Z",
+            "views": 1212421,
+            "likes": 74819,
+            "comments": 1732,
+            "duration": 87,
+            "role": "low",
+            "label": "저조회 비교군",
+            "shortTitle": "스포츠 협업 홍보"
+          }
+        ],
+        "scenes": [
+          {
+            "id": "iUmHyeNfcXo",
+            "label": "Avengers: Doomsday | In Theaters December 18",
+            "startMs": 0,
+            "text": "어두운 실내 공간에서 시작된 장면은 여러 인물의 긴박한 모습과 초현실적인 광경을 교차하여 보여줍니다.\n\n장면 초반에는 후드를 깊게 눌러쓴 인물이 클로즈업된 상태로 등장하며, 이어지는 화면에서는 한 남성이 번개를 일으키며 하늘을 향해 팔을 뻗는 역동적인 모습이 나타납니다. 곧이어 헬멧을 쓴 노인의 얼굴이 클로즈업되며 긴장감을 더하고, 화려한 스테인드글라스가 있는 궁전 같은 실내에는 두 남성이 서 있습니다.\n\n장면 중간에는 계단 아래로 내려가는 인물들의 모습과 함께, 화려한 왕좌에 앉아 있는 인물의 모습이 풀 샷으로 비춰집니다. 이어지는 화면에서는 한 남성의 얼굴이 클로즈업되며, 화면 중앙에는 'STUDIOS'라는 텍스트가 선명하게 나타납니다.\n\n장면 후반부로 갈수록 분위기는 더욱 격렬해집니다. 번개가 치는 황량한 야외 풍경이 펼쳐지고, 한 남성이 번개를 휘두르며 전투를 준비하는 모습이 보입니다. 이때 누군가 \"God BEAUT Oh man you'll never be ready, for what is to come\"이라고 말하며 다가올 위협을 경고합니다. 마지막에는 번개와 함께 인물의 움직임이 매우 빠르게 교차하며 장면이 마무리됩니다."
+          },
+          {
+            "id": "iUmHyeNfcXo",
+            "label": "Avengers: Doomsday | In Theaters December 18",
+            "startMs": 43292,
+            "text": "황량하고 먼지가 자욱한 야외 전장에서 여러 인물이 전투를 벌이고 있습니다. 장면 초반에는 거대한 로봇들이 등장하며 긴박한 분위기를 조성하고, 그 사이로 캡틴 아메리카가 방패를 든 채 전투 태세를 갖추고 있습니다. 이어지는 장면에서는 블랙 위도우가 양팔을 들어 올리며 역동적인 동작을 취하고, 샹치가 팔의 빛나는 고리를 활용하며 전투에 임하는 모습이 보입니다.\n\n전투가 격렬해짐에 따라 토르가 번개를 휘두르며 돌진하고, 뒤이어 사이클롭스가 눈에서 강력한 광선을 뿜어내며 화면을 가득 채웁니다. 이 모든 혼란스러운 전투 장면 위로 'AVENGERS DOOMSDAY'라는 거대한 타이틀이 나타납니다.\n\n장면 후반부에는 화면 중앙에 'IN THEATERS DECEMBER 18'이라는 문구와 함께 'TICKETS NOW'라는 자막이 표시됩니다. 그 아래에는 'Dolby Cinema', 'Dolby Atmos', '4DX', 'CINEMARK XD', 'INFINITY VISION' 등의 상영관 정보가 나열됩니다. 한 남성의 목소리로 \"Let's get started Adventure Doomsday Pg13. Get tickets now.\"라는 음성이 들리며, 화면 하단에는 'PG-13' 등급 표시와 함께 '© 2026 MARVEL'이라는 문구가 나타나며 장면이 마무리됩니다."
+          },
+          {
+            "id": "Grd_L0JjeOk",
+            "label": "Avengers: Doomsday | Official Clip: “Thor & Steve”",
+            "startMs": 31824,
+            "text": "어두운 실내 공간에서 토르가 등장합니다. 처음에는 토르의 얼굴이 클로즈업으로 잡히며, 무언가를 보고 놀란 듯한 표정을 짓습니다. 이어지는 장면에서는 토르가 환하게 웃으며 누군가와 마주하고 있으며, 화면이 빠르게 움직이며 두 인물이 서로를 마주 보는 모습이 나타납니다.\n\n장면이 진행됨에 따라 강렬한 빛이 화면을 가득 채우며 눈부신 효과가 나타나고, 이어서 토르와 다른 인물이 서로를 마주 보며 가까이 서 있는 모습이 실루엣처럼 비춰집니다. 마지막에는 화면 중앙에 'MARVEL STUDIOS AVENGERS DOOMSDAY IN THEATERS DECEMBER 18 GET TICKETS NOW'라는 커다란 자막이 나타나며 장면이 마무리됩니다."
+          },
+          {
+            "id": "zilOvePz6wI",
+            "label": "Avengers: Doomsday | In Theaters December 18",
+            "startMs": 22982,
+            "text": "어두운 배경의 스튜디오에서 미식축구 유니폼을 입은 남성이 등장합니다. 장면 초반에는 흰색 유니폼에 숫자 4가 새겨진 옷을 입은 남성이 미식축구 공을 두 손으로 소중하게 쥐고 정면을 응시하는 클로즈업 샷이 보입니다. 이때 누군가 \"two minutes on the clock. I got you here we go\"라고 말하며 긴장감을 조성합니다.\n\n이어지는 장면에서는 카메라가 뒤로 물러나며 남성의 전신을 보여주는 풀 샷으로 전환됩니다. 남성은 미식축구 공을 한 손으로 가볍게 띄우며 역동적인 움직임을 보여줍니다.\n\n장면이 바뀌어 실내의 어두운 공간에서 한 남성이 진지한 표정으로 무언가를 설명하듯 말하고 있습니다. 화면은 남성의 얼굴을 가까이 비추는 클로즈업 구도로 촬영되었습니다. 장면 후반부에는 미식축구 유니폼을 입은 다른 인물의 뒷모습이 나타나는데, 유니폼 등 부분에는 'SMITH-NJIGBA'라는 이름과 숫자 '11'이 선명하게 적혀 있습니다. 이 인물은 카메라를 향해 고개를 돌려 살짝 미소를 지어 보이며, 누군가 \"I can catch anything. Throw me that hammer\"라고 외치는 소리가 들립니다."
+          },
+          {
+            "id": "zilOvePz6wI",
+            "label": "Avengers: Doomsday | In Theaters December 18",
+            "startMs": 43085,
+            "text": "많은 사람들이 모여 열광적으로 환호하는 경기장 혹은 축제 현장 같은 분위기 속에서 장면이 시작됩니다. 화면 중앙에는 숫자 '12'가 크게 적힌 파란색 NFL 유니폼을 입은 남성이 등장하며, 그는 주먹을 불끈 쥐고 환호하는 듯한 역동적인 모습을 보여줍니다. 주변의 사람들도 얼굴에 페인팅을 하거나 팀 유니폼을 입은 채 함께 열광하고 있습니다.\n\n장면이 이어지며 카메라가 남성의 얼굴을 클로즈업하여 비추는데, 이때 한 남성이 \"Wait I think I know one of those guys.\"라고 말하며 주변 인물들을 유심히 살피는 듯한 표정을 짓습니다. 이어지는 장면에서는 분위기가 전환되어, 한 남성이 카메라를 응시하며 \"Yeah you know me are you in this movie? I don't I don't know.\"라고 말하며 약간은 당황스럽거나 의아한 듯한 표정으로 대화를 이어갑니다."
+          }
+        ],
+        "selectionPool": [
+          {
+            "id": "qfp8ZMglYvQ",
+            "title": "Avengers: Doomsday | Official Clip \"We've Got Trust Issues\"",
+            "publishedAt": "2026-12-08T18:00:16Z",
+            "views": 5468116,
+            "duration": 49
+          },
+          {
+            "id": "iUmHyeNfcXo",
+            "title": "Avengers: Doomsday | In Theaters December 18",
+            "publishedAt": "2026-12-08T02:57:18Z",
+            "views": 6460419,
+            "duration": 60
+          },
+          {
+            "id": "Grd_L0JjeOk",
+            "title": "Avengers: Doomsday | Official Clip: “Thor & Steve”",
+            "publishedAt": "2026-12-07T17:04:58Z",
+            "views": 6213643,
+            "duration": 48
+          },
+          {
+            "id": "zilOvePz6wI",
+            "title": "Avengers: Doomsday | In Theaters December 18",
+            "publishedAt": "2026-12-03T20:15:52Z",
+            "views": 1212328,
+            "duration": 87
+          }
+        ]
+      }
     },
     {
       "id": "B-DUoTNNjv8",
@@ -1731,17 +2444,17 @@
       "publishedAt": "2026-12-08T08:00:30Z",
       "thumbnail": "https://i.ytimg.com/vi/B-DUoTNNjv8/mqdefault.jpg",
       "durationSeconds": 3782,
-      "views": 221668,
-      "likes": 835,
-      "comments": 129,
-      "viewsPerHour": 4430.9,
+      "views": 241857,
+      "likes": 896,
+      "comments": 138,
+      "viewsPerHour": 4973.5,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1753,18 +2466,957 @@
       "publishedAt": "2026-12-07T09:09:41Z",
       "thumbnail": "https://i.ytimg.com/vi/EOuNoYhI-7g/mqdefault.jpg",
       "durationSeconds": 279,
-      "views": 700397,
-      "likes": 7670,
-      "comments": 480,
-      "viewsPerHour": 12718.0,
+      "views": 756470,
+      "likes": 8319,
+      "comments": 520,
+      "viewsPerHour": 13813.5,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
-      "miStatus": "pending",
-      "source": "mostPopular",
-      "analysis": null
+      "miStatus": "complete",
+      "source": "registered",
+      "analysis": {
+        "observation": "대상은 길이 279초의 실제 결혼식 영상으로, 수집 시 게시 후 약 44시간에 조회 755,335회와 좋아요 8,305건을 기록했다 [meta_EOuNoYhI-7g]. 별도의 실제 관측 구간 평균은 약 4시간에 걸친 조회 차이로 계산했으며, 초기 성장 곡선이나 순간 속도를 뜻하지 않는다 [growth]. 댓글은 중복 ID 제거 후 59건을 모았고 업로더 1건을 제외한 58건의 표현을 검토했다. 신랑의 노래에 놀라는 반응, 결혼식을 공연에 빗댄 농담, 축하 인사, 가면에 대한 사소한 지적이 함께 나타난다 [sampling_EOuNoYhI-7g][sample_5][sample_2][sample_35].",
+        "hypothesis": "단순히 노래를 잘해서 인기라는 설명보다, 실제 결혼식에서 신랑·신부가 함께 노래하는 장면을 사람들이 무엇과 비교했는지가 더 구체적이다. 돈을 내고 볼 공연 같다거나 신랑도 뮤지컬 배우인 줄 알았다는 댓글은 일상적 행사에 대한 기대가 바뀐 반응이다 [sample_2][sample_3][sample_5][sample_23]. 같은 가수의 스튜디오 커버에도 실력 감상과 복귀를 반기는 반응이 있어, 노래 실력과 기존 팬의 관심은 이 영상만의 차별점이 아니다 [comment_rTaSjE5R-T4_5][comment_qdzO_WgqH5E_2]. 일부 시청자는 릴스를 보고 긴 영상을 찾았다고 말하지만, 실제 유입 비중과 사람 사이의 전달 규모는 확인되지 않았다 [sample_43][sample_51][sample_59].",
+        "comparison": "같은 가수·채널의 218초 넬라판타지아 커버와 228초 복귀 커버를 비교했다 [meta_rTaSjE5R-T4][meta_qdzO_WgqH5E]. 두 커버는 스튜디오의 보컬 중심 화면인 데 비해 대상은 등장, 하객 반응, 두 사람의 합동 공연을 따라간다 [cmp_rTaSjE5R-T4_1][cmp_qdzO_WgqH5E_1][scene_2][scene_8]. 다만 고조회 커버는 약 5년 8개월, 낮은 조회 커버는 약 52일이 지난 누적 수치라 같은 시점 성과나 초과 성과를 계산할 수 없다. 오랜 누적 조회수를 게시 후 전체 시간으로 나눈 값을 초기 성장 속도로 비교하지 않는다 [design].",
+        "limitations": "성장 이유를 가르려면 노출·CTR·유입원·시청 유지율과 외부 짧은 영상의 게시 시점이 필요하다 [design]. 신랑의 직업이나 전공은 시청자의 놀라움을 표현하는 댓글에 등장한 정보이므로 여기서 사실로 확정하지 않는다 [sample_5][sample_34]. 시청 후 놀랐다는 표현으로 최초 클릭 동기나 실제 공유를 소급하지 않는다. 새로 수집하는 일정 시점의 지표와 실제 Analytics가 확보되면 기대 위반과 사전 노출 가설을 대조할 수 있다 [sample_51][growth].",
+        "evidenceIds": [
+          "cmp_qdzO_WgqH5E_1",
+          "cmp_rTaSjE5R-T4_1",
+          "comment_qdzO_WgqH5E_2",
+          "comment_qdzO_WgqH5E_3",
+          "comment_rTaSjE5R-T4_5",
+          "design",
+          "growth",
+          "meta_EOuNoYhI-7g",
+          "meta_qdzO_WgqH5E",
+          "meta_rTaSjE5R-T4",
+          "sample_10",
+          "sample_11",
+          "sample_2",
+          "sample_23",
+          "sample_3",
+          "sample_34",
+          "sample_35",
+          "sample_36",
+          "sample_38",
+          "sample_43",
+          "sample_49",
+          "sample_5",
+          "sample_50",
+          "sample_51",
+          "sample_59",
+          "sample_6",
+          "sample_7",
+          "sampling_EOuNoYhI-7g",
+          "scene_10",
+          "scene_2",
+          "scene_7",
+          "scene_8"
+        ],
+        "researchVersion": 2,
+        "verdict": "결혼식이 공연처럼 펼쳐지는 의외성과 신랑의 노래에 대한 놀라움이 구체적 반응을 만든다. 짧은 영상을 보고 풀영상을 찾았다는 진술도 있어, 무대의 매력과 외부에서의 사전 노출을 함께 살펴야 한다. [scene_7][scene_10][sample_5][sample_51]",
+        "mechanisms": [
+          {
+            "title": "결혼식이 공연으로 바뀌는 기대 밖의 장면",
+            "stage": "감상·토론",
+            "theory": "arousal",
+            "claim": "웨딩드레스와 하객이라는 일상적 맥락에서 무대 같은 노래가 펼쳐지면 놀라움과 감탄을 설명할 수 있다. 신랑이 노래하는 장면과 전문 배우로 생각했다는 반응이 맞물린다. [scene_7][scene_10][sample_5]",
+            "support": "공연 관람료를 축의금에 빗대는 농담과 신랑의 실력에 놀라는 표현이 구체적이다. 이는 놀라움의 표현에 대한 근거이며 생리적 각성이나 공유를 측정한 것은 아니다. [sample_2][sample_10][sample_38]",
+            "alternative": "행사의 의외성보다 노래 자체의 감상이나 결혼 축하 관습이 댓글을 만들었을 수 있다. [sample_36][sample_49][sample_50]",
+            "test": "같은 공연 장면을 결혼식 맥락이 보이는 버전과 노래만 보이는 버전으로 무작위 노출하고 놀라움·추가 시청을 따로 측정한다. 차이가 없다면 결혼식 맥락의 추가 설명력은 약해진다."
+          },
+          {
+            "title": "짧은 영상에서 풀영상을 찾는 유입 경로",
+            "stage": "유입",
+            "theory": "distribution",
+            "claim": "짧은 릴스를 먼저 본 시청자가 전체 공연을 확인하려고 검색하거나 링크를 따라왔을 수 있다. 짧은 영상은 사전 노출, 긴 영상은 그 수요를 받는 역할이다. [sample_43][sample_51][sample_59]",
+            "support": "릴스에서 짧게 본 뒤 풀영상을 찾았다는 진술이 표본에 3건 있다. 특정 시청자의 자기보고이며 전체 유입의 크기는 모른다. [sample_43][sample_51][sample_59]",
+            "alternative": "추천·검색·구독 알림에서 바로 재생한 사람도 있을 수 있다. 비교 커버의 복귀 반응은 기존 채널 관심도 경쟁 설명임을 보여준다. [comment_qdzO_WgqH5E_2][comment_qdzO_WgqH5E_3][design]",
+            "test": "외부 플랫폼의 실제 게시·링크 시점과 YouTube 외부·검색·추천 유입을 대조한다. 시간상 대응과 해당 경로의 실제 유입이 없으면 릴스가 조회 증가의 큰 몫이라는 주장은 약해진다. 검색 유입도 릴스에서 시작될 수 있어 외부 링크 비중만으로 반증하지 않는다."
+          },
+          {
+            "title": "작품을 아는 팬과 모르는 사람 모두의 감상 입구",
+            "stage": "시청 지속",
+            "theory": "platform",
+            "claim": "가면과 합동 공연은 뮤지컬을 아는 사람에게 익숙한 장면을 재해석할 기회를 주고, 모르는 사람에게도 결혼식의 뜻밖의 공연으로 읽힐 수 있다. [scene_7][scene_8][sample_6][sample_11]",
+            "support": "작품의 인물 관계를 떠올리는 댓글과 일면식 없는 사람의 결혼식에 집중했다는 댓글이 함께 있다. 실제 시청 유지율의 증거는 아니다. [sample_6][sample_7][sample_11]",
+            "alternative": "관련도순 댓글이 열성 팬의 반응을 앞에 모았을 수 있다. 가면 크기 지적처럼 연출의 작은 불만도 있다. [sample_35][sampling_EOuNoYhI-7g]",
+            "test": "작품 지식과 사전 팬 여부를 별도로 확인한 시청자에게 남는 장면·추가 시청 행동을 묻는다. 작품을 모르는 사람에게 이해·관심이 재현되지 않으면 넓은 감상 입구라는 해석을 줄인다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "meta_EOuNoYhI-7g",
+          "type": "metric",
+          "text": "{\"id\": \"EOuNoYhI-7g\", \"title\": \"뮤지컬배우 송은혜 레전드 신랑신부 입장\", \"channel\": \"송은혜 LUCY\", \"publishedAt\": \"2026-12-07T09:09:41Z\", \"views\": 755335, \"likes\": 8305, \"comments\": 519, \"duration\": 279}. Collected 2026-12-09T05:28:54.949378+00:00; age 44.32 hours. Likes per 1000 views 11.00. Not CTR or satisfaction."
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "어두운 실내 연회장에서 진행되는 행사 장면입니다. 대형 곡면 스크린에는 영상이 상영되고 있으며, 그 아래로 촛불이 켜진 테이블에 둘러앉은 사람들이 보입니다. 영상 초반, 스크린에는 은혜가 웃고 있는 모습과 함께 \"은혜: (진짜) 괜찮게셔서..?\"라는 자막이 나타납니다. 이어지는 화면에서는 은혜와 다른 인물이 함께 있는 모습이 비춰지며, \"은혜: 다 뮤지컬 배우들인데?ㅋㅋㅋㅋ\"라는 자막이 흐릅니다. 이때 한 남성이 \"다 뮤지컬 배우들인데 괜찮겠어?\"라고 말하며 현장의 분위기를 전달합니다. 장면 중간에는 스크린 속 인물들이 즐겁게 웃는 모습이 클로즈업되어 나타나고, 아래에 앉아 있는 관객들도 스크린을 보며 환하게 웃거나 즐거워하는 모습이 포착됩니다. 후반부로 갈수록 스크린에는 \"나 누른다아?\", \"지금 누른다!!!!\"와 같은 다급하고 장난스러운 자막이 크게 표시됩",
+          "startMs": 167,
+          "endMs": 19959,
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "scene_2",
+          "type": "mi_scene",
+          "text": "어두운 조명 아래 촛불이 켜진 화려한 실내 연회장에서 결혼식이 진행되고 있습니다. 장면 초반에는 많은 하객이 테이블에 둘러앉아 있으며, 테이블 위에는 꽃 장식과 촛대, 유리잔들이 놓여 있습니다. 하객들은 저마다 스마트폰을 높게 들어 앞쪽을 촬영하거나, 박수를 치며 예식을 지켜보고 있습니다. 특히 한 여성은 미소를 지으며 스마트폰으로 무언가를 열심히 촬영하고 있고, 주변의 다른 하객들도 집중하며 현장의 분위기를 담아내고 있습니다. 장면 중반으로 넘어가면서 화면 왼쪽 멀리 밝은 빛이 들어오는 입구 쪽으로 신부가 등장합니다. 신부는 하얀 웨딩드레스를 입고 꽃으로 장식된 아치 사이를 지나 천천히 걸어 들어옵니다. 하객들은 이 모습을 놓치지 않기 위해 일제히 스마트폰을 들어 신부의 모습을 촬영하며, 환호와 박수를 보냅니다. 장면 후반에는 카메라가 연회장 전체를 조망하는",
+          "startMs": 19959,
+          "endMs": 33084,
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "scene_5",
+          "type": "mi_scene",
+          "text": "어두운 실내 연회장에서 결혼식 피로연이 진행되고 있습니다. 흰색 웨딩드레스를 입고 베일을 쓴 신부가 마이크를 잡고 노래를 부르며 하객들 앞에 서 있습니다. 신부는 한 손에 흰 꽃 부케를 들고 있으며, 노래를 부르는 동안 하객들은 집중하며 신부의 모습을 지켜봅니다. 주변의 하객들은 테이블에 앉아 신부의 모습을 휴대폰 카메라로 촬영하거나 눈을 맞추며 축하하는 모습입니다. 테이블 위에는 화려한 촛대와 꽃 장식, 유리잔들이 놓여 있으며, 곳곳에 켜진 촛불이 은은한 분위기를 더합니다. 장면 중간에는 신부의 모습이 클로즈업되어 노래하는 표정이 잘 드러나며, 이어지는 장면에서는 신부와 함께 피아노를 연주하거나 촬영을 돕는 스태프들의 모습이 풀 샷으로 담깁니다. 배경에는 흰색 그랜드 피아노와 꽃 장식들이 배치되어 있어 우아한 연회장의 분위기를 보여줍니다.",
+          "startMs": 57834,
+          "endMs": 78625,
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "scene_7",
+          "type": "mi_scene",
+          "text": "어두운 실내 연회장에서 가면을 쓴 한 남성이 흰색 재킷을 입고 마이크를 든 채 무대 위에서 공연을 펼치고 있습니다. 주변 테이블에는 촛불이 켜진 화려한 캔들 스탠드와 꽃 장식들이 놓여 있으며, 많은 관객이 테이블에 앉아 이 공연을 지켜보고 있습니다. 공연이 진행되는 동안 관객들은 집중하며 남성의 무대를 즐깁니다. 많은 사람이 스마트폰을 높게 들어 남성의 모습을 촬영하거나 동영상을 찍고 있으며, 일부 관객은 박수를 치며 환호하기도 합니다. 카메라가 공연자와 관객석을 번갈아 비추는 가운데, 남성은 마이크를 잡고 손짓을 섞어가며 열정적으로 노래를 부릅니다. 관객석의 사람들은 밝은 표정으로 무대를 바라보며 공연의 분위기에 몰입하고 있습니다.",
+          "startMs": 96375,
+          "endMs": 117750,
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "scene_8",
+          "type": "mi_scene",
+          "text": "화려한 샹들리에가 빛나는 실내 결혼식장에서 결혼식이 진행되고 있습니다. 흰색 웨딩드레스를 입은 신부가 마이크를 들고 서 있고, 그 옆에는 흰색 재킷을 입은 남성이 마이크를 든 채 신부와 함께 무대 위에 있습니다. 남성은 신부를 향해 손을 뻗거나 마이크를 잡고 무언가를 말하며 분위기를 이끌고 있으며, 신부는 미소를 지으며 그 곁을 지킵니다. 무대 아래에는 하객들이 테이블에 둘러앉아 이들을 지켜보고 있습니다. 많은 하객이 스마트폰을 들어 이 장면을 촬영하거나 영상으로 담고 있으며, 테이블 위에는 꽃 장식과 식기류가 놓여 있습니다. 카메라는 무대 위의 인물들과 이를 지켜보는 하객들의 모습을 번갈아 비추며 현장의 생생한 분위기를 전달합니다.",
+          "startMs": 117750,
+          "endMs": 128792,
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "scene_10",
+          "type": "mi_scene",
+          "text": "실내 연회장으로 보이는 장소에서 웨딩드레스를 입은 신부와 흰색 턱시도를 입은 신랑이 마주 보고 서 있습니다. 신랑은 눈에 흰색 안대를 착용한 상태로 마이크를 들고 노래를 부르고 있으며, 신부는 신랑을 바라보며 함께 마이크를 들고 노래에 집중하고 있습니다. 카메라는 두 사람의 모습을 미디엄 샷으로 담아내며, 신랑의 모습에서 신부의 얼굴이 보이는 구도로 전환되며 두 사람의 상호작용을 보여줍니다. 배경에는 그랜드 피아노와 촬영을 하는 듯한 인물의 모습이 흐릿하게 보입니다.",
+          "startMs": 145042,
+          "endMs": 162834,
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "scene_15",
+          "type": "mi_scene",
+          "text": "화려한 샹들리에가 빛나는 실내 예식장에서 결혼식이 진행되고 있습니다. 장면 초반에는 무대 위에서 흰색 웨딩드레스를 입은 신부와 흰색 재킷을 입은 신랑이 마주 보고 서 있습니다. 신부는 마이크를 들고 노래를 부르는 듯한 모습이며, 신랑은 신부를 바라보며 함께 이 순간을 즐기고 있습니다. 무대 뒤편으로는 꽃 장식과 함께 촬영을 담당하는 스태프의 모습도 보입니다. 중간 부분에서는 하객들이 집중하여 무대를 바라보는 모습이 담깁니다. 많은 하객이 테이블에 앉아 스마트폰을 높게 들어 올려 신랑과 신부의 모습을 사진이나 영상으로 기록하고 있습니다. 하객들의 표정에는 미소가 가득하며, 축복하는 분위기가 느껴집니다. 장면 후반부에는 무대 위 신부의 모습이 클로즈업되며, 신부가 마이크를 잡고 진지하면서도 행복한 표정으로 노래를 이어가는 모습이 보입니다. 주변에는 하객들이 앉아 ",
+          "startMs": 214917,
+          "endMs": 227209,
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "scene_18",
+          "type": "mi_scene",
+          "text": "화려한 샹들리에가 빛나는 실내 연회장에서 결혼식이 진행되고 있습니다. 무대 위에서는 흰색 웨딩드레스를 입은 신부와 흰색 턱시도를 입은 신랑이 마이크를 들고 함께 노래를 부르며 즐거운 시간을 보내고 있습니다. 신랑은 눈에 흰색 안대를 착용하고 있으며, 두 사람은 환한 표정으로 노래에 집중하고 있습니다. 무대 아래 하객석에서는 많은 사람들이 이 장면을 기록하기 위해 스마트폰을 높게 들어 올리고 있습니다. 하객들은 집중해서 무대를 바라보거나, 각자의 휴대폰 화면을 통해 신랑과 신부의 모습을 촬영하고 있습니다. 무대 주변은 풍성한 흰색 꽃과 초록색 식물들로 장식되어 있어 화사한 분위기를 더합니다.",
+          "startMs": 262667,
+          "endMs": 278584,
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_2",
+          "type": "comment",
+          "text": "relevance sample: 돈내고 봐야될것 같다,,라고 달려 햇는데 저기 직관 하신 분들은 다 축의금 내고 본거여서 할말이 업음ㅜㅜ ㅋㅋㅋㅋㅋ",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_3",
+          "type": "comment",
+          "text": "relevance sample: 와 신부가 먼저 입장하는 결혼식 레전드다.. 결혼식이 뮤지컬 같아요 와......",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_4",
+          "type": "comment",
+          "text": "relevance sample: 와 남편이 진짜 대단하네 뮤배들 앞에서 저렇게......",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_5",
+          "type": "comment",
+          "text": "relevance sample: 와 진짜 미친… 지금 찾아봤는데 남편분 비연예인이시라는데 어떻게 저런 노래를…. 발성을…. …???? 뭐하시는 분이길래ㄷㄷ 난 당연히 뮤배 쀼인 줄 알았다고요",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_6",
+          "type": "comment",
+          "text": "relevance sample: 크리스틴이 왜 팬텀을 선택하지 않았는지를 이해하지 못하고 팬텀과 크리스틴이 이어지는 AU를 꿈꿨던 어느 덕후의 소원성취같은 웨딩",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_7",
+          "type": "comment",
+          "text": "relevance sample: 행진곡으로 '오페라의 유령'을 택했다는 것부터 어떤 고능함을 느낌..",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_8",
+          "type": "comment",
+          "text": "relevance sample: 신랑신부입장이 이정도면 축가는 어떻게 해요? ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_9",
+          "type": "comment",
+          "text": "relevance sample: 송은혜씨야 뮤지컬 배우지만 ... 남편 되시는 분은 어찌 저리 잘 할 수 있는 건지?????? 너무 멋있게 잘 봤어요 ^^",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_10",
+          "type": "comment",
+          "text": "relevance sample: 남편분 뮤배 가수 아니고 비연예인이라고요?와 대박이다ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_11",
+          "type": "comment",
+          "text": "relevance sample: 일면식도 없던 누군가의 결혼식 행진을 이렇게 집중하며 본 건 처음",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_12",
+          "type": "comment",
+          "text": "relevance sample: 와...남편분 뮤배 싸다구때리는 실력...본인 결혼식에 엄청 떨릴텐데도 진짜 잘하시네요",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_13",
+          "type": "comment",
+          "text": "relevance sample: 와 남편 왜케 잘하심 ㅋㅋㅋㅋ",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_14",
+          "type": "comment",
+          "text": "relevance sample: 저를 왜ㅜ하객으로 부르지.않으셨죠",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_15",
+          "type": "comment",
+          "text": "relevance sample: 와.........신부입장 이벤트 이런거 안좋아하는데 이건.... 미쳤다 걍 우아한 신부ㅠㅠ압도적이에요 와",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_16",
+          "type": "comment",
+          "text": "relevance sample: 남편분 일반인 맞아요? 잘하신다",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_17",
+          "type": "comment",
+          "text": "relevance sample: 와.....이정도면 옆방에 축하해주러갔다가 넘어갔을거같은데",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_18",
+          "type": "comment",
+          "text": "relevance sample: K결혼식 문화 허들 높다...",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_19",
+          "type": "comment",
+          "text": "relevance sample: 그냥 역대급 결혼식임... 결혼식 영상중에 압도당하는거 처음임...",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_20",
+          "type": "comment",
+          "text": "relevance sample: 남편분이 진짜 정말 존경스럽고 대단하다고 생각하는부분은 전공자 앞에서 위축되고 긴장되는게 당연함에도 불구하고 실력과 별개로 당당하고 자신있게 하시는게 얼마나 어려운지 알기에 같은인간으로서 존경스러워요. 진짜 남편분 진심으로 멋지십니다.",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_21",
+          "type": "comment",
+          "text": "relevance sample: 와 여자분 장난아니다 너무 맑아 내가 생각하는 크리스틴 그자체 100%",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_22",
+          "type": "comment",
+          "text": "relevance sample: 와.. 하객들 복받았네... 누군지도 모르고 봤는데, 뮤지컬 배우였다니...",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_23",
+          "type": "comment",
+          "text": "relevance sample: 남편분도 뮤지컬배우신지 알았어요,,대박🫢",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_24",
+          "type": "comment",
+          "text": "relevance sample: 신부 입장할때부터 온 몸에 전율이.....죽을때까지 잊을 수 없는 신랑신부 입장 결혼식을 하객들에게 선물하셨네요.신부님 너무 아름다우세요",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_25",
+          "type": "comment",
+          "text": "relevance sample: 아니 자기결혼식에서 긴장도 안하시고.. 덕분에 귀호강 눈호강하고 갑니다 결혼 축하드립니다~",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_26",
+          "type": "comment",
+          "text": "relevance sample: 으잉? 남편분 가수 아니라고요~? ㅎㅎㅎ 영상만 봐도 감동에 눈물찔끔인데 양가 부모님들 완전 침착하시네요 ㅎㅎ 행복하게 사세요~~^^",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_27",
+          "type": "comment",
+          "text": "relevance sample: 아니 하객분들은 이걸 직관하시다니 개 부럽네요 ㅎ",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_28",
+          "type": "comment",
+          "text": "relevance sample: 개쩐다.... 신랑 신부가 춤추고 노래하는 결혼식 안좋아하는데 이건 걍 압도됨",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_29",
+          "type": "comment",
+          "text": "relevance sample: 본인 결혼식 축가를 본인이 부르는 신부가 있다??!!! 은혜배우님은 워낙 노래 잘하셔서 부르시는구나 했는데 신랑분도 뮤배신가요 두분 다 너무 잘하셔서 깜짝 놀랐네요 결혼 축하드립니다!!",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_30",
+          "type": "comment",
+          "text": "relevance sample: 너목보에서 보고 팬 됐는데 제5원소까지 소화 하시던 은혜님...레전드 결혼 축하 드리며 행복 하세요~^^*",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_31",
+          "type": "comment",
+          "text": "time sample: Eso fue increíble🫶🫶🫶🫶",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_32",
+          "type": "comment",
+          "text": "time sample: 축의금 많이 낼꼐요.. 아 또 안되는구나 ㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠ",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_33",
+          "type": "comment",
+          "text": "time sample: 와 이런씨 미쳤다.. 재능이 있다는건 진짜 멋진 일인거같습니다 소름이 돋는 무대이자 신부 신랑이심",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_34",
+          "type": "comment",
+          "text": "time sample: 대중가요가수도 성악가도 배우도 다아니라구요???? 직장인이신가요? 와우 힘을 숨기고 사는 그런 진짜 펜텀같아요🫢멋진부부❤축하드립니다",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_35",
+          "type": "comment",
+          "text": "time sample: 가면 사이즈 잘 안맞는거 빼고 다 레전드네요~ 멋져요. 가면 좀 고쳐씌워드리고 싶음",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_36",
+          "type": "comment",
+          "text": "time sample: 소리 합도 좋다...",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_37",
+          "type": "comment",
+          "text": "time sample: 와 숨참고 봤어요 실제로 보면 진짜 엄청났을듯요 최고의 행진곡이네요",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_38",
+          "type": "comment",
+          "text": "time sample: 신랑분 일반인 맞으셔요??? 와 너무 잘부르시는데 ㅋㅋㅋㅋㅋㅋ 아 결혼 축하드립니다!",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_39",
+          "type": "comment",
+          "text": "time sample: 멋지다! 결혼식 중 최고!",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_40",
+          "type": "comment",
+          "text": "time sample: 와 진짜 뮤지컬같네 소름소름~~소오름~~~",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_41",
+          "type": "comment",
+          "text": "time sample: 와 이거 무조건 레전드 영상으로 남아서 길이길이 보전되야 함…두분다 그냥 살아있는 문화제다..",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_42",
+          "type": "comment",
+          "text": "time sample: 와.....나도 잘부르고싶다...몬가 내가 주인공이였으면 하는 상상을 해봄 ㅎㅎㅎ",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_43",
+          "type": "comment",
+          "text": "time sample: 송은혜배우님 인스타보고왔어요 너무 우아해보이시고 예쁘셨는데 오페라의유령 첫소절 부터 노래소리듣자마자 너무잘부르시더라구요 소름끼칠정도였고 첨에 풀영상아니었는데 나중풀영상올리신거보고 너무좋아요. 너무잘 부르셔서 등장부분부터 소름돋았는데 남편분은 배우가 아니신데도 잘하시다니! 너무 대단하세요 두분 뮤지컬보는거",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_44",
+          "type": "comment",
+          "text": "time sample: 은혜밴님 넘예… 완전히 크리스틴이잖아… 1:24 신랑유령넴 등장할 때 왼쪽 위 귀퉁이에서 광대 뽕실 올라온 사람 동유령 맞죠…?",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_45",
+          "type": "comment",
+          "text": "time sample: You both are amazing!!!",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_46",
+          "type": "comment",
+          "text": "time sample: 잘하고 용기도 대단하네요 남편 ㅋㅋ 대박",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_47",
+          "type": "comment",
+          "text": "time sample: 공연 다시본 것 같네요",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_48",
+          "type": "comment",
+          "text": "time sample: 썸네일 포샵 잘했네요.",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_49",
+          "type": "comment",
+          "text": "time sample: 아 너무 멋있다 ..... 그냥 대박 .. 🥹🤍 결혼 축하드립니다 행복하세요 .ᐟ.ᐟ 🙌🏻",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_50",
+          "type": "comment",
+          "text": "time sample: 멋지세요 두분 다 ❤ 행복하세요.",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_51",
+          "type": "comment",
+          "text": "time sample: 와우 인스타에서 릴스보고 풀영상 보고 싶었는데 유투브랑 알고리즘 공유도 아니고 ㅋㅋ 영상 감사요❤ 너무 황홀한 식이네요",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_52",
+          "type": "comment",
+          "text": "time sample: 결혼식은 이렇게 하는거다",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_53",
+          "type": "comment",
+          "text": "time sample: 진짜 잘부른다 와~~~~~",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_54",
+          "type": "comment",
+          "text": "time sample: 헐... 신랑분 노래하는 분이 아니라고....? 재능의 영역은 얼마나 무서운 것인가...",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_55",
+          "type": "comment",
+          "text": "time sample: 1:44 이 사람 더보이즈 뉴...? 인가",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_56",
+          "type": "comment",
+          "text": "time sample: ส่งคำอวยพรมาจากประเทศไทยด้วยความประทับใจยิ่ง ขอให้สิ่งศักดิ์สิทธิ์อวยพรคุณมากมายเช่นกัน การเปิดตัวเจ้าสาวที่สง่างามยิ่ง",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_57",
+          "type": "comment",
+          "text": "time sample: 와~우 2세의 재능이 기대 됩니다",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_58",
+          "type": "comment",
+          "text": "time sample: 개멋있다진심",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sample_59",
+          "type": "comment",
+          "text": "time sample: 인스타에 짧게만있어서 아쉬웠는데 풀영상 이쁘네욥!!ㅠ이거보고 추억에빠저서 오페라의유령 계속들음ㅜㅠ",
+          "sourceVideoId": "EOuNoYhI-7g"
+        },
+        {
+          "id": "sampling_EOuNoYhI-7g",
+          "type": "method",
+          "text": "Comments: 59 deduplicated IDs; 59 nonempty; 1 uploader comments excluded. relevance/time max30 each. Quoted 58 nonempty non-uploader excerpts, <=170 chars each. No random sampling; no population proportions; one author may have several comment IDs; no share data. Collected 2026-12-09T05:29:45.493876+00:00."
+        },
+        {
+          "id": "meta_rTaSjE5R-T4",
+          "type": "metric",
+          "text": "{\"id\": \"rTaSjE5R-T4\", \"title\": \"[요청폭주]드디어 넬라판타지아 커버 !!_팝페라가수 송은혜_Nella Fantasia |Sarah Brightman\", \"channel\": \"송은혜 LUCY\", \"publishedAt\": \"2021-04-21T10:15:00Z\", \"views\": 3121833, \"likes\": 39881, \"comments\": 3503, \"duration\": 218}. Collected 2026-12-09T05:28:54.949378+00:00; age 49387.23 hours. Likes per 1000 views 12.77. Not CTR or satisfaction."
+        },
+        {
+          "id": "cmp_rTaSjE5R-T4_1",
+          "type": "mi_scene",
+          "text": "실내 공간을 배경으로 한 영상에서 화면 중앙에 'Nella Fantasía'라는 푸른색 테두리의 커다란 자막이 표시됩니다. 화면에는 긴 머리를 늘어뜨린 한 여성이 미디엄 샷으로 잡히며, 배경에는 책장 혹은 선반으로 보이는 구조물이 놓여 있습니다. 영상 상단에는 'INFINITY MUSIC'이라는 텍스트가 작게 나타납니다.",
+          "startMs": 301,
+          "endMs": 19754,
+          "sourceVideoId": "rTaSjE5R-T4"
+        },
+        {
+          "id": "cmp_rTaSjE5R-T4_6",
+          "type": "mi_scene",
+          "text": "실내 스튜디오로 보이는 공간에서 한 여성이 마이크 앞에 서 있습니다. 화면 하단에는 'Pien le nuvole che volano'와 '내 영혼 곳곳을 꿈꾸며'라는 자막이 함께 표시됩니다. 여성은 차분한 표정으로 노래를 부르고 있으며, 카메라는 여성의 상반신을 미디엄 샷으로 비추고 있습니다.",
+          "startMs": 68436,
+          "endMs": 78179,
+          "sourceVideoId": "rTaSjE5R-T4"
+        },
+        {
+          "id": "cmp_rTaSjE5R-T4_11",
+          "type": "mi_scene",
+          "text": "실내 스튜디오로 보이는 공간에서 한 여성이 눈을 감고 노래를 부르고 있습니다. 화면 하단에는 'Come le nuvole che volano'라는 이탈리아어 문구와 함께 '상아로운 꿈을 꾸며'라는 한국어 자막이 표시됩니다. 여성은 어깨가 드러나는 밝은 색상의 옷을 입고 있으며, 손을 가슴 근처에 모은 채 감정에 몰입하여 노래하는 모습이 미디엄 샷으로 담깁니다.",
+          "startMs": 136604,
+          "endMs": 146347,
+          "sourceVideoId": "rTaSjE5R-T4"
+        },
+        {
+          "id": "cmp_rTaSjE5R-T4_16",
+          "type": "mi_scene",
+          "text": "실내 스튜디오에서 한 여성이 마이크 앞에 앉아 노래를 부르고 있습니다. 화면에는 'Pien' d'umanita in fondo all'anima'라는 이탈리아어 자막과 함께 '내 영혼 깊은 곳엔 자비로 가득차 있습니다'라는 한국어 자막이 동시에 표시됩니다. 여성은 눈을 지그시 감은 채 감정에 몰입하여 노래를 이어가고 있으며, 카메라는 여성의 상반신을 미디엄 샷으로 비추고 있습니다.",
+          "startMs": 204772,
+          "endMs": 217685,
+          "sourceVideoId": "rTaSjE5R-T4"
+        },
+        {
+          "id": "comment_rTaSjE5R-T4_2",
+          "type": "comment",
+          "text": "relevance sample: 2026년에 듣고있어요.",
+          "sourceVideoId": "rTaSjE5R-T4"
+        },
+        {
+          "id": "comment_rTaSjE5R-T4_3",
+          "type": "comment",
+          "text": "relevance sample: 2025년에 듣고 계신분 있으신가요? 😊",
+          "sourceVideoId": "rTaSjE5R-T4"
+        },
+        {
+          "id": "comment_rTaSjE5R-T4_31",
+          "type": "comment",
+          "text": "time sample: 제일 맑은 소리! 오늘도 듣고 갑니다",
+          "sourceVideoId": "rTaSjE5R-T4"
+        },
+        {
+          "id": "comment_rTaSjE5R-T4_32",
+          "type": "comment",
+          "text": "time sample: 최고로 아름다운 버전. 천사의 목소리.",
+          "sourceVideoId": "rTaSjE5R-T4"
+        },
+        {
+          "id": "sampling_rTaSjE5R-T4",
+          "type": "method",
+          "text": "Comments: 59 deduplicated IDs; 59 nonempty; 1 uploader comments excluded. relevance/time max30 each. Quoted 4 nonempty non-uploader excerpts, <=170 chars each. No random sampling; no population proportions; one author may have several comment IDs; no share data. Collected 2026-12-09T05:29:46.240326+00:00."
+        },
+        {
+          "id": "meta_qdzO_WgqH5E",
+          "type": "metric",
+          "text": "{\"id\": \"qdzO_WgqH5E\", \"title\": \"10월의 어느 멋진날에 드디어 돌아왔습니다.\", \"channel\": \"송은혜 LUCY\", \"publishedAt\": \"2026-10-18T08:00:18Z\", \"views\": 63546, \"likes\": 1211, \"comments\": 257, \"duration\": 228}. Collected 2026-12-09T05:28:54.949378+00:00; age 1245.48 hours. Likes per 1000 views 19.06. Not CTR or satisfaction."
+        },
+        {
+          "id": "cmp_qdzO_WgqH5E_1",
+          "type": "mi_scene",
+          "text": "노란색 배경의 실내 스튜디오에서 한 여성이 미디엄 샷으로 담깁니다. 화면에는 '시월의 어느 날에'라는 자막이 나타나며, 이어지는 장면에서는 '눈을 뜨기 힘든 가을보다 높은 저 하늘이'라는 가사가 자막으로 표시됩니다. 긴 생머리를 늘어뜨린 여성은 밝은 표정으로 정면을 응시하며 부드럽게 미소 짓습니다.",
+          "startMs": 0,
+          "endMs": 21422,
+          "sourceVideoId": "qdzO_WgqH5E"
+        },
+        {
+          "id": "cmp_qdzO_WgqH5E_6",
+          "type": "mi_scene",
+          "text": "노란색 배경의 실내 스튜디오에서 한 여성이 미디엄 샷으로 등장합니다. 어깨가 드러나는 연한 분홍색 오프숄더 드레스를 입은 여성은 카메라를 향해 밝은 표정을 지으며 입을 살짝 벌린 채 무언가 말하는 듯한 모습을 보입니다. 화면 오른쪽에는 '사라질까 봐 겁해', '매일 너를 보고 싶어해'라는 흰색과 주황색 자막이 나타납니다.",
+          "startMs": 88656,
+          "endMs": 98532,
+          "sourceVideoId": "qdzO_WgqH5E"
+        },
+        {
+          "id": "cmp_qdzO_WgqH5E_12",
+          "type": "mi_scene",
+          "text": "노란색 배경의 스튜디오에서 한 여성이 등장합니다. 화면에는 동일한 인물의 모습이 여러 겹으로 겹쳐지거나 나란히 배치된 독특한 연출이 나타납니다. 처음에는 여성이 눈을 감고 환하게 웃으며 즐거워하는 모습이 클로즈업으로 잡히며, 이어지는 장면에서는 여성이 입을 벌려 노래를 부르는 듯한 표정을 지으며 손을 가슴 근처로 가져가는 모습이 보입니다. 화면 곳곳에는 '艶'이라는 한자 텍스트가 인물의 얼굴 주변에 자막처럼 배치되어 있습니다.",
+          "startMs": 157625,
+          "endMs": 167501,
+          "sourceVideoId": "qdzO_WgqH5E"
+        },
+        {
+          "id": "cmp_qdzO_WgqH5E_17",
+          "type": "mi_scene",
+          "text": "노란색 배경의 스튜디오에서 한 여성이 미소를 지으며 카메라를 응시하고 있습니다. 화면 오른쪽에는 '시월의 어느 멋진 날에'라는 자막이 표시됩니다. 여성은 어깨가 드러나는 연한 분홍색 오프숄더 드레스를 입고 있으며, 긴 웨이브 머리를 늘어뜨린 채 밝은 표정으로 서 있습니다.",
+          "startMs": 216750,
+          "endMs": 226660,
+          "sourceVideoId": "qdzO_WgqH5E"
+        },
+        {
+          "id": "comment_qdzO_WgqH5E_2",
+          "type": "comment",
+          "text": "relevance sample: 마침내 그녀가 유튜브 비밀번호를 찾아냈어 🔥🔥🔥",
+          "sourceVideoId": "qdzO_WgqH5E"
+        },
+        {
+          "id": "comment_qdzO_WgqH5E_3",
+          "type": "comment",
+          "text": "relevance sample: 송은혜님이 구독화면에 보이길래 뭔가 잘못된줄 알았다는.. 유튜브에 나타나 주셔서 감사합니다. 덕분에 예전영상 다시보기 했다는...",
+          "sourceVideoId": "qdzO_WgqH5E"
+        },
+        {
+          "id": "comment_qdzO_WgqH5E_31",
+          "type": "comment",
+          "text": "time sample: 목소리가 이리 아름다울 수 있구나 처음 느꼈다 왜 이제 알았지",
+          "sourceVideoId": "qdzO_WgqH5E"
+        },
+        {
+          "id": "comment_qdzO_WgqH5E_32",
+          "type": "comment",
+          "text": "time sample: 아 유툽 좀 다시 시작해줘 빨리 노래 더 더 브이로그도 해줘요 잘하실듯",
+          "sourceVideoId": "qdzO_WgqH5E"
+        },
+        {
+          "id": "sampling_qdzO_WgqH5E",
+          "type": "method",
+          "text": "Comments: 58 deduplicated IDs; 58 nonempty; 1 uploader comments excluded. relevance/time max30 each. Quoted 4 nonempty non-uploader excerpts, <=170 chars each. No random sampling; no population proportions; one author may have several comment IDs; no share data. Collected 2026-12-09T05:29:46.881235+00:00."
+        },
+        {
+          "id": "growth",
+          "type": "metric",
+          "text": "Target observed view growth 13813.5/hour during 2026-12-09T01:28:34.909043+00:00 to 2026-12-09T05:32:08.398661+00:00, elapsed-window mean only, not momentary acceleration."
+        },
+        {
+          "id": "design",
+          "type": "method",
+          "text": "Targets are three different genres: Avengers short official promotion, wedding live singing, original animated Vocaloid MV. Each has two same-channel higher/lower cumulative-view comparators. Different publication ages; observational outcome-selected case study, not causal matching. Do not infer CTR, retention, fandom size, ads, sharing chains or satisfaction. Same-channel and similar length reduce some differences, not song/IP/event/time differences. MI may misrecognize speakers, performers, subtitles or lyrics. Refer to visual roles rather than unsupported named people. Comments are quoted reactions, not verified biography or proof that people shared. Do not treat self-reported replays as measured retention. A high arousal image is not measured physiological arousal. No SBS application suggestions. Explain a plausible mechanism specific to the target, and use a lower-view comparator to challenge an easy explanation. Return one report object, never an array. Only the listed evidence IDs are allowed inside square brackets. Do not invent IDs like limitations or metrics if not present."
+        },
+        {
+          "id": "comment_rTaSjE5R-T4_5",
+          "type": "comment",
+          "text": "추가 비교 댓글 발췌: 제 양쪽 귀 달팽이관이 성은이 망극하다고 전해달래요.",
+          "sourceVideoId": "rTaSjE5R-T4"
+        }
+      ],
+      "analysisModel": "qwen4-max",
+      "analyzedAt": "2026-12-09T05:34:14.980445+00:00",
+      "reviewedAt": "2026-12-09T05:39:09.781923+00:00",
+      "analysisSnapshotAt": "2026-12-09T05:28:54.949378+00:00",
+      "comparisonStudy": {
+        "headline": "익숙한 결혼식이 뜻밖의 공연으로",
+        "selection": "같은 채널에서 공개된 목록 33개 중 120~360초 노래 영상을 검토했다. 218초 넬라판타지아 커버와 228초 복귀 커버를 비교군으로 골라 가수·채널·분량을 일부 맞췄다. 실제 결혼식 영상과 스튜디오 커버는 형식이 다르며, 같은 형식의 저성과 결혼식 대조군을 확보한 것은 아니다.",
+        "limit": "대상은 약 44시간, 넬라판타지아는 약 5년 8개월, 복귀 커버는 약 52일의 누적 조회다. 곡과 이벤트·노출 시점이 다르므로 편집이나 사건성의 인과 효과를 계산하지 않는다. 댓글의 신랑 직업 언급과 외부 유입은 반응·자기보고이며 독립 확인한 배경 사실이나 유입 통계가 아니다.",
+        "findings": [
+          {
+            "label": "직접 확인한 장면",
+            "text": "예식장의 등장·노래·하객 반응이 이어진다. 단색 배경의 보컬 커버와 달리 실제 행사의 맥락이 함께 보인다."
+          },
+          {
+            "label": "댓글에서 확인한 반응",
+            "text": "59개 댓글 ID 중 업로더 1건을 제외한 58개를 검토했다. 신랑의 실력에 대한 놀라움, 공연에 빗댄 농담, 축하 표현이 나타난다. 분류 비율이나 전체 시청자 감정 분포를 추정하지 않았다."
+          },
+          {
+            "label": "유입 가설의 근거",
+            "text": "관련도순/최신순 표본에서 릴스와 풀영상을 연결하는 자기보고 3건을 확인했다. 외부 플랫폼에서 실제로 얼마나 유입됐는지와 공유 연쇄는 미확인이다."
+          }
+        ],
+        "presentation": {
+          "name": "결혼식 입장 공연",
+          "headline": "익숙한 결혼식이 뜻밖의 공연으로",
+          "brief": "노래 실력에 대한 놀라움과 풀영상을 찾는 수요가 함께 보입니다.",
+          "points": [
+            [
+              "공통점",
+              "노래 실력은 비교군도 있다",
+              "같은 가수의 커버에도 보컬 칭찬이 있습니다. 노래를 잘한다는 사실만으로 조회 차이를 설명하기 어렵습니다."
+            ],
+            [
+              "차이",
+              "실제 행사에서 생긴 놀라움",
+              "신랑·신부의 합동 공연과 하객 반응이 사건을 만듭니다. 신랑도 배우인 줄 알았다는 댓글이 나타납니다."
+            ],
+            [
+              "해석",
+              "짧은 영상에서 전체 공연으로",
+              "릴스를 보고 풀영상을 찾았다는 진술 3건이 있습니다. 사전 노출과 영상의 매력을 함께 살펴야 합니다."
+            ]
+          ]
+        },
+        "takeaway": "노래 실력에 대한 놀라움과 풀영상을 찾는 수요가 함께 보입니다.",
+        "collectedAt": "2026-12-09T05:28:54.949378+00:00",
+        "controls": [
+          {
+            "id": "rTaSjE5R-T4",
+            "title": "[요청폭주]드디어 넬라판타지아 커버 !!_팝페라가수 송은혜_Nella Fantasia |Sarah Brightman",
+            "channel": "송은혜 LUCY",
+            "publishedAt": "2021-04-21T10:15:00Z",
+            "views": 3121833,
+            "likes": 39881,
+            "comments": 3503,
+            "duration": 218,
+            "role": "high",
+            "label": "고조회 비교군",
+            "shortTitle": "넬라판타지아 커버"
+          },
+          {
+            "id": "EOuNoYhI-7g",
+            "title": "뮤지컬배우 송은혜 레전드 신랑신부 입장",
+            "channel": "송은혜 LUCY",
+            "publishedAt": "2026-12-07T09:09:41Z",
+            "views": 755335,
+            "likes": 8305,
+            "comments": 519,
+            "duration": 279,
+            "role": "target",
+            "label": "분석 대상",
+            "shortTitle": "신랑신부 입장"
+          },
+          {
+            "id": "qdzO_WgqH5E",
+            "title": "10월의 어느 멋진날에 드디어 돌아왔습니다.",
+            "channel": "송은혜 LUCY",
+            "publishedAt": "2026-10-18T08:00:18Z",
+            "views": 63546,
+            "likes": 1211,
+            "comments": 257,
+            "duration": 228,
+            "role": "low",
+            "label": "저조회 비교군",
+            "shortTitle": "10월의 어느 멋진날에"
+          }
+        ],
+        "scenes": [
+          {
+            "id": "EOuNoYhI-7g",
+            "label": "뮤지컬배우 송은혜 레전드 신랑신부 입장",
+            "startMs": 167,
+            "text": "어두운 실내 연회장에서 진행되는 행사 장면입니다. 대형 곡면 스크린에는 영상이 상영되고 있으며, 그 아래로 촛불이 켜진 테이블에 둘러앉은 사람들이 보입니다.\n\n영상 초반, 스크린에는 은혜가 웃고 있는 모습과 함께 \"은혜: (진짜) 괜찮게셔서..?\"라는 자막이 나타납니다. 이어지는 화면에서는 은혜와 다른 인물이 함께 있는 모습이 비춰지며, \"은혜: 다 뮤지컬 배우들인데?ㅋㅋㅋㅋ\"라는 자막이 흐릅니다. 이때 한 남성이 \"다 뮤지컬 배우들인데 괜찮겠어?\"라고 말하며 현장의 분위기를 전달합니다.\n\n장면 중간에는 스크린 속 인물들이 즐겁게 웃는 모습이 클로즈업되어 나타나고, 아래에 앉아 있는 관객들도 스크린을 보며 환하게 웃거나 즐거워하는 모습이 포착됩니다.\n\n후반부로 갈수록 스크린에는 \"나 누른다아?\", \"지금 누른다!!!!\"와 같은 다급하고 장난스러운 자막이 크게 표시됩니다. 이에 맞춰 한 남성이 \"하지 말자 누를게 누른다 하지 말자 누른다. 좋아 안 좋아 좋아.\"라고 말하며 장난스럽게 상황을 주도합니다. 화면에는 \"하지마하지마\"라는 자막이 반복적으로 나타나며 긴박하면서도 유쾌한 분위기를 자아냅니다."
+          },
+          {
+            "id": "EOuNoYhI-7g",
+            "label": "뮤지컬배우 송은혜 레전드 신랑신부 입장",
+            "startMs": 96375,
+            "text": "어두운 실내 연회장에서 가면을 쓴 한 남성이 흰색 재킷을 입고 마이크를 든 채 무대 위에서 공연을 펼치고 있습니다. 주변 테이블에는 촛불이 켜진 화려한 캔들 스탠드와 꽃 장식들이 놓여 있으며, 많은 관객이 테이블에 앉아 이 공연을 지켜보고 있습니다.\n\n공연이 진행되는 동안 관객들은 집중하며 남성의 무대를 즐깁니다. 많은 사람이 스마트폰을 높게 들어 남성의 모습을 촬영하거나 동영상을 찍고 있으며, 일부 관객은 박수를 치며 환호하기도 합니다. 카메라가 공연자와 관객석을 번갈아 비추는 가운데, 남성은 마이크를 잡고 손짓을 섞어가며 열정적으로 노래를 부릅니다. 관객석의 사람들은 밝은 표정으로 무대를 바라보며 공연의 분위기에 몰입하고 있습니다."
+          },
+          {
+            "id": "EOuNoYhI-7g",
+            "label": "뮤지컬배우 송은혜 레전드 신랑신부 입장",
+            "startMs": 145042,
+            "text": "실내 연회장으로 보이는 장소에서 웨딩드레스를 입은 신부와 흰색 턱시도를 입은 신랑이 마주 보고 서 있습니다. 신랑은 눈에 흰색 안대를 착용한 상태로 마이크를 들고 노래를 부르고 있으며, 신부는 신랑을 바라보며 함께 마이크를 들고 노래에 집중하고 있습니다. 카메라는 두 사람의 모습을 미디엄 샷으로 담아내며, 신랑의 모습에서 신부의 얼굴이 보이는 구도로 전환되며 두 사람의 상호작용을 보여줍니다. 배경에는 그랜드 피아노와 촬영을 하는 듯한 인물의 모습이 흐릿하게 보입니다."
+          },
+          {
+            "id": "rTaSjE5R-T4",
+            "label": "[요청폭주]드디어 넬라판타지아 커버 !!_팝페라가수 송은혜_Nella Fantasia |Sarah Brightman",
+            "startMs": 301,
+            "text": "실내 공간을 배경으로 한 영상에서 화면 중앙에 'Nella Fantasía'라는 푸른색 테두리의 커다란 자막이 표시됩니다. 화면에는 긴 머리를 늘어뜨린 한 여성이 미디엄 샷으로 잡히며, 배경에는 책장 혹은 선반으로 보이는 구조물이 놓여 있습니다. 영상 상단에는 'INFINITY MUSIC'이라는 텍스트가 작게 나타납니다."
+          },
+          {
+            "id": "qdzO_WgqH5E",
+            "label": "10월의 어느 멋진날에 드디어 돌아왔습니다.",
+            "startMs": 0,
+            "text": "노란색 배경의 실내 스튜디오에서 한 여성이 미디엄 샷으로 담깁니다. 화면에는 '시월의 어느 날에'라는 자막이 나타나며, 이어지는 장면에서는 '눈을 뜨기 힘든 가을보다 높은 저 하늘이'라는 가사가 자막으로 표시됩니다. 긴 생머리를 늘어뜨린 여성은 밝은 표정으로 정면을 응시하며 부드럽게 미소 짓습니다."
+          }
+        ],
+        "selectionPool": [
+          {
+            "id": "EOuNoYhI-7g",
+            "title": "뮤지컬배우 송은혜 레전드 신랑신부 입장",
+            "publishedAt": "2026-12-07T09:09:41Z",
+            "views": 755335,
+            "duration": 279
+          },
+          {
+            "id": "qdzO_WgqH5E",
+            "title": "10월의 어느 멋진날에 드디어 돌아왔습니다.",
+            "publishedAt": "2026-10-18T08:00:18Z",
+            "views": 63546,
+            "duration": 228
+          },
+          {
+            "id": "qXKP5lLanAU",
+            "title": "팝페라 송은혜 | \"Time to say goodbye\"",
+            "publishedAt": "2022-12-28T07:26:31Z",
+            "views": 479678,
+            "duration": 244
+          },
+          {
+            "id": "sUkhj8Ukzy4",
+            "title": "가정의🌙인순이-'아버지' 커버| 팝페라가수 송은혜",
+            "publishedAt": "2022-05-06T08:17:49Z",
+            "views": 115318,
+            "duration": 260
+          },
+          {
+            "id": "apJUBrsIEiY",
+            "title": "🙉초극고음🔥밤의 여왕 아리아🔥 | Die zauberflöte |Queen of the night | 팝페라가수 송은혜",
+            "publishedAt": "2021-09-24T08:51:47Z",
+            "views": 491164,
+            "duration": 178
+          },
+          {
+            "id": "2K9FoCpg_gg",
+            "title": "드디어 올립니다 ! Will Be Back | 달의 연인 OST 꼭 돌아오리 |팝페라 송은혜 커버",
+            "publishedAt": "2021-06-26T09:11:33Z",
+            "views": 349157,
+            "duration": 203
+          },
+          {
+            "id": "JNWsXSpgjSQ",
+            "title": "[디즈니] 인어공주 OST | Part of your world 🧜🏻‍♀️ The Little Mermaid | 팝페라가수 송은혜",
+            "publishedAt": "2021-05-23T08:45:44Z",
+            "views": 497843,
+            "duration": 188
+          },
+          {
+            "id": "rTaSjE5R-T4",
+            "title": "[요청폭주]드디어 넬라판타지아 커버 !!_팝페라가수 송은혜_Nella Fantasia |Sarah Brightman",
+            "publishedAt": "2021-04-21T10:15:00Z",
+            "views": 3121833,
+            "duration": 218
+          },
+          {
+            "id": "LvBVU7U9PFw",
+            "title": "팝페라 가수가 부르는 아이유의 러브포엠🦋 |송은혜 커버",
+            "publishedAt": "2021-03-25T08:29:34Z",
+            "views": 654593,
+            "duration": 258
+          },
+          {
+            "id": "wjFeIEuTQ5g",
+            "title": "🔥너목보8 실력자들이 부르는 🧞‍♂️알라딘 A Whole new world💙|황인혁,송은혜|",
+            "publishedAt": "2021-02-20T05:10:57Z",
+            "views": 284703,
+            "duration": 163
+          },
+          {
+            "id": "fCPp4wigLSw",
+            "title": "💥요청 많았던 아나스타샤🌬Once upon a December❄송은혜",
+            "publishedAt": "2021-01-18T09:06:10Z",
+            "views": 535073,
+            "duration": 172
+          },
+          {
+            "id": "yNoeHmBByHY",
+            "title": "🔥2021 새해맞이 | 아름다운나라 커버 |팝페라 송은혜",
+            "publishedAt": "2021-01-01T07:25:50Z",
+            "views": 460739,
+            "duration": 255
+          },
+          {
+            "id": "JC8CluTCfbM",
+            "title": "기분이 좋아지는 크리스마스 캐롤 \"Winter Wonderland\"❄ 겨울동요 💙 |송은혜 | 팝페라 커버",
+            "publishedAt": "2020-12-12T03:17:17Z",
+            "views": 60346,
+            "duration": 142
+          },
+          {
+            "id": "puM73t9DAn4",
+            "title": "[세로영상]해를 품은 달OST\"시간을 거슬러\" |팝페라 버전 |송은혜 커버",
+            "publishedAt": "2020-11-03T08:46:25Z",
+            "views": 552902,
+            "duration": 222
+          },
+          {
+            "id": "faxFMgXSzjU",
+            "title": "오페라의 유령 | \"Think Of Me\" 커버 |송은혜 |팝페라 cover",
+            "publishedAt": "2020-10-09T02:53:23Z",
+            "views": 1006107,
+            "duration": 185
+          },
+          {
+            "id": "XC5U5Dtcc3g",
+            "title": "💜라푼젤 커버 | When Will My Life Begin |한국어 ver. |내 인생 언제 달라질까 |송은혜 팝페라 cover",
+            "publishedAt": "2020-09-01T07:59:41Z",
+            "views": 192815,
+            "duration": 149
+          },
+          {
+            "id": "EwkRQuEevIE",
+            "title": "바람의 빛깔(Colors Of The Wind) -포카혼타스 OST 한국어 COVER |팝페라 송은혜 |오연준 ver.",
+            "publishedAt": "2020-07-06T13:50:20Z",
+            "views": 326530,
+            "duration": 158
+          },
+          {
+            "id": "vkG91xqrulg",
+            "title": "황금별 커버 | 뮤지컬 '모차르트'10주년 |COVER 팝페라 송은혜",
+            "publishedAt": "2020-05-16T06:25:59Z",
+            "views": 527115,
+            "duration": 227
+          },
+          {
+            "id": "OD2iCmEgMh8",
+            "title": "1인3역 노래 | The girl in 14G | 층간소음 노래 |14층에 사는 여자 | COVER by 팝페라 송은혜 |",
+            "publishedAt": "2020-04-15T04:47:40Z",
+            "views": 192598,
+            "duration": 241
+          },
+          {
+            "id": "ohJ3ptuTnIo",
+            "title": "엘리자벳 앙상블이 부르는 *나는 나만의것 |커버 |팝페라 송은혜",
+            "publishedAt": "2020-02-10T11:09:14Z",
+            "views": 313653,
+            "duration": 244
+          },
+          {
+            "id": "7cmg_kHNSRQ",
+            "title": "옥주현-Memory COVER 💛[캣츠-메모리 커버]CATS OST|한국어 버전 |팝페라 송은혜",
+            "publishedAt": "2020-01-27T10:00:03Z",
+            "views": 251294,
+            "duration": 161
+          },
+          {
+            "id": "-srSSqNLJT8",
+            "title": "호텔델루나 OST | 태연 | 그대라는시 | 송은혜 커버",
+            "publishedAt": "2020-01-13T08:27:49Z",
+            "views": 226450,
+            "duration": 206
+          },
+          {
+            "id": "JjS5vJwVytE",
+            "title": "디즈니 모아나 커버 | MOANA OST | How far i'll go |나 언젠가 떠날거야 | 소향 |송은혜",
+            "publishedAt": "2020-01-06T14:09:34Z",
+            "views": 283149,
+            "duration": 162
+          },
+          {
+            "id": "mpkQ4C1B0N0",
+            "title": "크리스마스에는 축복을|크리스마스 캐롤|겨울동요| 송은혜 |팝페라 커버",
+            "publishedAt": "2019-12-17T15:36:47Z",
+            "views": 208651,
+            "duration": 284
+          },
+          {
+            "id": "bMhj14gLq6o",
+            "title": "연세대학교 성악과 졸업연주회 | Glitter and be gay✨ |소프라노 송은혜",
+            "publishedAt": "2017-01-30T15:37:14Z",
+            "views": 171050,
+            "duration": 353
+          }
+        ]
+      }
     },
     {
       "id": "ULq_c8vdXSs",
@@ -1775,17 +3427,17 @@
       "publishedAt": "2026-12-06T03:19:22Z",
       "thumbnail": "https://i.ytimg.com/vi/ULq_c8vdXSs/mqdefault.jpg",
       "durationSeconds": 99,
-      "views": 4327748,
-      "likes": 18299,
-      "comments": 644,
-      "viewsPerHour": 12338.6,
+      "views": 4374804,
+      "likes": 18488,
+      "comments": 652,
+      "viewsPerHour": 11592.1,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1797,17 +3449,17 @@
       "publishedAt": "2026-12-07T08:35:33Z",
       "thumbnail": "https://i.ytimg.com/vi/0xR88ZNrquU/mqdefault.jpg",
       "durationSeconds": 1558,
-      "views": 577173,
-      "likes": 1813,
-      "comments": 221,
-      "viewsPerHour": 2110.8,
+      "views": 586665,
+      "likes": 1838,
+      "comments": 222,
+      "viewsPerHour": 2338.3,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1819,17 +3471,17 @@
       "publishedAt": "2026-12-02T09:04:46Z",
       "thumbnail": "https://i.ytimg.com/vi/jogPRI91no4/mqdefault.jpg",
       "durationSeconds": 205,
-      "views": 37645,
-      "likes": 147,
+      "views": 41364,
+      "likes": 150,
       "comments": 1,
-      "viewsPerHour": 202.3,
+      "viewsPerHour": 916.2,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1841,17 +3493,17 @@
       "publishedAt": "2026-12-07T14:55:17Z",
       "thumbnail": "https://i.ytimg.com/vi/dq0AFdwSNcM/mqdefault.jpg",
       "durationSeconds": 1718,
-      "views": 600298,
-      "likes": 2191,
-      "comments": 719,
-      "viewsPerHour": 2607.5,
+      "views": 610168,
+      "likes": 2214,
+      "comments": 725,
+      "viewsPerHour": 2431.5,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1863,17 +3515,17 @@
       "publishedAt": "2026-11-29T03:04:22Z",
       "thumbnail": "https://i.ytimg.com/vi/3ojUPaBrsOI/mqdefault.jpg",
       "durationSeconds": 206,
-      "views": 397652,
-      "likes": 8982,
+      "views": 424100,
+      "likes": 9766,
       "comments": 3,
-      "viewsPerHour": 13306.6,
+      "viewsPerHour": 6515.4,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1885,17 +3537,17 @@
       "publishedAt": "2026-12-08T08:02:25Z",
       "thumbnail": "https://i.ytimg.com/vi/yc9J4ahCCyY/mqdefault.jpg",
       "durationSeconds": 2015,
-      "views": 281805,
-      "likes": 778,
-      "comments": 123,
-      "viewsPerHour": 7123.5,
+      "views": 303043,
+      "likes": 833,
+      "comments": 128,
+      "viewsPerHour": 5231.9,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1907,17 +3559,17 @@
       "publishedAt": "2026-11-30T15:00:23Z",
       "thumbnail": "https://i.ytimg.com/vi/MHrfdsWllwA/mqdefault.jpg",
       "durationSeconds": 174,
-      "views": 111954,
-      "likes": 229,
+      "views": 116290,
+      "likes": 237,
       "comments": 1,
-      "viewsPerHour": 2138.4,
+      "viewsPerHour": 1068.2,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1929,17 +3581,17 @@
       "publishedAt": "2026-12-08T11:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/oxfFfcpo22s/mqdefault.jpg",
       "durationSeconds": 713,
-      "views": 277244,
-      "likes": 558,
-      "comments": 82,
-      "viewsPerHour": 8020.3,
+      "views": 298972,
+      "likes": 602,
+      "comments": 84,
+      "viewsPerHour": 5352.6,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1951,17 +3603,17 @@
       "publishedAt": "2026-11-29T03:02:46Z",
       "thumbnail": "https://i.ytimg.com/vi/k7dKLYE_NaY/mqdefault.jpg",
       "durationSeconds": 189,
-      "views": 168107,
-      "likes": 5738,
+      "views": 181482,
+      "likes": 6821,
       "comments": 1,
-      "viewsPerHour": 6599.3,
+      "viewsPerHour": 3294.9,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1973,17 +3625,17 @@
       "publishedAt": "2026-12-07T12:43:13Z",
       "thumbnail": "https://i.ytimg.com/vi/lLWbs96DvVA/mqdefault.jpg",
       "durationSeconds": 6135,
-      "views": 390371,
-      "likes": 3598,
-      "comments": 363,
-      "viewsPerHour": 2913.3,
+      "views": 404168,
+      "likes": 3703,
+      "comments": 366,
+      "viewsPerHour": 3398.9,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
       "miStatus": "pending",
-      "source": "mostPopular",
+      "source": "registered",
       "analysis": null
     },
     {
@@ -1995,18 +3647,767 @@
       "publishedAt": "2026-12-05T11:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/Vt-iCfowxfI/mqdefault.jpg",
       "durationSeconds": 154,
-      "views": 2849771,
-      "likes": 112794,
-      "comments": 6209,
-      "viewsPerHour": 36158.0,
+      "views": 2959766,
+      "likes": 115313,
+      "comments": 6305,
+      "viewsPerHour": 27097.0,
       "growthStatus": "measured",
       "growthWindow": {
-        "from": "2026-12-09T01:02:29.279793+00:00",
-        "to": "2026-12-09T01:28:34.909043+00:00"
+        "from": "2026-12-09T01:28:34.909043+00:00",
+        "to": "2026-12-09T05:32:08.398661+00:00"
       },
-      "miStatus": "pending",
-      "source": "mostPopular",
-      "analysis": null
+      "miStatus": "complete",
+      "source": "registered",
+      "analysis": {
+        "observation": "154초 뮤직비디오는 게시 후 약 90.5시간에 조회 2,957,740회, 좋아요 115,279건을 기록했다 [meta_Vt-iCfowxfI]. 실제 관측 구간의 평균 조회 증가는 별도로 계산되었으며, 순간 속도나 가속을 의미하지 않는다 [growth]. 댓글 60개 ID 중 내용이 비어 있지 않은 51개를 검토했고, 복고 애니메이션 감상, 색·표정 해석, 특정 구간의 음악 반응, GIF 언급과 혼란스러운 반응이 함께 나타났다 [sampling_Vt-iCfowxfI][sample_12][sample_21][sample_24][sample_42]. 같은 문구를 반복한 댓글이 있어 건수를 서로 독립적인 시청자 의견으로 세지 않는다 [sample_7][sample_57].",
+        "hypothesis": "이 사례에서 구체적인 단서는 ‘귀엽고 화려하다’는 일반적 칭찬보다 색 변화와 인물의 상태를 연결해 이야기하는 반응이다. 컬러로 등장한 인물이 흑백 세계로 편입되는 듯한 장면을 시청자가 자기 말로 해석하고 있다 [scene_6][scene_9][sample_12][sample_17][sample_23]. 낮은 조회의 카메라 걸도 캐릭터·강한 색·노이즈 연출이 있으므로 캐릭터와 자극적 화면의 존재만으로 성과를 설명할 수 없다 [cmp_6o_3cc-PXWI_4][cmp_6o_3cc-PXWI_7]. 기존 곡의 인지도, 공개 시점, 음악 취향과 노출은 함께 남는 경쟁 설명이며, 서사 해석이 실제 반복 재생이나 원본 공유를 만들었는지는 미확인이다 [design].",
+        "comparison": "같은 채널에서 미쿠·테토를 내세운 146초 멜트 아이스크림과 테토 단독의 129초 카메라 걸을 비교했다 [meta_aDA1B_We5w8][meta_6o_3cc-PXWI]. 멜트 아이스크림은 강한 색·글리치·무대 동작, 카메라 걸은 휴대전화·소용돌이·자막 중심의 전개를 보인다. 대상의 흑백 카툰과 색이 있는 인물의 대비는 이 비교군 안에서 눈에 띄는 차이다 [cmp_aDA1B_We5w8_5][cmp_aDA1B_We5w8_9][cmp_6o_3cc-PXWI_4][scene_6]. 그러나 공개 연령·곡·캐릭터 조합·채널 성장 시기가 달라, 같은 채널이라는 이유로 팬덤 규모가 통제되었다고 볼 수 없다 [design].",
+        "limitations": "MI의 일본어 가사·대사와 시청자의 손가락 개수 해석을 공식 설정처럼 확정하지 않는다 [sample_18][design]. 컬러 인물과 흑백 연출은 표본 프레임에서도 보이지만, 그것이 시청자 감정과 행동을 얼마나 바꾸었는지는 별도 자료가 필요하다. 댓글이 지목하는 구간을 원본에서 확인하고 가능하면 유지율·유입원과 대조하되, 반복 재생은 감상이 아니라 혼란 때문일 수도 있다 [sample_21][sample_42]. GIF의 존재 언급은 제작·전달 경로가 확인된 것이 아니므로 구조적 바이럴은 미확인으로 남긴다 [sample_6][sample_24][design].",
+        "evidenceIds": [
+          "cmp_6o_3cc-PXWI_4",
+          "cmp_6o_3cc-PXWI_7",
+          "cmp_aDA1B_We5w8_5",
+          "cmp_aDA1B_We5w8_9",
+          "design",
+          "growth",
+          "meta_6o_3cc-PXWI",
+          "meta_Vt-iCfowxfI",
+          "meta_aDA1B_We5w8",
+          "sample_12",
+          "sample_15",
+          "sample_17",
+          "sample_18",
+          "sample_20",
+          "sample_21",
+          "sample_23",
+          "sample_24",
+          "sample_27",
+          "sample_3",
+          "sample_40",
+          "sample_42",
+          "sample_51",
+          "sample_57",
+          "sample_6",
+          "sample_7",
+          "sampling_Vt-iCfowxfI",
+          "scene_1",
+          "scene_2",
+          "scene_6",
+          "scene_9"
+        ],
+        "researchVersion": 2,
+        "verdict": "복고풍 애니메이션의 표정과 색 변화가 감상뿐 아니라 이야기 해석의 재료가 된다. GIF나 다시 보기 팁에 대한 언급도 있지만, 실제 반복 재생과 공유의 규모를 뜻하지는 않는다. [scene_6][sample_12][sample_23][sample_6][sample_7]",
+        "mechanisms": [
+          {
+            "title": "색 변화가 다음 의미를 찾아보게 만드는 단서",
+            "stage": "시청 지속·토론",
+            "theory": "curiosity",
+            "claim": "흑백 세계에 색이 있는 인물이 들어오는 대비는 ‘이 인물이 어떻게 되는가’라는 해석의 빈칸을 만들 수 있다. 장면에 보이는 변화와 댓글의 의미 해석을 구분한다. [scene_6][sample_12][sample_23]",
+            "support": "색을 잃는 것과 유령이 된다는 해석을 연결한 댓글이 있다. 구체적 단서를 읽는 참여 정황이며 실제 다시 보기의 측정치는 아니다. [sample_12][sample_17][sample_23]",
+            "alternative": "전작 지식을 가진 팬만 이야기의 의미를 찾았을 수 있고, 다른 시청자는 설명보다 음악·표정 자체를 즐겼을 수 있다. [sample_3][sample_21]",
+            "test": "팬 여부와 사전 지식을 확인한 뒤 같은 구간에서 어떤 질문이 남는지, 실제 추가 탐색을 하는지 본다. 변화를 알아도 질문·탐색이 생기지 않으면 정보 격차 설명은 약해진다."
+          },
+          {
+            "title": "복고 카툰과 음악의 조합이 구체적인 감상을 만든다",
+            "stage": "감상",
+            "theory": "arousal",
+            "claim": "구식 TV와 익살스러운 표정의 카툰, 음악의 전환은 놀라움과 즐거움을 표현할 소재가 될 수 있다. 밝음과 기괴함의 대비를 시청자가 직접 지목한다. [scene_1][scene_2][sample_20][sample_40]",
+            "support": "복고 스타일의 어울림, 애니메이션 완성도, 특정 음악 구간을 짚은 댓글이 있다. 흥분의 표현을 관찰한 것이지 생리적 각성이나 만족도 설문을 실시한 것은 아니다. [sample_15][sample_27][sample_40]",
+            "alternative": "낮은 조회 카메라 걸도 강한 색과 글리치를 쓴다. 시각 자극만이 아니라 곡·캐릭터 조합·기존 노출이 반응의 차이를 만들었을 수 있다. [cmp_6o_3cc-PXWI_4][cmp_6o_3cc-PXWI_7][design]",
+            "test": "스타일·음악 선호와 사전 친숙도를 함께 측정하고 같은 시청자에게 느낀 감정과 추가 시청 행동을 따로 기록한다. 강한 감상 표현이 행동 차이와 연결되지 않으면 인기 성과를 설명하는 범위를 줄인다."
+          },
+          {
+            "title": "GIF와 감상 팁은 참여의 단서, 공유 경로는 별도",
+            "stage": "토론·공유",
+            "theory": "structural",
+            "claim": "움직이는 표정과 짧은 구간은 재가공·인용할 소재가 될 수 있다. 다만 GIF가 존재한다는 말과 원본 영상이 사람 사이에서 전달됐다는 사실은 다르다. [sample_6][sample_24]",
+            "support": "GIF를 봤다는 언급과 저화질로 보면 복고 분위기가 난다는 팁, 구체적 시간표기가 있다. 표현·참여의 정황이지 전달 규모나 반복 재생 수가 아니다. [sample_6][sample_7][sample_21][sample_51]",
+            "alternative": "조회 대부분이 기존 팬과 추천 노출에서 왔고 GIF는 반응의 부산물일 수 있다. 같은 팁이 복제된 댓글도 있어 반복 표현을 독립 확산으로 세면 안 된다. [sample_7][sample_57][design]",
+            "test": "실제 GIF·게시물과 원본 링크의 생성·재게시 시점을 추적하고 유입 증가와 대조한다. 파생물만 퍼지고 원본 시청으로 이어지지 않으면 파생물 참여와 원본 영상의 확산을 구분한다."
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "meta_Vt-iCfowxfI",
+          "type": "metric",
+          "text": "{\"id\": \"Vt-iCfowxfI\", \"title\": \"유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토\", \"channel\": \"TRAP CHICK 트랩칙\", \"publishedAt\": \"2026-12-05T11:00:11Z\", \"views\": 2957740, \"likes\": 115279, \"comments\": 6305, \"duration\": 154}. Collected 2026-12-09T05:28:54.949378+00:00; age 90.48 hours. Likes per 1000 views 38.98. Not CTR or satisfaction."
+        },
+        {
+          "id": "scene_1",
+          "type": "mi_scene",
+          "text": "흑백 애니메이션 스타일의 영상이 시작됩니다. 초반에는 캐릭터의 발 부분이 클로즈업되어 나타나며, 배경에는 'PRESENTED BY TRAP CHICK'이라는 문구가 적혀 있습니다. 이어지는 장면에서는 'MOVIE BY SHERBOI'라는 텍스트가 화면 왼쪽에 표시됩니다. 장면이 전환되면서 여러 장의 티켓이 나타나는데, 티켓에는 'ADMIT ONE'이라는 문구와 함께 유령 기차 그림이 그려져 있으며, 각각 'No. 2007', 'No. 0018', 'No. 0001'과 같은 번호가 적혀 있습니다. 한 손이 나타나 이 티켓들 중 하나를 집어 올리는 모습이 보입니다. 이후 화면은 어두운 무대 위로 바뀌며, 제복을 입고 모자를 쓴 캐릭터가 조명을 받으며 등장합니다. 캐릭터는 양손을 불끈 쥐고 자신감 넘치는 표정을 지으며 서 있습니다. 마지막에는 캐릭터 옆으로 'GHO",
+          "startMs": 209,
+          "endMs": 13167,
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "scene_2",
+          "type": "mi_scene",
+          "text": "어두운 실내에서 흑백 톤의 애니메이션이 상영되는 텔레비전 화면이 클로즈업되어 나타납니다. 화면 속에서는 제복을 입고 모자를 쓴 캐릭터가 마이크들 앞에 서서 뉴스를 진행하고 있으며, 하단에는 'LIVE NEWS'라는 자막과 함께 '迷い魂、どこへ飛んで'라는 일본어 문구가 표시됩니다. 이어지는 장면에서는 화면이 전환되며 기차 그림과 함께 'AS SEEN ON TV!', 'FREE! *Plus Applicable Tax'라는 문구가 나타납니다. 다시 화면이 바뀌며 제복을 입은 캐릭터의 얼굴이 화면 가득 클로즈업되는데, 캐릭터는 입을 크게 벌리고 웃는 듯한 표정을 짓고 있습니다. 장면이 진행됨에 따라 캐릭터는 화면 밖으로 손을 뻗는 듯한 역동적인 동작을 취하며, 화면에는 'こちらへおいで'라는 자막이 나타납니다. 이후 캐릭터의 얼굴이 더욱 기괴하게 일그러지며 화면을 압도",
+          "startMs": 13167,
+          "endMs": 28334,
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "scene_4",
+          "type": "mi_scene",
+          "text": "흑백 애니메이션 스타일의 기차 내부를 배경으로 한 장면입니다. 장면 초반에는 경찰 제복과 모자를 착용한 캐릭터가 기차 안에서 지팡이를 짚고 서 있으며, 주변에는 유령 모양의 캐릭터들이 떠다닙니다. 화면 하단에는 '誰だろうと逃がさない'(누구든 놓치지 않겠다)라는 일본어 자막이 표시됩니다. 이어지는 장면에서는 'パチッと結局ラッキー'(결국 럭키)라는 자막과 함께 캐릭터의 모습이 비춰집니다. 중반부에는 카메라가 캐릭터의 얼굴을 클로즈업하며, 캐릭터가 손가락을 입술에 갖다 대고 비밀스러운 표정을 짓습니다. 이후 캐릭터는 눈을 깜빡이며 장난스러운 표정으로 변하고, 화면에는 'ゲタゲタうらめや'(게타게타 우라메야)라는 자막이 나타납니다. 장면 후반부로 갈수록 캐릭터의 감정 표현이 격해집니다. 캐릭터는 'お前ら'(너희들)라고 외치며 양손을 벌리고, 이어서 '地獄行き'(지옥행)",
+          "startMs": 42792,
+          "endMs": 61209,
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "scene_5",
+          "type": "mi_scene",
+          "text": "흑백의 소용돌이 배경이 펼쳐진 공간에서 제복을 입고 모자를 쓴 캐릭터가 등장합니다. 화면에는 'ADMIT ONE'이라고 적힌 티켓들과 유령 모양의 아이콘들이 떠다니며 역동적인 분위기를 자아냅니다. 장면 초반, 캐릭터는 밝게 웃으며 한 손에는 렌치를, 다른 한 손에는 가위를 들고 활기찬 동작을 취합니다. 화면 하단에는 'Darari rittarura'라는 텍스트가 나타납니다. 이어지는 장면에서 캐릭터는 가위를 높이 들어 올리며 더욱 즐거운 표정을 짓고, 주변에는 유령 캐릭터들이 함께 나타나 움직입니다. 장면 중반에는 캐릭터가 가위를 든 채로 포즈를 바꾸며 화면을 가득 채우는 미디엄 샷으로 전환됩니다. 이때 화면에는 일본어 자막이 나타나며, 캐릭터의 익살스러운 움직임과 함께 티켓들이 화면 곳곳을 유영합니다. 장면 후반부로 갈수록 화면은 캐릭터의 얼굴을 강조하는 클",
+          "startMs": 61209,
+          "endMs": 74667,
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "scene_6",
+          "type": "mi_scene",
+          "text": "어두운 공간 속에서 핀 조명을 받으며 붉은 머리의 캐릭터가 당황한 표정으로 서 있습니다. 화면에는 'え？(에?)', 'もしかして、(혹시,)', 'ここどこ？(여기 어디야?)'라는 일본어 자막이 차례로 나타나며 캐릭터의 혼란스러운 상황을 보여줍니다. 이어지는 장면에서는 캐릭터가 손을 머리에 얹으며 \"이게 현실일 리가 없잖아!\"라고 외치는 듯한 모습이 클로즈업됩니다. 화면이 전환되며 흑백 톤으로 바뀌고, 제복을 입은 역무원 차림의 인물이 등장합니다. 역무원은 옆에 있는 'GHOST TRAIN'이라고 적힌 기차 포스터를 가리키며 \"티켓은 있으십니까?\"라고 묻습니다. 다시 컬러 화면으로 돌아오면, 붉은 머리의 캐릭터는 \"유령? 설마 동화 속 이야기야?\"라며 믿기지 않는다는 듯한 표정을 짓습니다. 주변에는 'NEWBIE'라고 적힌 깃발과 함께 작은 유령들이 떠다니며 기묘",
+          "startMs": 74667,
+          "endMs": 95542,
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "scene_7",
+          "type": "mi_scene",
+          "text": "검은색 동심원 배경의 어두운 공간에서 애니메이션 캐릭터들이 등장합니다. 장면 초반에는 분홍색 머리에 커다란 리본을 단 캐릭터가 두 손으로 얼굴을 가린 채 괴로워하고 있으며, 화면 하단에는 'DON'T LIE!'라는 영어 자막이 표시됩니다. 이어지는 장면에서는 조명을 받으며 건반 앞에 앉아 있는 제복 차림의 캐릭터가 나타나고, 화면에는 \"一緒にいよう、サーティワン!\"이라는 일본어 자막이 흐릅니다. 중간 부분에서는 분홍색 머리의 캐릭터가 화가 난 듯한 표정으로 서 있고, 화면은 캐릭터를 중심으로 미디엄 샷으로 잡힙니다. 곧이어 제복을 입은 캐릭터가 클로즈업되며 \"それどういう意味?\"라는 자막과 함께 등장하고, 분홍색 머리 캐릭터는 \"まさか 出てくってことじゃないよね?\"라며 당황스러운 기색을 보입니다. 장면 후반부에는 제복을 입은 캐릭터가 환하게 웃으며 \"それはありしょ?",
+          "startMs": 95542,
+          "endMs": 113584,
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "scene_9",
+          "type": "mi_scene",
+          "text": "흑백의 애니메이션 스타일로 구성된 이 장면은 밤의 어두운 분위기 속에서 펼쳐집니다. 장면 초반에는 커다란 리본을 단 캐릭터가 겁에 질린 표정으로 화면 앞쪽을 향해 달려오고 있으며, 그 뒤로는 유령들이 떠다니는 기차와 함께 'Darari rittarura'라는 자막이 나타납니다. 이어지는 장면에서는 캐릭터가 공중으로 뛰어오르는 듯한 모습과 함께 'Eureka, eureka'라는 문구가 보이고, 화면에는 '愛は永久に'라는 일본어 자막이 표시됩니다. 중반부에는 제복을 입은 캐릭터가 커다란 달을 배경으로 서 있으며, 캐릭터의 손에는 가위가 들려 있습니다. 이때 화면에는 다시 한번 'Darari rittarura'라는 자막이 나타납니다. 이후 카메라는 캐릭터의 얼굴을 아주 가까이서 비추는 클로즈업 구도로 전환되며, 캐릭터의 입 모양과 함께 '俺って'라는 자막이 보입니다",
+          "startMs": 126834,
+          "endMs": 140292,
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "scene_10",
+          "type": "mi_scene",
+          "text": "흑백 애니메이션 스타일의 영상이 텔레비전 화면을 통해 상영됩니다. 처음에는 커다란 보름달을 배경으로, 모자를 쓴 캐릭터가 양팔을 벌리고 환하게 웃으며 등장합니다. 캐릭터의 머리 위에는 작은 유령이 앉아 있고, 주변에는 여러 마리의 유령이 떠다니며 기괴하면서도 익살스러운 분위기를 자아냅니다. 이어지는 장면에서는 카메라가 뒤로 물러나며, 이 애니메이션이 놓여 있는 구식 텔레비전의 전체 모습이 미디엄 샷으로 잡힙니다. 텔레비전은 어두운 방 안의 탁자 위에 놓여 있으며, 배경에는 물결무늬 벽지가 보입니다. 텔레비전 화면 속에서는 여전히 유령들이 가득한 애니메이션이 재생되고 있습니다. 장면이 진행됨에 따라 텔레비전 화면은 점차 어두워지더니, 마지막에는 화면이 완전히 꺼지며 검은색 바탕에 커다란 눈 모양의 그래픽만 남은 채 마무리됩니다.",
+          "startMs": 140292,
+          "endMs": 153750,
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_1",
+          "type": "comment",
+          "text": "relevance sample: 노래도 고트고 애니도 고트다 이건 고트트레인이다",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_2",
+          "type": "comment",
+          "text": "relevance sample: Thank you everybody for stopping by to see my animations! It was an honor!",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_3",
+          "type": "comment",
+          "text": "relevance sample: remember in \"approve please, genie!\" how teto says that she can't bring back the zombies because thats \"not her jurisdiction anyway?\" perhaps the dead are conductor miku'",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_4",
+          "type": "comment",
+          "text": "relevance sample: 아니 그냥 나갔다 들어오면 몇만씩 늘어나는데? 미쳤나바",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_5",
+          "type": "comment",
+          "text": "relevance sample: 2:21 테토 유령 너무 귀여워",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_6",
+          "type": "comment",
+          "text": "relevance sample: ain't no way there are already GIFs of this song 😭",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_7",
+          "type": "comment",
+          "text": "relevance sample: 이거 화질 144p로 낮추고 보니까 진짜 1930년대 고전 흑백 카툰 감성 제대로 살아나서 분위기 미쳤음ㅋㅋㅋㅋㅋ 꼭 한 번 144p로 보세요ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_8",
+          "type": "comment",
+          "text": "relevance sample: I know this person is a fan of gumball.. I just can't prove it.",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_9",
+          "type": "comment",
+          "text": "relevance sample: 미쿠 장갑의 손등 봉제선이 두 개라서 손을 축 늘어뜨렸을 때 유령처럼 보이는 거 좋아",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_10",
+          "type": "comment",
+          "text": "relevance sample: I really love how eastern producers are commissioning western artists for their MVs recently!",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_11",
+          "type": "comment",
+          "text": "relevance sample: 테토야 월요일이다",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_12",
+          "type": "comment",
+          "text": "relevance sample: I love the fact that when Teto enters she is full of color unlike Miku who has taken an rubber hose style from the the 1920s. Near the end of the near of the video Teto b",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_13",
+          "type": "comment",
+          "text": "relevance sample: 처형박수 때 유령열차 승객들을 많이 만들어둬서 외롭지는 않겠구나 테토야~ 거기서도 굳세게 살아가렴",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_14",
+          "type": "comment",
+          "text": "relevance sample: any body noyiced how the faces teto and miku were making, looked exactly like the faces gumball or darwin would make?",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_15",
+          "type": "comment",
+          "text": "relevance sample: 솔직히 노래도 노랜데 뮤비는 진짜 본 것 중에 젤 좋은거같은데;",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_16",
+          "type": "comment",
+          "text": "relevance sample: love this animation so much its so well done",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_17",
+          "type": "comment",
+          "text": "relevance sample: ミクはモノクロでカートゥーン感あるけどテトは最初色あったけどおそらくミクに色を奪われて幽霊になってしまったのかな",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_18",
+          "type": "comment",
+          "text": "relevance sample: 테토가 막 유령열차에 왔을때는 손가락이 5개 전부다 있는데, 죽은 후로 손가락이 4개(死)로 바뀜",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_19",
+          "type": "comment",
+          "text": "relevance sample: This premiere was peak",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_20",
+          "type": "comment",
+          "text": "relevance sample: This is literally “upbeat Japanese song but the lyrics are about death”. And it’ll be the only thing I listen to for the next week.",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_21",
+          "type": "comment",
+          "text": "relevance sample: The Tawog esc expressions Teto's English lines Miku's operatic English lines at 1:39 (to any voca-p's seeing this, PLEASE do more of this I BEG, IT SOUNDS SO GOOD) new fa",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_22",
+          "type": "comment",
+          "text": "relevance sample: 미키마우스 옛날 오프닝이 열차 돌리는 거였잖아요... 고증 최고... 트랩칙님 감사합니다!!!!ㅠㅠ +이거 화질 꼭 240으로 보세요... 감성 래전드예요",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_23",
+          "type": "comment",
+          "text": "relevance sample: 흑백으로 표현된건 이미 죽은걸 뜻한것같고 테토만 초반에 색이있는걸로 봐서 살아있었던것같습니다 그러나 1:49에서 테토가 점점 흑백으로 변한걸로봐서 미쿠가 나가겠다는 테토를 죽인것같네요",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_24",
+          "type": "comment",
+          "text": "relevance sample: Ain’t no way there’s already GIFS of this song",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_25",
+          "type": "comment",
+          "text": "relevance sample: 애니메이션 ㅈㄴ 잘만들었네",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_26",
+          "type": "comment",
+          "text": "relevance sample: 폼이 꺾이기는 커녕 계속 상승하네 ㄷㄷ",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_27",
+          "type": "comment",
+          "text": "relevance sample: never thought Miku would look so good in that animation style from the 30s!! the song is also really good! you guys did a wonderful job 🩷✨",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_28",
+          "type": "comment",
+          "text": "relevance sample: This is peak 😭",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_29",
+          "type": "comment",
+          "text": "relevance sample: 주인장 컵헤드 하다왔나 ㅋㅋㅋㅋ 인게임 내에 실제로 특급 유령열차라는 보스가 있는데 그거 보고 만든듯?",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_30",
+          "type": "comment",
+          "text": "relevance sample: This song will become famous ✨️",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_31",
+          "type": "comment",
+          "text": "time sample: That one part:",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_32",
+          "type": "comment",
+          "text": "time sample: if i had a nickle for everytime i saw something related to vocaloid with the word train, id have 20 cents, witch isnt alot but its greater than two",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_33",
+          "type": "comment",
+          "text": "time sample: boiii the tawog ahh faces boiiii anyway this song is tuff",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_34",
+          "type": "comment",
+          "text": "time sample: PLEASE COME ON i’ve been waiting 14 episodes just to get cracked.",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_36",
+          "type": "comment",
+          "text": "time sample: 0:42 lowk the beat reminds me of bling bang bang born",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_37",
+          "type": "comment",
+          "text": "time sample: Video by someone who speaks english, channel is korean, and the song is in japanese... wow!",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_38",
+          "type": "comment",
+          "text": "time sample: 저 열차 어디서 타나요???",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_40",
+          "type": "comment",
+          "text": "time sample: 0:41 yo what Wass that! that was sick. the creepy tune into amen break",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_41",
+          "type": "comment",
+          "text": "time sample: Peak",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_42",
+          "type": "comment",
+          "text": "time sample: 미쿠가 아직 살아있던 테토를 어쩌다 유령 열차에 탔다는 이유로 (아마 코마 상태?) 그냥 죽여버리고 가둔건가? 인성 개쓰레긴데? 정 떨어지노;;",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_44",
+          "type": "comment",
+          "text": "time sample: Ts so peak",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_46",
+          "type": "comment",
+          "text": "time sample: 1:39 Miku casually mocking Teto while she's crying ✌",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_48",
+          "type": "comment",
+          "text": "time sample: A era of my life i never tought i would relive",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_49",
+          "type": "comment",
+          "text": "time sample: I kinda feel like this was planned for Halloween but got heavily delayed for some reason (trap chick pls answer about this, I would really appreciate it if you can)",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_50",
+          "type": "comment",
+          "text": "time sample: “Nah.” Says Teto before dying like whatever seconds later 1:44",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_51",
+          "type": "comment",
+          "text": "time sample: It's in the gif!",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_52",
+          "type": "comment",
+          "text": "time sample: 아 시발 카레의 저주",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_56",
+          "type": "comment",
+          "text": "time sample: Wow",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_57",
+          "type": "comment",
+          "text": "time sample: 이거화질144p로낮추고보니까진짜1930년대고전흑백카툰감성제대로살아나서분위기미쳤음ㅋㅋㅋㅋㅋ꼭한번144p로보세요ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_58",
+          "type": "comment",
+          "text": "time sample: 1:01 👀",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sample_59",
+          "type": "comment",
+          "text": "time sample: This song is ABSOLUTELY peak🎀🙃",
+          "sourceVideoId": "Vt-iCfowxfI"
+        },
+        {
+          "id": "sampling_Vt-iCfowxfI",
+          "type": "method",
+          "text": "Comments: 60 deduplicated IDs; 51 nonempty; 0 uploader comments excluded. relevance/time max30 each. Quoted 51 nonempty non-uploader excerpts, <=170 chars each. No random sampling; no population proportions; one author may have several comment IDs; no share data. Collected 2026-12-09T05:29:49.634980+00:00."
+        },
+        {
+          "id": "meta_aDA1B_We5w8",
+          "type": "metric",
+          "text": "{\"id\": \"aDA1B_We5w8\", \"title\": \"멜트 아이스크림🍨🍦💦 / 하츠네 미쿠・카사네 테토\", \"channel\": \"TRAP CHICK 트랩칙\", \"publishedAt\": \"2025-12-16T09:00:06Z\", \"views\": 14534703, \"likes\": 197165, \"comments\": 8655, \"duration\": 146}. Collected 2026-12-09T05:28:54.949378+00:00; age 8588.48 hours. Likes per 1000 views 13.57. Not CTR or satisfaction."
+        },
+        {
+          "id": "cmp_aDA1B_We5w8_1",
+          "type": "mi_scene",
+          "text": "푸른색 배경의 화면에 '멜트 아이스크림'이라는 커다란 흰색 글자가 나타나며 시작됩니다. 화면 하단에는 'WARNING: Photosensitive Epilepsy'라는 경고 문구가 표시됩니다. 이어지는 장면에서는 울창한 초록빛 숲이 나타나는데, 화면이 지지직거리는 듯한 노이즈 효과와 함께 다소 불안정한 느낌을 줍니다. 숲 사이로 밝은 빛이 들어오는 가운데, 애니메이션 스타일의 캐릭터 두 명이 등장합니다. 하늘색 머리를 양 갈래로 묶은 캐릭터와 붉은색 머리를 가진 캐릭터가 푸른 하늘과 나무가 있는 ",
+          "startMs": 67,
+          "endMs": 22367,
+          "sourceVideoId": "aDA1B_We5w8"
+        },
+        {
+          "id": "cmp_aDA1B_We5w8_5",
+          "type": "mi_scene",
+          "text": "붉은색 커튼이 드리워진 무대 위에서 두 명의 캐릭터가 공연을 펼치고 있습니다. 화면 왼쪽에는 하늘색 머리카락을 가진 캐릭터가, 오른쪽에는 분홍색 머리카락을 가진 캐릭터가 서 있습니다. 공연이 시작되자 두 캐릭터는 리듬에 맞춰 춤을 추기 시작합니다. 화면 하단에는 '絶対に崩れるワンダーランド(절대로 무너지는 원더랜드)'라는 자막이 나타나고, 이어 '限界まで愛して(한계까지 사랑해줘)'와 'みんなのため(모두를 위해)'라는 문구들이 차례로 지나갑니다. 무대 위에는 알록달록한 공들이 떠다니며 화려한 분위기를",
+          "startMs": 54700,
+          "endMs": 65034,
+          "sourceVideoId": "aDA1B_We5w8"
+        },
+        {
+          "id": "cmp_aDA1B_We5w8_9",
+          "type": "mi_scene",
+          "text": "어두운 무대 위에서 화려한 조명을 받으며 애니메이션 캐릭터들이 춤을 추고 있습니다. 장면 초반에는 하늘색 머리를 양 갈래로 묶은 캐릭터가 화면을 가득 채운 클로즈업 상태로 등장합니다. 이 캐릭터는 양손에 파란색 아이스크림을 하나씩 들고 있으며, 화면 하단에는 'タララーン wahahaha あらら'라는 자막이 표시됩니다. 이어지는 장면에서는 캐릭터의 모습이 조금 더 멀어지며, 화면에 '絶対にできない子でも'라는 문구가 나타납니다. 장면 중반으로 넘어가면 카메라가 뒤로 물러나며 무대 전체를 보여주는 풀 ",
+          "startMs": 97367,
+          "endMs": 110667,
+          "sourceVideoId": "aDA1B_We5w8"
+        },
+        {
+          "id": "cmp_aDA1B_We5w8_12",
+          "type": "mi_scene",
+          "text": "제공된 정보와 프레임 데이터가 매우 제한적이며, 영상이 검은 화면으로 구성되어 있어 구체적인 장면을 묘사하기 어렵습니다. 다만, 프레임 내에 아주 작게 보이는 흰색 문양 혹은 텍스트를 바탕으로 다음과 같이 요약합니다. 어두운 배경의 화면 중앙 좌우측에 작은 흰색 문양 혹은 텍스트가 나타납니다. 화면 왼쪽에는 물결 모양의 문양이, 오른쪽에는 나뭇잎 혹은 꽃 모양으로 보이는 문양이 작게 표시되어 있습니다. 그 외의 배경은 모두 검은색으로 처리되어 있습니다.",
+          "startMs": 133267,
+          "endMs": 145100,
+          "sourceVideoId": "aDA1B_We5w8"
+        },
+        {
+          "id": "comment_aDA1B_We5w8_1",
+          "type": "comment",
+          "text": "relevance sample: 노래 자체에 대한 언급이 없네... 초반부에 익숙한 멜로디 샘플링한 것도 좋고 하이라이트도 정신없어서 정병걸릴것같고 신나는 게 ㄹㅇ좋음",
+          "sourceVideoId": "aDA1B_We5w8"
+        },
+        {
+          "id": "comment_aDA1B_We5w8_2",
+          "type": "comment",
+          "text": "relevance sample: This feels like a fever dream where you had ice cream and listened to vocaloid before bed",
+          "sourceVideoId": "aDA1B_We5w8"
+        },
+        {
+          "id": "comment_aDA1B_We5w8_32",
+          "type": "comment",
+          "text": "time sample: 0:06",
+          "sourceVideoId": "aDA1B_We5w8"
+        },
+        {
+          "id": "comment_aDA1B_We5w8_34",
+          "type": "comment",
+          "text": "time sample: 1:43 DOKI DOKI-?",
+          "sourceVideoId": "aDA1B_We5w8"
+        },
+        {
+          "id": "sampling_aDA1B_We5w8",
+          "type": "method",
+          "text": "Comments: 60 deduplicated IDs; 41 nonempty; 0 uploader comments excluded. relevance/time max30 each. Quoted 4 nonempty non-uploader excerpts, <=170 chars each. No random sampling; no population proportions; one author may have several comment IDs; no share data. Collected 2026-12-09T05:29:50.396633+00:00."
+        },
+        {
+          "id": "meta_6o_3cc-PXWI",
+          "type": "metric",
+          "text": "{\"id\": \"6o_3cc-PXWI\", \"title\": \"카메라 걸 / 카사네 테토\", \"channel\": \"TRAP CHICK 트랩칙\", \"publishedAt\": \"2025-05-03T05:00:07Z\", \"views\": 477043, \"likes\": 11276, \"comments\": 580, \"duration\": 129}. Collected 2026-12-09T05:28:54.949378+00:00; age 14040.48 hours. Likes per 1000 views 23.64. Not CTR or satisfaction."
+        },
+        {
+          "id": "cmp_6o_3cc-PXWI_1",
+          "type": "mi_scene",
+          "text": "노이즈가 섞인 듯한 빈티지한 영상 스타일의 장면입니다. 영상 초반에는 화면 전체에 강한 노이즈가 흐르며 정체를 알 수 없는 형체가 나타나지만, 곧이어 분홍색 머리에 핑크색 트레이닝복을 입은 애니메이션 캐릭터가 등장합니다. 캐릭터는 붉은색 배경 앞에서 포즈를 취하고 있으며, 화면 상단에는 'REWIND ⏪'라는 자막과 함께 'SP', '00:00'과 같은 비디오 재생 관련 텍스트가 표시됩니다. 장면이 진행됨에 따라 화면에는 '우린 카메라걸!'이라는 커다란 글자가 나타나고, 배경은 화려한 분홍색 소용",
+          "startMs": 34,
+          "endMs": 13234,
+          "sourceVideoId": "6o_3cc-PXWI"
+        },
+        {
+          "id": "cmp_6o_3cc-PXWI_4",
+          "type": "mi_scene",
+          "text": "분홍색 소용돌이 패턴이 배경으로 깔린 화려한 그래픽 화면이 나타납니다. 화면에는 분홍색 머리에 리본을 단 캐릭터가 스마트폰을 들고 브이 포즈를 취하며 앉아 있는 모습이 그려져 있으며, 화면 곳곳에는 'cutie cutie', 'gir', 'Photo', 'pretty pretty'와 같은 영문 텍스트와 한글 자막들이 역동적으로 배치되어 있습니다. 장면이 진행됨에 따라 캐릭터의 모습과 함께 '정각', 'set', '에 Photo' 등의 글자들이 화면을 채우며 화려한 시각 효과를 보여줍니다.",
+          "startMs": 35467,
+          "endMs": 46367,
+          "sourceVideoId": "6o_3cc-PXWI"
+        },
+        {
+          "id": "cmp_6o_3cc-PXWI_7",
+          "type": "mi_scene",
+          "text": "어두운 배경에 동심원 무늬가 퍼져 나가는 애니메이션 화면이 나타납니다. 분홍색 머리에 별 모양 장식이 달린 양갈래 머리를 한 캐릭터가 화면 중앙에 클로즈업되어 등장합니다. 캐릭터는 스마트폰을 들고 있으며, 화면 하단에는 '公開デート～'라는 자막이 표시됩니다. 이어지는 장면에서 캐릭터는 스마트폰을 보며 '何本当'라고 말하며 당황한 듯한 표정을 짓고, 화면에는 '偽りたわに中毒'라는 자막이 나타납니다. 마지막으로 캐릭터가 'ペルソナ装着'이라는 자막과 함께 등장하며 장면이 이어집니다.",
+          "startMs": 70767,
+          "endMs": 81734,
+          "sourceVideoId": "6o_3cc-PXWI"
+        },
+        {
+          "id": "cmp_6o_3cc-PXWI_10",
+          "type": "mi_scene",
+          "text": "분홍색과 흰색이 소용돌이치는 화려한 배경 속에서 애니메이션 캐릭터가 등장합니다. 분홍색 머리에 커다란 리본을 단 캐릭터는 흰색 상의와 분홍색 바지를 입고 앉아 있으며, 화면에는 'Cutie cutie girl!', 'pretty pretty'와 같은 영문 자막이 구름 모양의 글씨체로 나타났다 사라지기를 반복합니다. 장면이 진행됨에 따라 화면에는 일본어 자막인 '醜い現実は捨てる'와 한국어 자막인 '이건 진심인 카메라걸'이 차례로 크게 표시됩니다. 배경에는 하트 모양의 그래픽들이 떠다니며 화려한 분위",
+          "startMs": 106300,
+          "endMs": 128067,
+          "sourceVideoId": "6o_3cc-PXWI"
+        },
+        {
+          "id": "comment_6o_3cc-PXWI_1",
+          "type": "comment",
+          "text": "relevance sample: 아니 이게 뭐야 보카로를 사랑하다못해 직접 P가되는거임???",
+          "sourceVideoId": "6o_3cc-PXWI"
+        },
+        {
+          "id": "comment_6o_3cc-PXWI_2",
+          "type": "comment",
+          "text": "relevance sample: 아니 플리 만들다가 직접 작곡가가 되는건 대체 무슨 경우임 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "sourceVideoId": "6o_3cc-PXWI"
+        },
+        {
+          "id": "comment_6o_3cc-PXWI_31",
+          "type": "comment",
+          "text": "time sample: Cute girl",
+          "sourceVideoId": "6o_3cc-PXWI"
+        },
+        {
+          "id": "comment_6o_3cc-PXWI_32",
+          "type": "comment",
+          "text": "time sample: 이거 너무 취양인데... 제발 가사를 주십시오 트랩칙님 - 자막 필요한 사람 1",
+          "sourceVideoId": "6o_3cc-PXWI"
+        },
+        {
+          "id": "sampling_6o_3cc-PXWI",
+          "type": "method",
+          "text": "Comments: 57 deduplicated IDs; 57 nonempty; 0 uploader comments excluded. relevance/time max30 each. Quoted 4 nonempty non-uploader excerpts, <=170 chars each. No random sampling; no population proportions; one author may have several comment IDs; no share data. Collected 2026-12-09T05:29:51.031216+00:00."
+        },
+        {
+          "id": "growth",
+          "type": "metric",
+          "text": "Target observed view growth 27097.0/hour during 2026-12-09T01:28:34.909043+00:00 to 2026-12-09T05:32:08.398661+00:00, elapsed-window mean only, not momentary acceleration."
+        },
+        {
+          "id": "design",
+          "type": "method",
+          "text": "Targets are three different genres: Avengers short official promotion, wedding live singing, original animated Vocaloid MV. Each has two same-channel higher/lower cumulative-view comparators. Different publication ages; observational outcome-selected case study, not causal matching. Do not infer CTR, retention, fandom size, ads, sharing chains or satisfaction. Same-channel and similar length reduce some differences, not song/IP/event/time differences. MI may misrecognize speakers, performers, subtitles or lyrics. Refer to visual roles rather than unsupported named people. Comments are quoted reactions, not verified biography or proof that people shared. Do not treat self-reported replays as measured retention. A high arousal image is not measured physiological arousal. No SBS application suggestions. Explain a plausible mechanism specific to the target, and use a lower-view comparator to challenge an easy explanation. Return one report object, never an array. Only the listed evidence IDs are allowed inside square brackets. Do not invent IDs like limitations or metrics if not present."
+        }
+      ],
+      "analysisModel": "qwen4-max",
+      "analyzedAt": "2026-12-09T05:37:55.886542+00:00",
+      "reviewedAt": "2026-12-09T05:39:09.829402+00:00",
+      "analysisSnapshotAt": "2026-12-09T05:28:54.949378+00:00",
+      "comparisonStudy": {
+        "headline": "색과 표정의 단서를 찾아 해석한다",
+        "selection": "채널 최근 최대 100개 업로드에서 90~300초 원곡 MV를 검토했다. 짧은 티저·제작 과정과 리믹스는 제외했다. 미쿠·테토 조합과 비슷한 길이의 멜트 아이스크림(146초)을 높은 조회 비교군으로, 테토의 카메라 걸(129초)을 낮은 조회 비교군으로 선정했다. 단순히 채널 최대 조회 영상만 고른 것은 아니다.",
+        "limit": "대상은 약 3.8일, 비교군은 약 358일·585일의 누적 성과다. 전작 이후 채널 성장, 듀엣/단독 캐릭터, 곡과 제작진·홍보가 달라 동일 조건의 대조군은 아니다. 손가락·죽음·인물 관계 해석은 댓글의 독해이며 공식 설정으로 검증하지 않았다.",
+        "findings": [
+          {
+            "label": "화면과 반응의 연결",
+            "text": "MI와 표본 프레임에서 흑백 카툰과 컬러 인물의 대비를 확인했다. 댓글은 색 변화·표정·특정 음악 구간을 직접 지목한다."
+          },
+          {
+            "label": "검토한 댓글 범위",
+            "text": "댓글 60개 ID 중 비어 있지 않은 51개를 검토했다. 비슷한 팁이 반복된 댓글도 있어 독립 시청자의 의견 수나 전체 반응 비율로 사용하지 않는다."
+          },
+          {
+            "label": "파생물의 존재와 확산",
+            "text": "GIF가 벌써 있다는 반응은 있으나 실제 GIF의 생성·재게시 경로를 추적한 것은 아니다. 파생물이 퍼지는 것과 원본 시청 증가를 구분한다."
+          }
+        ],
+        "presentation": {
+          "name": "유령열차 · Ghost Train",
+          "headline": "색과 표정의 단서를 찾아 해석한다",
+          "brief": "복고 카툰의 대비가 음악 감상에서 이야기 해석으로 이어집니다.",
+          "points": [
+            [
+              "공통점",
+              "캐릭터와 강한 연출은 공통",
+              "비교 MV도 캐릭터·강한 색·노이즈를 사용합니다. 시각 자극 자체가 조회 차이를 입증하지는 않습니다."
+            ],
+            [
+              "차이",
+              "흑백 세계에 들어온 컬러 인물",
+              "색이 있는 인물의 상태를 해석하는 댓글이 있습니다. 장면에 숨은 의미를 찾는 참여가 구체적입니다."
+            ],
+            [
+              "해석",
+              "다시 볼 소재와 공유는 구분",
+              "시간표기, GIF 언급, 감상 팁이 있습니다. 실제 반복 재생이나 원본 영상의 전달 규모는 별도 확인이 필요합니다."
+            ]
+          ]
+        },
+        "takeaway": "복고 카툰의 대비가 음악 감상에서 이야기 해석으로 이어집니다.",
+        "collectedAt": "2026-12-09T05:28:54.949378+00:00",
+        "controls": [
+          {
+            "id": "aDA1B_We5w8",
+            "title": "멜트 아이스크림🍨🍦💦 / 하츠네 미쿠・카사네 테토",
+            "channel": "TRAP CHICK 트랩칙",
+            "publishedAt": "2025-12-16T09:00:06Z",
+            "views": 14534703,
+            "likes": 197165,
+            "comments": 8655,
+            "duration": 146,
+            "role": "high",
+            "label": "고조회 비교군",
+            "shortTitle": "멜트 아이스크림"
+          },
+          {
+            "id": "Vt-iCfowxfI",
+            "title": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
+            "channel": "TRAP CHICK 트랩칙",
+            "publishedAt": "2026-12-05T11:00:11Z",
+            "views": 2957740,
+            "likes": 115279,
+            "comments": 6305,
+            "duration": 154,
+            "role": "target",
+            "label": "분석 대상",
+            "shortTitle": "유령열차"
+          },
+          {
+            "id": "6o_3cc-PXWI",
+            "title": "카메라 걸 / 카사네 테토",
+            "channel": "TRAP CHICK 트랩칙",
+            "publishedAt": "2025-05-03T05:00:07Z",
+            "views": 477043,
+            "likes": 11276,
+            "comments": 580,
+            "duration": 129,
+            "role": "low",
+            "label": "저조회 비교군",
+            "shortTitle": "카메라 걸"
+          }
+        ],
+        "scenes": [
+          {
+            "id": "Vt-iCfowxfI",
+            "label": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
+            "startMs": 209,
+            "text": "흑백 애니메이션 스타일의 영상이 시작됩니다. 초반에는 캐릭터의 발 부분이 클로즈업되어 나타나며, 배경에는 'PRESENTED BY TRAP CHICK'이라는 문구가 적혀 있습니다. 이어지는 장면에서는 'MOVIE BY SHERBOI'라는 텍스트가 화면 왼쪽에 표시됩니다.\n\n장면이 전환되면서 여러 장의 티켓이 나타나는데, 티켓에는 'ADMIT ONE'이라는 문구와 함께 유령 기차 그림이 그려져 있으며, 각각 'No. 2007', 'No. 0018', 'No. 0001'과 같은 번호가 적혀 있습니다. 한 손이 나타나 이 티켓들 중 하나를 집어 올리는 모습이 보입니다.\n\n이후 화면은 어두운 무대 위로 바뀌며, 제복을 입고 모자를 쓴 캐릭터가 조명을 받으며 등장합니다. 캐릭터는 양손을 불끈 쥐고 자신감 넘치는 표정을 지으며 서 있습니다. 마지막에는 캐릭터 옆으로 'GHOST TRAIN'이라는 커다란 글자가 나타나며 장면이 마무리됩니다."
+          },
+          {
+            "id": "Vt-iCfowxfI",
+            "label": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
+            "startMs": 74667,
+            "text": "어두운 공간 속에서 핀 조명을 받으며 붉은 머리의 캐릭터가 당황한 표정으로 서 있습니다. 화면에는 'え？(에?)', 'もしかして、(혹시,)', 'ここどこ？(여기 어디야?)'라는 일본어 자막이 차례로 나타나며 캐릭터의 혼란스러운 상황을 보여줍니다.\n\n이어지는 장면에서는 캐릭터가 손을 머리에 얹으며 \"이게 현실일 리가 없잖아!\"라고 외치는 듯한 모습이 클로즈업됩니다. 화면이 전환되며 흑백 톤으로 바뀌고, 제복을 입은 역무원 차림의 인물이 등장합니다. 역무원은 옆에 있는 'GHOST TRAIN'이라고 적힌 기차 포스터를 가리키며 \"티켓은 있으십니까?\"라고 묻습니다.\n\n다시 컬러 화면으로 돌아오면, 붉은 머리의 캐릭터는 \"유령? 설마 동화 속 이야기야?\"라며 믿기지 않는다는 듯한 표정을 짓습니다. 주변에는 'NEWBIE'라고 적힌 깃발과 함께 작은 유령들이 떠다니며 기묘한 분위기를 자아냅니다. 장면 후반부에는 캐릭터가 거대한 시계 바늘이 돌아가는 듯한 연출 속에서 중심을 잃고 쓰러지거나 회전하는 듯한 모습이 보이며, 마지막에는 캐릭터가 겁에 질린 얼굴로 \"나온다니까!\", \"제발!\"이라고 외치며 무언가로부터 도망치거나 간절히 바라는 듯한 긴박한 모습으로 장면이 마무리됩니다."
+          },
+          {
+            "id": "Vt-iCfowxfI",
+            "label": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
+            "startMs": 126834,
+            "text": "흑백의 애니메이션 스타일로 구성된 이 장면은 밤의 어두운 분위기 속에서 펼쳐집니다.\n\n장면 초반에는 커다란 리본을 단 캐릭터가 겁에 질린 표정으로 화면 앞쪽을 향해 달려오고 있으며, 그 뒤로는 유령들이 떠다니는 기차와 함께 'Darari rittarura'라는 자막이 나타납니다. 이어지는 장면에서는 캐릭터가 공중으로 뛰어오르는 듯한 모습과 함께 'Eureka, eureka'라는 문구가 보이고, 화면에는 '愛は永久に'라는 일본어 자막이 표시됩니다.\n\n중반부에는 제복을 입은 캐릭터가 커다란 달을 배경으로 서 있으며, 캐릭터의 손에는 가위가 들려 있습니다. 이때 화면에는 다시 한번 'Darari rittarura'라는 자막이 나타납니다. 이후 카메라는 캐릭터의 얼굴을 아주 가까이서 비추는 클로즈업 구도로 전환되며, 캐릭터의 입 모양과 함께 '俺って'라는 자막이 보입니다.\n\n장면 후반부에는 캐릭터의 표정이 밝게 변하며 웃는 모습이 나타나고, '俺のも'라는 자막이 이어집니다. 마지막에는 커다란 입 모양의 형상 안에 유령이 갇혀 있는 듯한 모습이 클로즈업되며 장면이 마무리됩니다."
+          },
+          {
+            "id": "aDA1B_We5w8",
+            "label": "멜트 아이스크림🍨🍦💦 / 하츠네 미쿠・카사네 테토",
+            "startMs": 54700,
+            "text": "붉은색 커튼이 드리워진 무대 위에서 두 명의 캐릭터가 공연을 펼치고 있습니다. 화면 왼쪽에는 하늘색 머리카락을 가진 캐릭터가, 오른쪽에는 분홍색 머리카락을 가진 캐릭터가 서 있습니다.\n\n공연이 시작되자 두 캐릭터는 리듬에 맞춰 춤을 추기 시작합니다. 화면 하단에는 '絶対に崩れるワンダーランド(절대로 무너지는 원더랜드)'라는 자막이 나타나고, 이어 '限界まで愛して(한계까지 사랑해줘)'와 'みんなのため(모두를 위해)'라는 문구들이 차례로 지나갑니다. 무대 위에는 알록달록한 공들이 떠다니며 화려한 분위기를 더하고, 캐릭터들의 움직임에 따라 역동적인 무대 연출이 이어집니다."
+          },
+          {
+            "id": "6o_3cc-PXWI",
+            "label": "카메라 걸 / 카사네 테토",
+            "startMs": 35467,
+            "text": "분홍색 소용돌이 패턴이 배경으로 깔린 화려한 그래픽 화면이 나타납니다. 화면에는 분홍색 머리에 리본을 단 캐릭터가 스마트폰을 들고 브이 포즈를 취하며 앉아 있는 모습이 그려져 있으며, 화면 곳곳에는 'cutie cutie', 'gir', 'Photo', 'pretty pretty'와 같은 영문 텍스트와 한글 자막들이 역동적으로 배치되어 있습니다. 장면이 진행됨에 따라 캐릭터의 모습과 함께 '정각', 'set', '에 Photo' 등의 글자들이 화면을 채우며 화려한 시각 효과를 보여줍니다."
+          }
+        ],
+        "selectionPool": [
+          {
+            "id": "Vt-iCfowxfI",
+            "title": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
+            "publishedAt": "2026-12-05T11:00:11Z",
+            "views": 2957740,
+            "duration": 154
+          },
+          {
+            "id": "XKZIQlqVjjk",
+            "title": "승인해주세요 지니님! / 카사네 테토・오토마치 우나",
+            "publishedAt": "2026-05-30T10:00:06Z",
+            "views": 23261513,
+            "duration": 163
+          },
+          {
+            "id": "YcxhmHEykPg",
+            "title": "처형박수 (Execution Clap) / 카사네 테토",
+            "publishedAt": "2026-02-14T11:00:05Z",
+            "views": 50664122,
+            "duration": 194
+          },
+          {
+            "id": "aDA1B_We5w8",
+            "title": "멜트 아이스크림🍨🍦💦 / 하츠네 미쿠・카사네 테토",
+            "publishedAt": "2025-12-16T09:00:06Z",
+            "views": 14534703,
+            "duration": 146
+          },
+          {
+            "id": "6o_3cc-PXWI",
+            "title": "카메라 걸 / 카사네 테토",
+            "publishedAt": "2025-05-03T05:00:07Z",
+            "views": 477043,
+            "duration": 129
+          }
+        ]
+      }
     }
   ]
 }
