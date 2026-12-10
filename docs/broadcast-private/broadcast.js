@@ -44,9 +44,6 @@ function draw(t) {
   el('selected-time').textContent = data.times[minute];
   el('selected-young').textContent = data.ratings.SBS.age2049[minute].toFixed(2) + '%';
   el('selected-house').textContent = data.ratings.SBS.household[minute].toFixed(2) + '%';
-  el('readout-time').textContent = data.times[minute];
-  el('readout-young').textContent = el('selected-young').textContent;
-  el('readout-house').textContent = el('selected-house').textContent;
   nodes.forEach((node, j) => {
     const channel = data.channels[j];
     node.rate.textContent = data.ratings[channel][key][minute].toFixed(2) + '%';
@@ -309,8 +306,8 @@ function renderMinute(minute) {
 function renderMeaning() {
   el('meaning-cards').replaceChildren();el('correlation-rows').replaceChildren();
   const cases=[
-    {channel:'KBS2',feature:'광고',metric:'가구',title:'경쟁사의 광고 전환',explain:'KBS2 광고 단서가 많은 분에 SBS 가구 시청률도 오르는 경향이 보였습니다.'},
-    {channel:'SBS',feature:'현장·CCTV',metric:'2049',title:'현장 영상과 젊은 시청층',explain:'현장·CCTV 단서의 양과 같은 분 2049 변화 사이의 관계는 약했습니다.'}
+    {channel:'KBS2',feature:'광고',metric:'가구',title:'경쟁사의 광고 전환',explain:'KBS2 광고 단서가 많았던 순간에 SBS 가구 시청률도 함께 오르는 경향이 보였습니다.'},
+    {channel:'SBS',feature:'현장·CCTV',metric:'2049',title:'현장 영상과 젊은 시청층',explain:'현장·CCTV 단서가 많았던 순간과 2049 시청률 변화 사이의 관계는 약했습니다.'}
   ];
   cases.forEach(item=>{
     const r=data.minuteCorrelations.find(r=>r.channel===item.channel&&r.feature===item.feature&&r.metric===item.metric);
