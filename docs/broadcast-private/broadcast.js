@@ -7,6 +7,7 @@ const colors = {SBS:'#183b33', MBC:'#0079b8', KBS1:'#9a52b4', KBS2:'#cc622c', tv
 let data, media, frame, chartGeometry;
 let origin = 0, active = false, token = 0, lastMinute = -1, shownMinute = -1;
 const visibleChannels = new Set();
+const mobileLayout = window.matchMedia('(max-width:700px)');
 
 function clock(seconds) {
   return new Date((71100 + Math.floor(seconds)) * 1000).toISOString().slice(11, 19);
@@ -173,7 +174,8 @@ function renderChart() {
   const columns=width<1000?2:4, calloutHeight=width<300?116:width<700?104:90, gap=4;
   const events=majorEvents(el('metric').value);
   const rows=Math.ceil(events.length/columns);
-  const bandHeight=rows*(calloutHeight+gap);
+  const bandHeight=mobileLayout.matches?0:rows*(calloutHeight+gap);
+  el('mobile-event-labels').replaceChildren();
   const top=bandHeight+14, height=top+(width<600?162:185)+32;
   const left=48,right=width-20,bottom=height-38;
   const key = el('metric').value, change = el('chart-mode').value === 'change';
@@ -228,8 +230,9 @@ function renderChart() {
     const description=eventLabel(event,key);
     const flag=svgNode('g',{'data-event-minute':event.minute});
     if(visibleChannels.has('SBS')){
-      const labelCenter=labelX+calloutWidth/2;
-      flag.append(svgNode('path',{d:'M'+labelCenter+' '+(labelY+calloutHeight)+' L'+labelCenter+' '+(top-15)+' L'+xx+' '+top+' L'+xx+' '+yy,fill:'none',stroke:color,'stroke-width':1,'stroke-dasharray':'2 4',opacity:'.45'}));
+      const labelCenter=mobileLayout.matches?xx:labelX+calloutWidth/2;
+      const leaderStart=mobileLayout.matches?top-10:labelY+calloutHeight;
+      flag.append(svgNode('path',{d:mobileLayout.matches?'M'+xx+' '+top+' V'+yy:'M'+labelCenter+' '+leaderStart+' L'+labelCenter+' '+(top-15)+' L'+xx+' '+top+' L'+xx+' '+yy,fill:'none',stroke:color,'stroke-width':1,'stroke-dasharray':'2 4',opacity:'.45'}));
       flag.append(svgNode('circle',{cx:xx,cy:yy,r:8,fill:color,stroke:'white','stroke-width':1.5}));
       flag.append(svgNode('text',{x:xx,y:yy+3,'text-anchor':'middle',fill:'white',stroke:'none','font-size':9,'font-weight':700},event.number));
     }
@@ -245,7 +248,9 @@ function renderChart() {
     button.append(meta,title,reason);
     button.onclick=e=>{e.stopPropagation();selectEvent(event.minute)};
     button.onkeydown=e=>e.stopPropagation();
-    foreign.append(button);flag.append(foreign);svg.append(flag);
+    if(mobileLayout.matches){el('mobile-event-labels').append(button)}
+    else{foreign.append(button);flag.append(foreign)}
+    svg.append(flag);
   });
 
 
@@ -319,14 +324,14 @@ function renderMeaning() {
 }
 function init(board, analysis) {
   data=board;shownMinute=-1;nodes.length=0;visibleChannels.clear();
-  el('grid').replaceChildren();el('overall').replaceChildren();el('legend').replaceChildren();el('minute-select').replaceChildren();
+  el('grid').replaceChildren();el('primary-video').replaceChildren();el('competitor-grid').replaceChildren();el('overall').replaceChildren();el('legend').replaceChildren();el('minute-select').replaceChildren();
   el('sound').replaceChildren(new Option('음소거',''));
   data.channels.forEach(channel=>{
     visibleChannels.add(channel);
     const box=make('article');box.className=channel==='SBS'?'sbs-channel':'';
     const name=make('strong',channel),rate=make('small');name.append(rate);
     const canvas=document.createElement('canvas');canvas.width=384;canvas.height=216;canvas.setAttribute('aria-label',channel+' 동시간대 영상');
-    box.append(name,canvas);el('grid').append(box);nodes.push({rate,ctx:canvas.getContext('2d')});el('sound').add(new Option(channel,channel));
+    box.append(name,canvas);el('grid').append(box);nodes.push({rate,ctx:canvas.getContext('2d'),box,channel});el('sound').add(new Option(channel,channel));
     const legend=make('button',channel);legend.dataset.channel=channel;legend.style.setProperty('--channel',colors[channel]);legend.setAttribute('aria-pressed','true');
     legend.onclick=()=>{
       if(visibleChannels.has(channel)){
@@ -356,8 +361,20 @@ function init(board, analysis) {
   };
   const overall=analysis.overall;
   el('overall').append(make('h3',overall.title),make('p',overall.observation),make('p',overall.interpretation),make('small','다음 회차 검증 · '+overall.test));
-  renderMeaning();el('workspace').hidden=false;origin=majorEvents(el('metric').value).filter(e=>e.value>0).sort((a,b)=>b.value-a.value)[0]?.minute*60||0;wall.currentTime=origin;draw(origin);paint();
+  renderMeaning();el('workspace').hidden=false;placeVideoCards();origin=majorEvents(el('metric').value).filter(e=>e.value>0).sort((a,b)=>b.value-a.value)[0]?.minute*60||0;wall.currentTime=origin;draw(origin);paint();
 }
+function placeVideoCards() {
+  if(!data)return;
+  nodes.forEach(node=>{
+    const container=mobileLayout.matches?(node.channel==='SBS'?el('primary-video'):el('competitor-grid')):el('grid');
+    container.append(node.box);
+  });
+  const controls=document.querySelector('.bar');
+  if(mobileLayout.matches)el('mobile-controls').append(controls,el('status'));
+  else document.querySelector('.playback').prepend(controls,el('status'));
+  renderChart();paint();
+}
+mobileLayout.addEventListener('change',placeVideoCards);
 new ResizeObserver(()=>renderChart()).observe(el('rating-chart'));
 const sessionChannels=['SBS','MBC','KBS1','KBS2','tvN','JTBC','TV조선'];
 function validateSession(manifest){
@@ -393,6 +410,7 @@ async function connectMedia(manifest){
  }
  stop();origin=0;media=manifest;wall.src=media.sync;wall.load();
  init(board,analysis);el('access').classList.add('connected');
+ if(mobileLayout.matches)requestAnimationFrame(()=>document.querySelector('.chart-panel').scrollIntoView({block:'start'}));
  el('access-status').textContent='연결 완료 · 2026.12.09 실제 분석 · 만료 '+new Date(manifest.expiresAt).toLocaleString('ko-KR');
  el('access-status').dataset.state='success';
 }

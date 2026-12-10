@@ -60,3 +60,27 @@
 
 @media(max-width:600px){.chart-panel{padding:8px 10px}.chart-panel .panel-head p{margin-bottom:3px;line-height:1.5}.chart-filters{margin-bottom:2px}.chart-legend{margin:0 0 2px;gap:3px}.chart-legend button{min-height:27px;padding-top:3px;padding-bottom:3px}.event-key{margin-bottom:3px}.event-summary{margin-top:5px;padding-top:6px}}
 .callout-title,.callout-reason{word-break:keep-all;overflow-wrap:break-word}
+#mobile-playback,#mobile-event-labels{display:none}
+@media(max-width:700px){
+ #mobile-playback{display:block;margin:4px 0 8px}
+ #primary-video article{border:2px solid var(--ink);border-radius:7px;padding:5px;background:#edf3e6}
+ #primary-video strong,#competitor-grid strong{display:flex;justify-content:space-between;align-items:center;gap:5px;font-size:14px;margin-bottom:4px}
+ #primary-video strong small,#competitor-grid strong small{font:13px Arial,sans-serif}
+ #primary-video canvas,#competitor-grid canvas{display:block;width:100%;aspect-ratio:16/9;background:#142b29;border-radius:4px}
+ #mobile-controls .bar{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:5px;margin:5px 0;padding:5px 0;border:0}
+ #mobile-controls .bar #play{padding:5px 9px;min-height:34px;font-size:12px}
+ #mobile-controls .bar output{font-size:18px;text-align:left}
+ #mobile-controls .bar #seek{grid-column:1/-1;grid-row:2;margin:3px 0}
+ #mobile-controls .bar label{grid-column:3;grid-row:1;justify-content:flex-end;font-size:0;min-width:0;gap:0}
+ #mobile-controls .bar label select{font-size:12px;min-height:32px;max-width:100%;padding:5px 7px}
+ .competitor-heading{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;margin:6px 0 4px}
+ .competitor-heading span{font-size:10px;font-weight:400;color:var(--muted)}
+ #competitor-grid{display:flex;gap:7px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:5px;overscroll-behavior-x:contain}
+ #competitor-grid article{flex:0 0 65%;min-width:0;scroll-snap-align:start;background:white;border:1px solid var(--line);padding:5px;border-radius:6px}
+ #competitor-grid strong{font-size:12px}#competitor-grid strong small{font-size:11px}
+ #mobile-event-labels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:6px 0}
+ #mobile-event-labels .event-callout{height:auto;min-height:84px;padding:5px 6px}
+ .playback{display:none}.chart-panel .panel-head>div>p{display:none}
+ .chart-panel h2{font-size:18px}.chart-filters{margin:3px 0}.chart-filters select{padding:6px 8px;min-height:34px}
+ .chart-panel .rating-chart{min-height:0}
+}
