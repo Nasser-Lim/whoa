@@ -84,3 +84,5 @@
  .chart-panel h2{font-size:18px}.chart-filters{margin:3px 0}.chart-filters select{padding:6px 8px;min-height:34px}
  .chart-panel .rating-chart{min-height:0}
 }
+
+.broadcast-page .selection-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:0;padding:7px 12px;background:#edf3e6;border:1px solid #dce5d3;border-radius:8px}.selection-summary>div{min-width:0;display:flex;flex-direction:column;gap:2px;padding-left:14px}.selection-summary>div:first-child{padding-left:0}.selection-summary>div+div{border-left:1px solid #c9d7bd}.selection-summary>div>span{font-size:12px;font-weight:500;line-height:1.4;color:#53664f;white-space:nowrap}.broadcast-page .selection-summary strong{display:block;font:700 24px/1.2 Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.4px;white-space:nowrap}@media(max-width:600px){.broadcast-page .selection-summary{padding:7px 9px}.selection-summary>div{padding-left:10px}.selection-summary>div>span{font-size:11px}.broadcast-page .selection-summary strong{font-size:22px}}

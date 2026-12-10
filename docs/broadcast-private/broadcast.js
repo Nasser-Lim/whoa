@@ -42,8 +42,8 @@ function draw(t) {
   el('tc').textContent = clock(t);
   el('seek').value = Math.floor(t);
   el('selected-time').textContent = data.times[minute];
-  el('selected-young').textContent = 'SBS 2049 ' + data.ratings.SBS.age2049[minute].toFixed(2) + '%';
-  el('selected-house').textContent = '가구 ' + data.ratings.SBS.household[minute].toFixed(2) + '%';
+  el('selected-young').textContent = data.ratings.SBS.age2049[minute].toFixed(2) + '%';
+  el('selected-house').textContent = data.ratings.SBS.household[minute].toFixed(2) + '%';
   nodes.forEach((node, j) => {
     const channel = data.channels[j];
     node.rate.textContent = data.ratings[channel][key][minute].toFixed(2) + '%';
