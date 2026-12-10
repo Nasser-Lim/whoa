@@ -122,17 +122,15 @@ function selectEvent(minute) {
   seek(minute*60);
   toggle();
 }
-function renderEventStrip() {
-  const key=el('metric').value,selected=Math.floor(origin/60);
-  el('event-strip').replaceChildren();
-  majorEvents(key).forEach(event=>{
-    const button=make('button');
-    button.className='event-jump '+direction(event.value);
-    button.setAttribute('aria-pressed',String(selected===event.minute));
-    button.append(make('span',(event.value>0?'▲':'▼')+event.number),make('strong',data.times[event.minute]),make('b',(event.value>0?'+':'')+event.value.toFixed(2)+'%p'));
-    button.onclick=()=>selectEvent(event.minute);
-    el('event-strip').append(button);
-  });
+function eventLabel(event, key) {
+  const part=data.minutes[event.minute];
+  const article=data.articles?.filter(a=>a.start<part.end&&a.end>part.start)
+    .sort((a,b)=>(Math.min(b.end,part.end)-Math.max(b.start,part.start))-(Math.min(a.end,part.end)-Math.max(a.start,part.start)))[0];
+  const note=data.eventExplanations?.[key]?.[event.minute];
+  return {
+    title:article?.title||part.channels.SBS.caption||'SBS 보도',
+    reason:note?.shortReason||note?.reason||'이 구간의 원인은 추가 확인이 필요합니다.'
+  };
 }
 function contextCard(channel, key, minute) {
   const box=make('article');
@@ -171,8 +169,13 @@ function renderEventSummary(minute) {
 function renderChart() {
   if (!data || el('workspace').hidden) return;
   const svg = el('rating-chart');
-  const width = Math.max(300, svg.clientWidth), height = width < 600 ? 260 : 290;
-  const left = 48, right = width - 20, top = 64, bottom = height - 38;
+  const width = Math.max(240, svg.clientWidth);
+  const columns=width<1000?2:4, calloutHeight=width<400?128:width<700?108:94, gap=6;
+  const events=majorEvents(el('metric').value);
+  const rows=Math.ceil(events.length/columns);
+  const bandHeight=rows*(calloutHeight+gap);
+  const top=bandHeight+24, height=top+(width<600?172:195)+38;
+  const left=48,right=width-20,bottom=height-38;
   const key = el('metric').value, change = el('chart-mode').value === 'change';
   const series = data.channels.filter(c => visibleChannels.has(c)).map(channel => ({
     channel, values: data.times.map((_, i) => change ? delta(channel, key, i) : data.ratings[channel][key][i])
@@ -194,7 +197,7 @@ function renderChart() {
     svg.append(svgNode('line', {x1:left, y1:yy, x2:right, y2:yy, class:'chart-grid'}));
     svg.append(svgNode('text', {x:left - 8, y:yy + 4, 'text-anchor':'end', class:'axis-label'}, value.toFixed(change ? 2 : 1)));
   }
-  svg.append(svgNode('text', {x:left, y:58, class:'axis-label'}, change ? '직전 분 대비 %p' : '시청률 %'));
+  svg.append(svgNode('text', {x:left, y:top-7, class:'axis-label'}, change ? '직전 분 대비 %p' : '시청률 %'));
   if (change) svg.append(svgNode('line', {x1:left, x2:right, y1:y(0), y2:y(0), class:'zero-line'}));
   const step = width < 600 ? 15 : 5;
   const ticks = data.times.map((time, i) => ({time, i})).filter(t => t.i === 0 || t.i === 63 || (Number(t.time.slice(3)) % step === 0 && x(63)-x(t.i)>48 && x(t.i)-x(0)>48));
@@ -215,18 +218,36 @@ function renderChart() {
     if (value !== null) svg.append(svgNode('circle', {cx:x(selected), cy:y(value), r:s.channel === 'SBS'?5:3.5, fill:colors[s.channel], stroke:'white', 'stroke-width':1.5}));
   });
   svg.append(svgNode('line', {x1:x(selected), x2:x(selected), y1:top, y2:bottom, class:'selection-line'}));
-  if(visibleChannels.has('SBS'))majorEvents(key).forEach(event=>{
+
+  events.forEach((event,index)=>{
     const value=change?event.value:data.ratings.SBS[key][event.minute];
-    const xx=x(event.minute),yy=y(value),flagY=event.value>0?8:31;
+    const xx=x(event.minute),yy=y(value);
     const color=event.value>0?'#ae4c2b':'#006d9c';
-    svg.append(svgNode('line',{x1:xx,x2:xx,y1:flagY+19,y2:yy,stroke:color,'stroke-width':1,'stroke-dasharray':'2 4',opacity:'.5'}));
-    svg.append(svgNode('circle',{cx:xx,cy:yy,r:5,fill:color,stroke:'white','stroke-width':1.5}));
-    const flag=svgNode('g',{'data-event-minute':event.minute,role:'button',tabindex:0,'aria-label':data.times[event.minute]+' SBS '+formatDelta(event.value)});
-    flag.append(svgNode('rect',{x:xx-14,y:flagY,width:28,height:19,rx:5,fill:color,stroke:'none'}),svgNode('text',{x:xx,y:flagY+13,'text-anchor':'middle',fill:'white',stroke:'none','font-size':10,'font-weight':700},(event.value>0?'▲':'▼')+event.number));
-    flag.onclick=e=>{e.stopPropagation();selectEvent(event.minute)};
-    flag.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();selectEvent(event.minute)}};
-    svg.append(flag);
+    const calloutWidth=(width-gap*(columns-1))/columns;
+    const labelX=(index%columns)*(calloutWidth+gap),labelY=Math.floor(index/columns)*(calloutHeight+gap);
+    const description=eventLabel(event,key);
+    const flag=svgNode('g',{'data-event-minute':event.minute});
+    if(visibleChannels.has('SBS')){
+      const labelCenter=labelX+calloutWidth/2;
+      flag.append(svgNode('path',{d:'M'+labelCenter+' '+(labelY+calloutHeight)+' L'+labelCenter+' '+(top-15)+' L'+xx+' '+top+' L'+xx+' '+yy,fill:'none',stroke:color,'stroke-width':1,'stroke-dasharray':'2 4',opacity:'.45'}));
+      flag.append(svgNode('circle',{cx:xx,cy:yy,r:8,fill:color,stroke:'white','stroke-width':1.5}));
+      flag.append(svgNode('text',{x:xx,y:yy+3,'text-anchor':'middle',fill:'white',stroke:'none','font-size':9,'font-weight':700},event.number));
+    }
+    const foreign=svgNode('foreignObject',{x:labelX,y:labelY,width:calloutWidth,height:calloutHeight});
+    const button=make('button');
+    button.className='event-callout '+direction(event.value);
+    button.dataset.minute=event.minute;
+    button.setAttribute('aria-pressed',String(selected===event.minute));
+    const meta=make('span');meta.className='callout-meta';
+    meta.append(make('b',(event.value>0?'▲':'▼')+event.number+' '+data.times[event.minute]),make('span',(event.value>0?'+':'')+event.value.toFixed(2)+'%p'));
+    const title=make('strong',description.title);title.className='callout-title';
+    const reason=make('span','해석 · '+description.reason);reason.className='callout-reason';
+    button.append(meta,title,reason);
+    button.onclick=e=>{e.stopPropagation();selectEvent(event.minute)};
+    button.onkeydown=e=>e.stopPropagation();
+    foreign.append(button);flag.append(foreign);svg.append(flag);
   });
+
 
 }
 
@@ -275,7 +296,6 @@ function renderMinute(minute) {
     row.append(name,ratingCell(channel,'age2049',minute),ratingCell(channel,'household',minute),description);
     el('minute-rows').append(row);
   });
-  renderEventStrip();
   renderEventSummary(minute);
 }
 function renderMeaning() {
