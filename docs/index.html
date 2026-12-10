@@ -25,11 +25,13 @@
   <title>Whoa — YouTube Trend Intelligence</title>
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css?v=20261209-mobile">
+  <link rel="stylesheet" href="./ratings.css">
   <script src="./app.js?v=20261209-summary" defer></script>
 </head>
 <body>
   <header class="header"><div class="brand-lockup"><a class="sbs-brand" href="https://www.sbs.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="SBS 홈페이지"><img src="./assets/sbs-logo.svg" alt="SBS" width="74" height="35"></a><span class="brand-divider" aria-hidden="true"></span><a class="logo" href="./">Whoa<span>!</span></a></div><span class="product">YOUTUBE TREND INTELLIGENCE</span><a class="repo" href="https://github.com/Nasser-Lim/whoa" target="_blank" rel="noopener noreferrer">GitHub ↗</a></header>
   <main>
+    <nav class="whoa-tabs" aria-label="분석 탭"><a href="./" aria-current="page">유튜브 트렌딩</a><a href="./ratings.html">방송 시청률</a></nav>
     <section class="hero"><div><p class="eyebrow">실시간 트렌딩 동영상 인기 요인 분석</p><div class="hero-title"><h1>왜 이 영상에 사람들이 열광했을까<span>?</span></h1><a class="method-info" href="./method.html#comparison" target="_blank" rel="noopener noreferrer" aria-label="비교 방법론 보기 (새 창)" title="비교 방법론 보기"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.1"/></svg></a></div></div>
     </section>
     <section class="stats" aria-label="수집 현황"><div><span>수집한 후보</span><strong id="total">—</strong></div><div class="secondary-stat"><span>증가 속도 측정</span><strong id="measured">—</strong></div><div><span>리서치 완료</span><strong id="analyzed">—</strong></div><div class="secondary-stat"><span>대상 지역</span><strong id="region">KR</strong></div></section>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>방송 시청률 | Whoa</title><link rel="stylesheet" href="./style.css?v=20261209-mobile"><link rel="stylesheet" href="./ratings.css"><script defer src="./ratings.js"></script></head>
+<body><header class="header"><div class="brand-lockup"><img width="74" src="./assets/sbs-logo.svg" alt="SBS"><span class="brand-divider"></span><a class="logo" href="./">Whoa<span>!</span></a></div></header>
+<main class="ratings"><nav class="whoa-tabs" aria-label="분석 탭"><a href="./">유튜브 트렌딩</a><a href="./ratings.html" aria-current="page">방송 시청률</a></nav>
+<h1>시청률이 움직인 순간</h1><p>곡선에서 한 분을 고르면, 그때 방송된 장면과 직전 분 대비 변화를 함께 볼 수 있습니다.</p>
+<section class="lab"><div class="lab-head"><h2>분당 시청률</h2><b id="source">가상 방송 · 예시 데이터</b></div>
+<label><input type="checkbox" id="blind"> 장면 먼저 보기 · 시청률 가리기</label>
+<div id="plotArea"><svg id="plot" viewBox="0 0 720 170" role="img" aria-label="분당 SBS 시청률 곡선"></svg><div class="axis"><span id="first"></span><span id="last"></span></div></div>
+<label for="minute">방송 시각 선택</label><input id="minute" type="range" min="0" value="0" step="1">
+<div class="lab-grid"><article><small>선택한 방송 시각</small><h2 id="clock"></h2><strong id="metric"></strong><p id="change"></p><button id="jump">가장 크게 움직인 분 보기</button></article><article><small id="sceneSource"></small><ul id="scenes"></ul><p id="hint"></p></article></div>
+<p id="guess" hidden>장면을 보고 상승·보합·하락 중 하나를 예상한 뒤, 위의 체크를 풀어 결과를 확인하세요.</p></section>
+<details class="lab"><summary>내 방송 자료로 분석하기</summary><p>같은 방송본의 자료를 선택하세요. 파일은 이 브라우저 안에서만 읽습니다. CSV의 한 행은 표시된 시각부터 60초간의 시청률(%)입니다.</p>
+<form id="importForm"><label>분당 CSV · 첫 줄 time,rating (예: 21:00,4.8)<input id="csv" type="file" accept=".csv" required></label>
+<label>NAVER MI 장면 요약 · scene_summary.json<input id="mi" type="file" accept=".json" required></label>
+<label>영상 첫 프레임의 방송 시각<input id="origin" type="time" step="1" required value="21:00:00"></label>
+<label>같은 방송 영상 (선택)<input id="media" type="file" accept="video/*"></label><button>자료 적용</button></form><p role="status" id="status"></p></details>
+<video id="player" controls playsinline hidden></video><p class="note">분당 시청률은 한 분의 집계값입니다. 같은 분에 여러 장면이나 광고가 겹칠 수 있습니다. 장면별 영향은 다른 회차의 비슷한 편성 구간에서도 반복되는지 살펴보세요.</p></main></body></html>
