@@ -170,11 +170,11 @@ function renderChart() {
   if (!data || el('workspace').hidden) return;
   const svg = el('rating-chart');
   const width = Math.max(240, svg.clientWidth);
-  const columns=width<1000?2:4, calloutHeight=width<400?128:width<700?108:94, gap=6;
+  const columns=width<1000?2:4, calloutHeight=width<300?116:width<700?104:90, gap=4;
   const events=majorEvents(el('metric').value);
   const rows=Math.ceil(events.length/columns);
   const bandHeight=rows*(calloutHeight+gap);
-  const top=bandHeight+24, height=top+(width<600?172:195)+38;
+  const top=bandHeight+14, height=top+(width<600?162:185)+32;
   const left=48,right=width-20,bottom=height-38;
   const key = el('metric').value, change = el('chart-mode').value === 'change';
   const series = data.channels.filter(c => visibleChannels.has(c)).map(channel => ({
@@ -241,7 +241,7 @@ function renderChart() {
     const meta=make('span');meta.className='callout-meta';
     meta.append(make('b',(event.value>0?'▲':'▼')+event.number+' '+data.times[event.minute]),make('span',(event.value>0?'+':'')+event.value.toFixed(2)+'%p'));
     const title=make('strong',description.title);title.className='callout-title';
-    const reason=make('span','해석 · '+description.reason);reason.className='callout-reason';
+    const reason=make('span',description.reason);reason.className='callout-reason';
     button.append(meta,title,reason);
     button.onclick=e=>{e.stopPropagation();selectEvent(event.minute)};
     button.onkeydown=e=>e.stopPropagation();
