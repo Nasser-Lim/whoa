@@ -108,11 +108,71 @@ function svgNode(tag, attrs, text) {
   if (text !== undefined) node.textContent = text;
   return node;
 }
+
+function majorEvents(key) {
+  const changes=data.times.slice(1).map((_,i)=>({minute:i+1,value:Math.round(delta('SBS',key,i+1)*100)/100}));
+  const rises=changes.filter(e=>e.value>0).sort((a,b)=>b.value-a.value||a.minute-b.minute).slice(0,2);
+  const falls=changes.filter(e=>e.value<0).sort((a,b)=>a.value-b.value||a.minute-b.minute).slice(0,2);
+  return [...rises,...falls].sort((a,b)=>a.minute-b.minute).map((e,i)=>({...e,number:i+1}));
+}
+function selectEvent(minute) {
+  visibleChannels.add('SBS');
+  const legend=el('legend').querySelector('[data-channel="SBS"]');
+  if(legend)legend.setAttribute('aria-pressed','true');
+  seek(minute*60);
+  toggle();
+}
+function renderEventStrip() {
+  const key=el('metric').value,selected=Math.floor(origin/60);
+  el('event-strip').replaceChildren();
+  majorEvents(key).forEach(event=>{
+    const button=make('button');
+    button.className='event-jump '+direction(event.value);
+    button.setAttribute('aria-pressed',String(selected===event.minute));
+    button.append(make('span',(event.value>0?'▲':'▼')+event.number),make('strong',data.times[event.minute]),make('b',(event.value>0?'+':'')+event.value.toFixed(2)+'%p'));
+    button.onclick=()=>selectEvent(event.minute);
+    el('event-strip').append(button);
+  });
+}
+function contextCard(channel, key, minute) {
+  const box=make('article');
+  box.className='event-context-card'+(channel==='SBS'?' context-sbs':'');
+  const diff=delta(channel,key,minute);
+  const heading=make('strong',channel),change=make('b',formatDelta(diff));
+  change.className=direction(diff);heading.append(change);box.append(heading);
+  const values=data.ratings[channel][key];
+  const pair=make('div');pair.className='event-pair';
+  pair.append(make('span',minute?values[minute-1].toFixed(2):'—'),make('i','→'),make('b',values[minute].toFixed(2)+'%'));
+  box.append(pair);
+  const graph=svgNode('svg',{viewBox:'0 0 240 14',preserveAspectRatio:'none','aria-hidden':'true',class:'event-bars'});
+  const maximum=Math.max(.01,...data.channels.flatMap(c=>[data.ratings[c][key][minute],minute?data.ratings[c][key][minute-1]:0]));
+  if(minute)graph.append(svgNode('rect',{x:0,y:0,width:values[minute-1]/maximum*240,height:5,rx:2,fill:'#b7c5ba',stroke:'none'}));
+  graph.append(svgNode('rect',{x:0,y:9,width:values[minute]/maximum*240,height:5,rx:2,fill:colors[channel],stroke:'none'}));box.append(graph);
+  const previous=minute?data.minutes[minute-1].channels[channel].caption:'';
+  const current=data.minutes[minute].channels[channel].caption||'장면 요약 없음';
+  const caption=make('p',current);caption.className='event-scene';box.append(caption);
+  if(previous&&previous!==current){const prior=make('small','직전 · '+previous);box.append(prior)}
+  return box;
+}
+function renderEventSummary(minute) {
+  const key=el('metric').value,label=key==='age2049'?'2049':'가구';
+  const note=data.eventExplanations?.[key]?.[minute];
+  const box=el('event-summary');box.replaceChildren();
+  const title=make('h3',data.times[minute]+' · '+(note?.title||'SBS와 경쟁사는 무엇을 방송했나?'));
+  box.append(title);
+  const contexts=make('div');contexts.className='event-contexts';
+  const rivals=data.channels.filter(c=>c!=='SBS').sort((a,b)=>Math.abs(delta(b,key,minute)||0)-Math.abs(delta(a,key,minute)||0));
+  ['SBS',...rivals.slice(0,2)].forEach(c=>contexts.append(contextCard(c,key,minute)));
+  box.append(contexts);
+  const reason=make('div');reason.className='event-reason';
+  reason.append(make('b','가능한 이유'),make('p',note?.reason||'이 분의 SBS와 변동 폭이 큰 경쟁 2채널을 함께 표시했습니다. 장면과 수치가 겹친 사실만으로 변화 원인을 확정하기는 어렵습니다.'));
+  box.append(reason,make('small',label+' · 위 막대는 직전 분, 아래 막대는 해당 분 · 경쟁 채널은 증감 절댓값 순'));
+}
 function renderChart() {
   if (!data || el('workspace').hidden) return;
   const svg = el('rating-chart');
   const width = Math.max(300, svg.clientWidth), height = width < 600 ? 260 : 290;
-  const left = 48, right = width - 20, top = 25, bottom = height - 38;
+  const left = 48, right = width - 20, top = 64, bottom = height - 38;
   const key = el('metric').value, change = el('chart-mode').value === 'change';
   const series = data.channels.filter(c => visibleChannels.has(c)).map(channel => ({
     channel, values: data.times.map((_, i) => change ? delta(channel, key, i) : data.ratings[channel][key][i])
@@ -134,7 +194,7 @@ function renderChart() {
     svg.append(svgNode('line', {x1:left, y1:yy, x2:right, y2:yy, class:'chart-grid'}));
     svg.append(svgNode('text', {x:left - 8, y:yy + 4, 'text-anchor':'end', class:'axis-label'}, value.toFixed(change ? 2 : 1)));
   }
-  svg.append(svgNode('text', {x:left, y:14, class:'axis-label'}, change ? '직전 분 대비 %p' : '시청률 %'));
+  svg.append(svgNode('text', {x:left, y:58, class:'axis-label'}, change ? '직전 분 대비 %p' : '시청률 %'));
   if (change) svg.append(svgNode('line', {x1:left, x2:right, y1:y(0), y2:y(0), class:'zero-line'}));
   const step = width < 600 ? 15 : 5;
   const ticks = data.times.map((time, i) => ({time, i})).filter(t => t.i === 0 || t.i === 63 || (Number(t.time.slice(3)) % step === 0 && x(63)-x(t.i)>48 && x(t.i)-x(0)>48));
@@ -155,6 +215,19 @@ function renderChart() {
     if (value !== null) svg.append(svgNode('circle', {cx:x(selected), cy:y(value), r:s.channel === 'SBS'?5:3.5, fill:colors[s.channel], stroke:'white', 'stroke-width':1.5}));
   });
   svg.append(svgNode('line', {x1:x(selected), x2:x(selected), y1:top, y2:bottom, class:'selection-line'}));
+  if(visibleChannels.has('SBS'))majorEvents(key).forEach(event=>{
+    const value=change?event.value:data.ratings.SBS[key][event.minute];
+    const xx=x(event.minute),yy=y(value),flagY=event.value>0?8:31;
+    const color=event.value>0?'#ae4c2b':'#006d9c';
+    svg.append(svgNode('line',{x1:xx,x2:xx,y1:flagY+19,y2:yy,stroke:color,'stroke-width':1,'stroke-dasharray':'2 4',opacity:'.5'}));
+    svg.append(svgNode('circle',{cx:xx,cy:yy,r:5,fill:color,stroke:'white','stroke-width':1.5}));
+    const flag=svgNode('g',{'data-event-minute':event.minute,role:'button',tabindex:0,'aria-label':data.times[event.minute]+' SBS '+formatDelta(event.value)});
+    flag.append(svgNode('rect',{x:xx-14,y:flagY,width:28,height:19,rx:5,fill:color,stroke:'none'}),svgNode('text',{x:xx,y:flagY+13,'text-anchor':'middle',fill:'white',stroke:'none','font-size':10,'font-weight':700},(event.value>0?'▲':'▼')+event.number));
+    flag.onclick=e=>{e.stopPropagation();selectEvent(event.minute)};
+    flag.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();selectEvent(event.minute)}};
+    svg.append(flag);
+  });
+
 }
 
 function sceneCaption(scene) {
@@ -202,11 +275,8 @@ function renderMinute(minute) {
     row.append(name,ratingCell(channel,'age2049',minute),ratingCell(channel,'household',minute),description);
     el('minute-rows').append(row);
   });
-  const key=el('metric').value, label=key==='age2049'?'2049':'가구', own=delta('SBS',key,minute);
-  const rivals=data.channels.filter(c=>c!=='SBS').sort((a,b)=>Math.abs(delta(b,key,minute)||0)-Math.abs(delta(a,key,minute)||0));
-  const rival=rivals[0];
-  el('minute-reading').textContent=own===null?'첫 분입니다. 19:44 자료가 없어 직전 분 대비 변화는 계산하지 않았습니다.':
-    '이 분의 '+label+' · SBS '+formatDelta(own)+' / 변동 폭이 가장 큰 경쟁 채널 '+rival+' '+formatDelta(delta(rival,key,minute));
+  renderEventStrip();
+  renderEventSummary(minute);
 }
 function renderMeaning() {
   el('meaning-cards').replaceChildren();el('correlation-rows').replaceChildren();
@@ -237,7 +307,7 @@ function init(board, analysis) {
     const name=make('strong',channel),rate=make('small');name.append(rate);
     const canvas=document.createElement('canvas');canvas.width=384;canvas.height=216;canvas.setAttribute('aria-label',channel+' 동시간대 영상');
     box.append(name,canvas);el('grid').append(box);nodes.push({rate,ctx:canvas.getContext('2d')});el('sound').add(new Option(channel,channel));
-    const legend=make('button',channel);legend.style.setProperty('--channel',colors[channel]);legend.setAttribute('aria-pressed','true');
+    const legend=make('button',channel);legend.dataset.channel=channel;legend.style.setProperty('--channel',colors[channel]);legend.setAttribute('aria-pressed','true');
     legend.onclick=()=>{
       if(visibleChannels.has(channel)){
         if(visibleChannels.size===1)return;
@@ -266,7 +336,7 @@ function init(board, analysis) {
   };
   const overall=analysis.overall;
   el('overall').append(make('h3',overall.title),make('p',overall.observation),make('p',overall.interpretation),make('small','다음 회차 검증 · '+overall.test));
-  renderMeaning();el('workspace').hidden=false;draw(origin);paint();
+  renderMeaning();el('workspace').hidden=false;origin=majorEvents(el('metric').value).filter(e=>e.value>0).sort((a,b)=>b.value-a.value)[0]?.minute*60||0;wall.currentTime=origin;draw(origin);paint();
 }
 new ResizeObserver(()=>renderChart()).observe(el('rating-chart'));
 const sessionChannels=['SBS','MBC','KBS1','KBS2','tvN','JTBC','TV조선'];
@@ -287,7 +357,7 @@ function validateSession(manifest){
 }
 async function loadSessionData(address,label){
  let response;
- try{response=await fetch(address)}catch{
+ try{response=await fetch(address,{cache:'no-store'})}catch{
    throw Error(label+' 연결에 실패했습니다. 인터넷 연결과 사내 네트워크의 NAVER Object Storage 접속을 확인한 뒤 파일을 다시 선택하세요.');
  }
  if(response.status===403)throw Error(label+'의 임시 접근 권한이 거부됐습니다. 새 접속 파일을 발급받으세요.');
@@ -325,3 +395,4 @@ input.onchange=async()=>{
  }finally{input.disabled=false;input.value=''}
 };
 el('file-slot').append(input);
+
