@@ -1,5 +1,5 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WHOA · SBS 8뉴스 동시간대 분석</title>
-<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../ratings.css"><link rel="stylesheet" href="./broadcast.css"><body class="broadcast-page"><header class="header"><div class="brand-lockup"><a class="sbs-brand" href="https://www.sbs.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="SBS 홈페이지"><img src="../assets/sbs-logo.svg" alt="SBS" width="74" height="35"></a><span class="brand-divider" aria-hidden="true"></span><a class="logo" href="../">Whoa<span>!</span></a></div><span class="product">YOUTUBE TREND INTELLIGENCE</span><a class="repo" href="https://github.com/Nasser-Lim/whoa" target="_blank" rel="noopener noreferrer">GitHub ↗</a></header><main><nav class="whoa-tabs" aria-label="분석 탭"><a href="../">유튜브 트렌딩</a><a href="./" aria-current="page">방송 시청률</a></nav><section class="broadcast-heading"><h1>8뉴스 동시간대 시청률 분석</h1><small>2026.12.09 · 수도권 · WISE 분당 시청률 / NAVER MI 장면 분석 / Qwen 4 Max 해석</small></section><section id="access" class="access-panel"><div><p class="eyebrow">SBS 내부 분석</p><h2>실제 방송 분석 열기</h2><p>담당자에게 받은 <b>private-session.json</b> 파일을 선택하세요. 연결하면 12월 9일의 실제 시청률과 7채널 영상이 열립니다.</p></div><div id="file-slot"></div><p id="access-status" role="status">접속 파일이 필요합니다. 유효기간이 지나면 새 파일을 발급받으세요.</p></section><div id="workspace" hidden><section id="kpis" class="stats"><div><span>선택 시각</span><strong id="selected-time">—</strong></div><div><span>SBS 2049</span><strong id="selected-young">—</strong></div><div><span>SBS 가구</span><strong id="selected-house">—</strong></div><div><span>동시간대</span><strong>7채널</strong></div></section>
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../ratings.css"><link rel="stylesheet" href="./broadcast.css"><body class="broadcast-page"><header class="header"><div class="brand-lockup"><a class="sbs-brand" href="https://www.sbs.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="SBS 홈페이지"><img src="../assets/sbs-logo.svg" alt="SBS" width="74" height="35"></a><span class="brand-divider" aria-hidden="true"></span><a class="logo" href="../">Whoa<span>!</span></a></div><span class="product">YOUTUBE TREND INTELLIGENCE</span><a class="repo" href="https://github.com/Nasser-Lim/whoa" target="_blank" rel="noopener noreferrer">GitHub ↗</a></header><main><nav class="whoa-tabs" aria-label="분석 탭"><a href="../">유튜브 트렌딩</a><a href="./" aria-current="page">방송 시청률</a></nav><section class="broadcast-heading"><h1>8뉴스 동시간대 시청률 분석</h1><small>2026.12.09 · 수도권 · WISE 분당 시청률 / NAVER MI 장면 분석 / Qwen 4 Max 해석</small></section><section id="access" class="access-panel"><div><p class="eyebrow">SBS 내부 분석</p><h2>실제 방송 분석 열기</h2><p>영상과 분석 데이터의 임시 접속 주소가 담긴 <b>private-session.json</b>을 선택하세요. 아래 파일 선택 버튼으로 연결하면 실제 시청률과 7채널 영상이 열립니다.</p></div><div id="file-slot"></div><p id="access-status" role="status">필요한 파일 · private-session.json · 파일에 표시된 만료 시각까지 사용할 수 있습니다.</p></section><div id="workspace" hidden><section id="kpis" class="stats"><div><span>선택 시각</span><strong id="selected-time">—</strong></div><div><span>SBS 2049</span><strong id="selected-young">—</strong></div><div><span>SBS 가구</span><strong id="selected-house">—</strong></div><div><span>동시간대</span><strong>7채널</strong></div></section>
 <section class="overview"><h2>전체 회차 인사이트</h2><aside id="overall"></aside></section><section class="playback"><h2>동시간대 영상 비교</h2><p class="mobile-hint">옆으로 넘겨 경쟁 채널을 비교하세요. 모든 화면은 같은 시각으로 재생됩니다.</p><div class="bar"><button id="play">동시 재생</button><output id="tc">19:45:00</output><input id="seek" aria-label="공통 방송 시각" type="range" min="0" max="3839" value="0"><label>소리 <select id="sound"><option value="">음소거</option></select></label><select id="metric" aria-label="시청률 지표"><option value="age2049">2049 시청률</option><option value="household">가구 시청률</option></select></div><small id="status" role="status"></small><video hidden playsinline muted preload="metadata" id="wall" crossorigin="anonymous"></video><audio id="audio" crossorigin="anonymous" preload="none"></audio><div class="grid" id="grid"></div></section>
 <section class="chart-panel"><h2>SBS 분당 시청률</h2><p>그래프를 눌러 그 시각의 영상을 재생하세요.</p><svg class="plot" viewBox="0 0 640 80" preserveAspectRatio="none" aria-label="선택 지표 64분 추이"><polyline id="line" fill="none" stroke="#176788" stroke-width="3"/><path id="marker" stroke="#bd4b18" stroke-width="2"/></svg><small>19:45 — 20:48 · 주황선은 선택 시각</small></section>
 <section><h2>60초 단위 장면·시청률 분석</h2><p class="muted">각 구간은 방송 시각의 00초부터 59초까지입니다. 장면이 분 경계를 넘으면 겹친 초만큼 연결합니다. 그래프를 누르면 7채널이 함께 재생됩니다.</p><div class="minute-controls"><button id="prev-minute" aria-label="이전 분">← 이전</button><select id="minute-select" aria-label="분당 분석 시각"></select><button id="next-minute" aria-label="다음 분">다음 →</button></div><div class="parts" id="parts"></div></section><p class="muted">단일 회차의 집계 시청률입니다. 개인별 채널 이동은 확인할 수 없습니다. MBC와 tvN은 시작 약 1.4초와 4.5초 동안 영상이 비어 있습니다.</p></div></main></body>
@@ -43,8 +43,8 @@ async function toggle(){
 wall.onseeked=()=>{paint();syncAudio()};wall.onloadeddata=paint;wall.onended=stop;wall.onwaiting=()=>audio.pause();
 audio.onloadedmetadata=()=>{audio.currentTime=wall.currentTime;syncAudio()};function note(obj,box){box.append(make('h3',obj.title),make('p',obj.observation),make('p',obj.interpretation),make('small','다음 회차 검증 · '+obj.test))}
 let media=null;
-async function init(){
- data=await (await fetch(media.board)).json();nodes.length=0;el('grid').replaceChildren();el('parts').replaceChildren();el('overall').replaceChildren();el('minute-select').replaceChildren();document.querySelectorAll('.correlation-panel').forEach(n=>n.remove());el('sound').innerHTML='<option value=>음소거</option>';
+async function init(board,analysis){
+ data=board;nodes.length=0;el('grid').replaceChildren();el('parts').replaceChildren();el('overall').replaceChildren();el('minute-select').replaceChildren();document.querySelectorAll('.correlation-panel').forEach(n=>n.remove());el('sound').innerHTML='<option value=>음소거</option>';
  for(const c of data.channels){
  const box=make('article','');if(c==='SBS')box.className='sbs-channel';
  const head=make('strong',c),rate=make('small','');rate.className='metric';head.append(rate);
@@ -55,7 +55,7 @@ async function init(){
  el('sound').onchange=()=>{audio.pause();const c=el('sound').value;if(c){audio.src=media?.channels?.[c] || ''}else{audio.removeAttribute('src');audio.load()}};paint();
  el('play').onclick=toggle;el('seek').oninput=e=>seek(Number(e.target.value));
  el('metric').onchange=()=>{const vals=data.ratings.SBS[el('metric').value],max=Math.max(...vals);el('line').setAttribute('points',vals.map((v,i)=>[i*640/63,76-v*72/max].join(',')).join(' '));draw(origin)};el('metric').onchange();
- const q=await(await fetch(media.analysis)).json();note(q.overall,el('overall'));
+ note(analysis.overall,el('overall'));
 
 
  const area=make('details','');area.className='correlation-panel';area.append(make('summary','장면·시청률 상관관계 자세히 보기'),make('p','NAVER MI 설명에 해당 단어가 포함된 장면의 분당 겹침 비중을 사용했습니다. 설명 문장 기반 탐색 지표이며, 실제 화면 점유율과 차이가 있을 수 있습니다. 같은 분·다음 분의 SBS 시청률 변화량과 각각 63쌍을 비교했습니다.'));
@@ -108,12 +108,61 @@ function showMinute(i){
  el('minute-select').value=i;
  el('prev-minute').disabled=i===0;el('next-minute').disabled=i===63;
 }
-async function connectMedia(manifest){
- if(!manifest || !manifest.sync || !manifest.channels)throw Error('영상 주소 설정이 필요합니다.');
- for(const url of [manifest.sync,...Object.values(manifest.channels)]){if(new URL(url).protocol!=='https:')throw Error('HTTPS 영상 주소를 사용하세요.')}
- if(Date.parse(manifest.expiresAt)<=Date.now())throw Error('접속 파일이 만료되었습니다. 새 파일을 발급받으세요.');media=manifest;wall.src=media.sync;wall.load();await init();el('access-status').textContent='연결 완료 · 임시 접속 만료 · '+new Date(manifest.expiresAt).toLocaleString('ko-KR');
+
+const sessionChannels=['SBS','MBC','KBS1','KBS2','tvN','JTBC','TV조선'];
+function validateSession(manifest){
+ if(!manifest || typeof manifest!=='object' || Array.isArray(manifest) ||
+    !manifest.channels || !['sync','board','analysis','expiresAt'].every(k=>typeof manifest[k]==='string') ||
+    !sessionChannels.every(c=>typeof manifest.channels[c]==='string')){
+   throw Error('방송 분석용 접속 정보가 없는 파일입니다. 담당자에게 받은 private-session.json을 선택하세요.');
+ }
+ for(const address of [manifest.sync,manifest.board,manifest.analysis,...sessionChannels.map(c=>manifest.channels[c])]){
+   let url;
+   try{url=new URL(address)}catch{throw Error('접속 파일의 영상·데이터 주소가 올바르지 않습니다. 새 접속 파일을 발급받으세요.')}
+   if(url.protocol!=='https:' || url.username || url.password)throw Error('접속 파일에는 HTTPS 영상·데이터 주소가 필요합니다.');
+ }
+ const expiry=Date.parse(manifest.expiresAt);
+ if(!Number.isFinite(expiry))throw Error('접속 파일에 유효한 만료 시각이 없습니다. 새 파일을 발급받으세요.');
+ if(expiry<=Date.now())throw Error('이 접속 파일은 '+new Date(expiry).toLocaleString('ko-KR')+'에 만료됐습니다. 새 접속 파일을 발급받으세요.');
 }
-const input=document.createElement('input');input.type='file';input.accept='.json';input.setAttribute('aria-label','실제 분석 접속 파일 선택');input.onchange=async()=>{try{input.disabled=true;el('access-status').textContent='실제 분석 데이터를 연결하고 있습니다…';await connectMedia(JSON.parse(await input.files[0].text()))}catch(e){el('access-status').textContent=e.message}finally{input.disabled=false}};
+async function loadSessionData(address,label){
+ let response;
+ try{response=await fetch(address)}catch{
+   throw Error(label+' 연결에 실패했습니다. 인터넷 연결과 사내 네트워크의 NAVER Object Storage 접속을 확인한 뒤 파일을 다시 선택하세요.');
+ }
+ if(response.status===403)throw Error(label+'의 임시 접근 권한이 거부됐습니다. 새 접속 파일을 발급받으세요.');
+ if(!response.ok)throw Error(label+'를 불러오지 못했습니다. 잠시 후 접속 파일을 다시 선택하세요.');
+ try{return await response.json()}catch{throw Error(label+' 응답 형식이 올바르지 않습니다. 담당자에게 접속 파일을 확인해 주세요.')}
+}
+async function connectMedia(manifest){
+ validateSession(manifest);
+ const [board,analysis]=await Promise.all([loadSessionData(manifest.board,'시청률 데이터'),loadSessionData(manifest.analysis,'분석 결과')]);
+ if(!Array.isArray(board.times) || !Array.isArray(board.channels) ||
+    !Array.isArray(board.minutes) || !board.ratings || !analysis.overall){
+   throw Error('접속 파일에 연결된 방송 분석 데이터가 올바르지 않습니다. 새 파일을 발급받으세요.');
+ }
+ stop();origin=0;media=manifest;wall.src=media.sync;wall.load();
+ await init(board,analysis);
+ el('access-status').textContent='연결 완료 · 2026.12.09 실제 분석 · 만료 '+new Date(manifest.expiresAt).toLocaleString('ko-KR');
+ el('access-status').dataset.state='success';
+}
+const input=document.createElement('input');
+input.type='file';input.accept='.json,application/json';input.setAttribute('aria-label','방송 분석 접속 파일 private-session.json 선택');
+input.onchange=async()=>{
+ const file=input.files[0];
+ if(!file)return;
+ const status=el('access-status');
+ input.disabled=true;status.dataset.state='loading';status.textContent='「'+file.name+'」 확인 중…';
+ try{
+   let manifest;
+   try{manifest=JSON.parse((await file.text()).replace(/^\uFEFF/,''))}catch{
+     throw Error('JSON 파일을 읽을 수 없습니다. 담당자에게 받은 private-session.json 원본을 선택하세요.');
+   }
+   await connectMedia(manifest);
+ }catch(error){
+   status.dataset.state='error';
+   status.textContent='「'+file.name+'」 · '+error.message;
+ }finally{input.disabled=false;input.value=''}
+};
 el('file-slot').append(input);
-el('status').textContent='내부 담당자에게 받은 임시 접속 JSON 파일을 선택하세요. 파일 소지자는 유효기간 동안 접근할 수 있습니다.';
 </script></html>
