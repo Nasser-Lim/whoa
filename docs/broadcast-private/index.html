@@ -1,168 +1,26 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WHOA · SBS 8뉴스 동시간대 분석</title>
-<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../ratings.css"><link rel="stylesheet" href="./broadcast.css"><body class="broadcast-page"><header class="header"><div class="brand-lockup"><a class="sbs-brand" href="https://www.sbs.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="SBS 홈페이지"><img src="../assets/sbs-logo.svg" alt="SBS" width="74" height="35"></a><span class="brand-divider" aria-hidden="true"></span><a class="logo" href="../">Whoa<span>!</span></a></div><span class="product">YOUTUBE TREND INTELLIGENCE</span><a class="repo" href="https://github.com/Nasser-Lim/whoa" target="_blank" rel="noopener noreferrer">GitHub ↗</a></header><main><nav class="whoa-tabs" aria-label="분석 탭"><a href="../">유튜브 트렌딩</a><a href="./" aria-current="page">방송 시청률</a></nav><section class="broadcast-heading"><h1>8뉴스 동시간대 시청률 분석</h1><small>2026.12.09 · 수도권 · WISE 분당 시청률 / NAVER MI 장면 분석 / Qwen 4 Max 해석</small></section><section id="access" class="access-panel"><div><p class="eyebrow">SBS 내부 분석</p><h2>실제 방송 분석 열기</h2><p>영상과 분석 데이터의 임시 접속 주소가 담긴 <b>private-session.json</b>을 선택하세요. 아래 파일 선택 버튼으로 연결하면 실제 시청률과 7채널 영상이 열립니다.</p></div><div id="file-slot"></div><p id="access-status" role="status">필요한 파일 · private-session.json · 파일에 표시된 만료 시각까지 사용할 수 있습니다.</p></section><div id="workspace" hidden><section id="kpis" class="stats"><div><span>선택 시각</span><strong id="selected-time">—</strong></div><div><span>SBS 2049</span><strong id="selected-young">—</strong></div><div><span>SBS 가구</span><strong id="selected-house">—</strong></div><div><span>동시간대</span><strong>7채널</strong></div></section>
-<section class="overview"><h2>전체 회차 인사이트</h2><aside id="overall"></aside></section><section class="playback"><h2>동시간대 영상 비교</h2><p class="mobile-hint">옆으로 넘겨 경쟁 채널을 비교하세요. 모든 화면은 같은 시각으로 재생됩니다.</p><div class="bar"><button id="play">동시 재생</button><output id="tc">19:45:00</output><input id="seek" aria-label="공통 방송 시각" type="range" min="0" max="3839" value="0"><label>소리 <select id="sound"><option value="">음소거</option></select></label><select id="metric" aria-label="시청률 지표"><option value="age2049">2049 시청률</option><option value="household">가구 시청률</option></select></div><small id="status" role="status"></small><video hidden playsinline muted preload="metadata" id="wall" crossorigin="anonymous"></video><audio id="audio" crossorigin="anonymous" preload="none"></audio><div class="grid" id="grid"></div></section>
-<section class="chart-panel"><h2>SBS 분당 시청률</h2><p>그래프를 눌러 그 시각의 영상을 재생하세요.</p><svg class="plot" viewBox="0 0 640 80" preserveAspectRatio="none" aria-label="선택 지표 64분 추이"><polyline id="line" fill="none" stroke="#176788" stroke-width="3"/><path id="marker" stroke="#bd4b18" stroke-width="2"/></svg><small>19:45 — 20:48 · 주황선은 선택 시각</small></section>
-<section><h2>60초 단위 장면·시청률 분석</h2><p class="muted">각 구간은 방송 시각의 00초부터 59초까지입니다. 장면이 분 경계를 넘으면 겹친 초만큼 연결합니다. 그래프를 누르면 7채널이 함께 재생됩니다.</p><div class="minute-controls"><button id="prev-minute" aria-label="이전 분">← 이전</button><select id="minute-select" aria-label="분당 분석 시각"></select><button id="next-minute" aria-label="다음 분">다음 →</button></div><div class="parts" id="parts"></div></section><p class="muted">단일 회차의 집계 시청률입니다. 개인별 채널 이동은 확인할 수 없습니다. MBC와 tvN은 시작 약 1.4초와 4.5초 동안 영상이 비어 있습니다.</p></div></main></body>
-<script>
-const el=id=>document.getElementById(id), nodes=[], wall=el('wall'), audio=el('audio');
-let data, frame=0, active=false, origin=0, started=0, last=-1, token=0;
-const make=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
-function clock(t){return new Date((71100+Math.floor(t))*1000).toISOString().slice(11,19)}
-function paint(){
- if(wall.readyState<2)return;
- nodes.forEach((n,i)=>n.ctx.drawImage(wall,(i%4)*384,Math.floor(i/4)*216,384,216,0,0,384,216))
-}
-function stop(){token++;active=false;cancelAnimationFrame(frame);wall.pause();audio.pause();el('play').textContent='동시 재생'}function draw(t){
- const i=Math.min(63,Math.floor(t/60)), k=el('metric').value;
- el('selected-time').textContent=clock(t).slice(0,5);el('selected-young').textContent=data.ratings.SBS.age2049[i].toFixed(2)+'%';el('selected-house').textContent=data.ratings.SBS.household[i].toFixed(2)+'%';showMinute(i);el('tc').textContent=clock(t);el('seek').value=Math.floor(t);
- const x=i*640/63;el('marker').setAttribute('d','M'+x+' 0v80');
- for(const [j,c] of data.channels.entries()){
- const s=data.scenes[c].find(s=>s[0]<=t&&s[1]>t);
- nodes[j].scene.textContent=s?s[2].split('\n')[0]:'장면 경계 사이';
- const val=data.ratings[c][k][i],delta=i?val-data.ratings[c][k][i-1]:null;
- nodes[j].rate.textContent=val.toFixed(2)+'%'+(delta===null?'':' · '+(delta>=0?'+':'')+delta.toFixed(2)+'%p');
- }
-}
-function syncAudio(){
- if(!audio.hasAttribute('src'))return;
- if(audio.readyState && Math.abs(audio.currentTime-wall.currentTime)>.25)audio.currentTime=wall.currentTime;
- if(active && !wall.paused && wall.readyState>=3 && audio.paused)audio.play().catch(()=>{});
-}
-function seek(t){stop();origin=Math.min(3839,Math.max(0,t));wall.currentTime=origin;syncAudio();draw(origin);el('status').textContent=''}
-function tick(){
- if(!active)return;origin=wall.currentTime;paint();
- if(Math.floor(origin)!==last){last=Math.floor(origin);draw(origin);syncAudio()}
- frame=requestAnimationFrame(tick)
-}
-async function toggle(){
- if(active||el('play').textContent==='불러오는 중'){stop();return}
- const seq=++token;el('play').textContent='불러오는 중';
- try{await wall.play();if(seq!==token)return;active=true;last=-1;syncAudio();el('play').textContent='일시 정지';tick()}
- catch(e){if(seq===token){stop();el('status').textContent='재생을 시작하지 못했습니다. 연결을 확인하고 다시 눌러주세요.'}}
-}
-wall.onseeked=()=>{paint();syncAudio()};wall.onloadeddata=paint;wall.onended=stop;wall.onwaiting=()=>audio.pause();
-audio.onloadedmetadata=()=>{audio.currentTime=wall.currentTime;syncAudio()};function note(obj,box){box.append(make('h3',obj.title),make('p',obj.observation),make('p',obj.interpretation),make('small','다음 회차 검증 · '+obj.test))}
-let media=null;
-async function init(board,analysis){
- data=board;nodes.length=0;el('grid').replaceChildren();el('parts').replaceChildren();el('overall').replaceChildren();el('minute-select').replaceChildren();document.querySelectorAll('.correlation-panel').forEach(n=>n.remove());el('sound').innerHTML='<option value=>음소거</option>';
- for(const c of data.channels){
- const box=make('article','');if(c==='SBS')box.className='sbs-channel';
- const head=make('strong',c),rate=make('small','');rate.className='metric';head.append(rate);
- const v=document.createElement('canvas');v.width=384;v.height=216;v.setAttribute('aria-label',c+' 동시간대 화면');
- const details=make('details',''),scene=make('small','');details.append(make('summary','현재 장면'),scene);
- box.append(head,v,details);el('grid').append(box);nodes.push({scene,rate,ctx:v.getContext('2d')});el('sound').add(new Option(c,c))
- }
- el('sound').onchange=()=>{audio.pause();const c=el('sound').value;if(c){audio.src=media?.channels?.[c] || ''}else{audio.removeAttribute('src');audio.load()}};paint();
- el('play').onclick=toggle;el('seek').oninput=e=>seek(Number(e.target.value));
- el('metric').onchange=()=>{const vals=data.ratings.SBS[el('metric').value],max=Math.max(...vals);el('line').setAttribute('points',vals.map((v,i)=>[i*640/63,76-v*72/max].join(',')).join(' '));draw(origin)};el('metric').onchange();
- note(analysis.overall,el('overall'));
-
-
- const area=make('details','');area.className='correlation-panel';area.append(make('summary','장면·시청률 상관관계 자세히 보기'),make('p','NAVER MI 설명에 해당 단어가 포함된 장면의 분당 겹침 비중을 사용했습니다. 설명 문장 기반 탐색 지표이며, 실제 화면 점유율과 차이가 있을 수 있습니다. 같은 분·다음 분의 SBS 시청률 변화량과 각각 63쌍을 비교했습니다.'));
- const table=make('table','');table.style.width='100%';const head=make('tr','');for(const t of ['장면 단서','지표','같은 분 r','다음 분 r'])head.append(make('th',t));table.append(head);
- for(const r of data.minuteCorrelations){const tr=make('tr','');for(const v of [r.channel+' '+r.feature,r.metric,r.same===null?'계산 불가':r.same.toFixed(2),r.next===null?'계산 불가':r.next.toFixed(2)])tr.append(make('td',v));table.append(tr)}
- area.append(table,make('small','양수는 함께 증가, 음수는 반대 방향입니다. 단일 회차·시간 추세·동시 편성의 영향을 포함하며 인과 효과를 측정하지 않습니다.'));el('parts').after(area);
- for(const part of data.minutes){
- const box=make('article',''), btn=make('button',clock(part.start)+' 1분 재생 ▶');
- const before=Math.floor(part.start/60)-1, after=Math.ceil(part.end/60);
- const lo=Math.max(0,Math.floor(part.start/60)-2), hi=Math.min(63,Math.ceil(part.end/60)+2);
- btn.onclick=()=>{seek(part.start);toggle();el('play').scrollIntoView({block:'center'})};
- box.append(make('h3',part.title),make('small',clock(part.start)+' – '+clock(part.end)),btn);
- for(const [key,label,color] of [['age2049','2049','#176788'],['household','가구','#b46b16']]){
- const vals=data.ratings.SBS[key], pre=before>=0?vals[before]:null,post=after<=63?vals[after]:null;
- const during=vals.slice(Math.floor(part.start/60),Math.ceil(part.end/60));
- box.append(make('p',label+' · 직전 '+(pre===null?'없음':pre.toFixed(2)+'%')+' → 해당 분 '+(during.reduce((a,b)=>a+b,0)/during.length).toFixed(2)+'% → 직후 '+(post===null?'자료 없음':post.toFixed(2)+'%')));
- const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 300 100');svg.style.width='100%';svg.style.cursor='pointer';svg.setAttribute('aria-label',label+' 전후 시청률 그래프, 클릭하여 재생');svg.setAttribute('role','button');svg.setAttribute('tabindex','0');
- const ns=svg.namespaceURI,max=Math.max(...vals.slice(lo,hi+1)),min=Math.min(...vals.slice(lo,hi+1)),span=max-min||.1;
- const shade=document.createElementNS(ns,'rect');shade.setAttribute('x',String((part.start/60-lo)*300/(hi-lo)));shade.setAttribute('width',String((part.end-part.start)/60*300/(hi-lo)));shade.setAttribute('height','100');shade.setAttribute('fill','#e0eaf3');svg.append(shade);
- const line=document.createElementNS(ns,'polyline');line.setAttribute('fill','none');line.setAttribute('stroke',color);line.setAttribute('stroke-width','2');line.setAttribute('points',vals.slice(lo,hi+1).map((v,i)=>[i*300/(hi-lo),85-(v-min)*65/span].join(',')).join(' '));svg.append(line);
- for(let i=lo;i<=hi;i++){const dot=document.createElementNS(ns,'circle');dot.setAttribute('cx',String((i-lo)*300/(hi-lo)));dot.setAttribute('cy',String(85-(vals[i]-min)*65/span));dot.setAttribute('r','3');dot.setAttribute('fill',color);const tip=document.createElementNS(ns,'title');tip.textContent=data.times[i]+' '+vals[i].toFixed(2)+'%';dot.append(tip);svg.append(dot)}
- svg.onclick=e=>{const r=svg.getBoundingClientRect();seek((lo+Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*(hi-lo))*60);toggle()};
- svg.onkeydown=e=>{if(e.key==='Enter'){seek(part.start);toggle()}};
- box.append(svg,make('small',data.times[lo]+' – '+data.times[hi]+' · 음영은 해당 분'));
- }
- const own=part.channels.SBS;box.append(make('p','SBS · '+own.shots+'회 샷 전환'));
- for(const scene of own.scenes){box.append(make('small','이 분에 '+scene.seconds.toFixed(1)+'초 겹침'),make('p',scene.text.split('\n')[0]))}
- const detail=make('details','');detail.append(make('summary','경쟁 6채널의 같은 구간'));
- for(const c of data.channels.filter(c=>c!=='SBS')){
- const scenes=data.scenes[c].filter(s=>s[0]<part.end&&s[1]>part.start);
- const row=make('div','');row.append(make('strong',c));
- for(const [key,label] of [['age2049','2049'],['household','가구']]){
- const v=data.ratings[c][key];row.append(make('small',label+' '+(before>=0?v[before].toFixed(2):'없음')+' → '+(after<64?v[after].toFixed(2):'자료 없음')+'% (직전→다음 분)'));
- }
- for(const scene of scenes){const b=make('button',clock(Math.max(scene[0],part.start))+' ▶');b.onclick=()=>{seek(Math.max(scene[0],part.start));toggle()};row.append(b,make('p',scene[2].split('\n')[0]))}
- detail.append(row)
- }
- box.append(detail);el('parts').append(box);
- }
- data.times.forEach((t,i)=>el('minute-select').add(new Option(t,i)));
- el('minute-select').onchange=e=>seek(Number(e.target.value)*60);
- el('prev-minute').onclick=()=>seek(Math.max(0,Math.floor(origin/60)-1)*60);
- el('next-minute').onclick=()=>seek(Math.min(63,Math.floor(origin/60)+1)*60);
- showMinute(0);el('workspace').hidden=false;
- document.querySelector('.plot').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();seek(Math.max(0,Math.min(3839,(e.clientX-r.left)/r.width*3840)));toggle()};
-
-}
-function showMinute(i){
- [...el('parts').children].forEach((n,j)=>n.hidden=j!==i);
- el('minute-select').value=i;
- el('prev-minute').disabled=i===0;el('next-minute').disabled=i===63;
-}
-
-const sessionChannels=['SBS','MBC','KBS1','KBS2','tvN','JTBC','TV조선'];
-function validateSession(manifest){
- if(!manifest || typeof manifest!=='object' || Array.isArray(manifest) ||
-    !manifest.channels || !['sync','board','analysis','expiresAt'].every(k=>typeof manifest[k]==='string') ||
-    !sessionChannels.every(c=>typeof manifest.channels[c]==='string')){
-   throw Error('방송 분석용 접속 정보가 없는 파일입니다. 담당자에게 받은 private-session.json을 선택하세요.');
- }
- for(const address of [manifest.sync,manifest.board,manifest.analysis,...sessionChannels.map(c=>manifest.channels[c])]){
-   let url;
-   try{url=new URL(address)}catch{throw Error('접속 파일의 영상·데이터 주소가 올바르지 않습니다. 새 접속 파일을 발급받으세요.')}
-   if(url.protocol!=='https:' || url.username || url.password)throw Error('접속 파일에는 HTTPS 영상·데이터 주소가 필요합니다.');
- }
- const expiry=Date.parse(manifest.expiresAt);
- if(!Number.isFinite(expiry))throw Error('접속 파일에 유효한 만료 시각이 없습니다. 새 파일을 발급받으세요.');
- if(expiry<=Date.now())throw Error('이 접속 파일은 '+new Date(expiry).toLocaleString('ko-KR')+'에 만료됐습니다. 새 접속 파일을 발급받으세요.');
-}
-async function loadSessionData(address,label){
- let response;
- try{response=await fetch(address)}catch{
-   throw Error(label+' 연결에 실패했습니다. 인터넷 연결과 사내 네트워크의 NAVER Object Storage 접속을 확인한 뒤 파일을 다시 선택하세요.');
- }
- if(response.status===403)throw Error(label+'의 임시 접근 권한이 거부됐습니다. 새 접속 파일을 발급받으세요.');
- if(!response.ok)throw Error(label+'를 불러오지 못했습니다. 잠시 후 접속 파일을 다시 선택하세요.');
- try{return await response.json()}catch{throw Error(label+' 응답 형식이 올바르지 않습니다. 담당자에게 접속 파일을 확인해 주세요.')}
-}
-async function connectMedia(manifest){
- validateSession(manifest);
- const [board,analysis]=await Promise.all([loadSessionData(manifest.board,'시청률 데이터'),loadSessionData(manifest.analysis,'분석 결과')]);
- if(!Array.isArray(board.times) || !Array.isArray(board.channels) ||
-    !Array.isArray(board.minutes) || !board.ratings || !analysis.overall){
-   throw Error('접속 파일에 연결된 방송 분석 데이터가 올바르지 않습니다. 새 파일을 발급받으세요.');
- }
- stop();origin=0;media=manifest;wall.src=media.sync;wall.load();
- await init(board,analysis);
- el('access-status').textContent='연결 완료 · 2026.12.09 실제 분석 · 만료 '+new Date(manifest.expiresAt).toLocaleString('ko-KR');
- el('access-status').dataset.state='success';
-}
-const input=document.createElement('input');
-input.type='file';input.accept='.json,application/json';input.setAttribute('aria-label','방송 분석 접속 파일 private-session.json 선택');
-input.onchange=async()=>{
- const file=input.files[0];
- if(!file)return;
- const status=el('access-status');
- input.disabled=true;status.dataset.state='loading';status.textContent='「'+file.name+'」 확인 중…';
- try{
-   let manifest;
-   try{manifest=JSON.parse((await file.text()).replace(/^\uFEFF/,''))}catch{
-     throw Error('JSON 파일을 읽을 수 없습니다. 담당자에게 받은 private-session.json 원본을 선택하세요.');
-   }
-   await connectMedia(manifest);
- }catch(error){
-   status.dataset.state='error';
-   status.textContent='「'+file.name+'」 · '+error.message;
- }finally{input.disabled=false;input.value=''}
-};
-el('file-slot').append(input);
-</script></html>
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../ratings.css"><link rel="stylesheet" href="./broadcast.css?v=overlay1"><body class="broadcast-page"><header class="header"><div class="brand-lockup"><a class="sbs-brand" href="https://www.sbs.co.kr/" target="_blank" rel="noopener noreferrer" aria-label="SBS 홈페이지"><img src="../assets/sbs-logo.svg" alt="SBS" width="74" height="35"></a><span class="brand-divider" aria-hidden="true"></span><a class="logo" href="../">Whoa<span>!</span></a></div><span class="product">YOUTUBE TREND INTELLIGENCE</span><a class="repo" href="https://github.com/Nasser-Lim/whoa" target="_blank" rel="noopener noreferrer">GitHub ↗</a></header><main><nav class="whoa-tabs" aria-label="분석 탭"><a href="../">유튜브 트렌딩</a><a href="./" aria-current="page">방송 시청률</a></nav><section class="broadcast-heading"><h1>8뉴스 동시간대 시청률 분석</h1><small>2026.12.09 · 수도권 · WISE 분당 시청률 / NAVER MI 장면 분석 / Qwen 4 Max 해석</small></section><section id="access" class="access-panel"><div><p class="eyebrow">SBS 내부 분석</p><h2>실제 방송 분석 열기</h2><p>영상과 분석 데이터의 임시 접속 주소가 담긴 <b>private-session.json</b>을 선택하세요. 아래 파일 선택 버튼으로 연결하면 실제 시청률과 7채널 영상이 열립니다.</p></div><div id="file-slot"></div><p id="access-status" role="status">필요한 파일 · private-session.json · 파일에 표시된 만료 시각까지 사용할 수 있습니다.</p></section>
+<div id="workspace" hidden>
+<section class="chart-panel">
+ <div class="panel-head"><div><h2>7채널, 같은 시간의 시청률</h2><p>선을 겹쳐 흐름을 비교하고, 시각을 누르면 7채널이 함께 재생됩니다.</p></div><div class="chart-filters"><select id="metric" aria-label="시청률 지표"><option value="age2049">2049</option><option value="household">가구</option></select><select id="chart-mode" aria-label="그래프 표시 방식"><option value="level">시청률 %</option><option value="change">직전 분 대비 %p</option></select></div></div>
+ <div id="legend" class="chart-legend" aria-label="표시할 채널 선택"></div>
+ <svg id="rating-chart" class="rating-chart" role="img" tabindex="0" aria-label="7채널 시청률 추이. 좌우 방향키로 분을 선택하고 Enter로 재생"></svg>
+ <div class="selection-summary"><strong id="selected-time">—</strong><span id="selected-young"></span><span id="selected-house"></span></div>
+ <p id="minute-reading" class="minute-reading"></p>
+</section>
+<section class="playback">
+ <div class="bar"><button id="play">동시 재생</button><output id="tc">19:45:00</output><input id="seek" aria-label="공통 방송 시각" type="range" min="0" max="3839" value="0"><label>소리 <select id="sound"><option value="">음소거</option></select></label></div>
+ <small id="status" role="status"></small><video hidden playsinline muted preload="metadata" id="wall" crossorigin="anonymous"></video><audio id="audio" crossorigin="anonymous" preload="none"></audio>
+ <div class="grid" id="grid"></div>
+</section>
+<section class="minute-panel">
+ <div class="panel-head"><div><h2>한 분의 장면과 반응</h2><p>숫자는 해당 분의 시청률, 화살표는 직전 분 대비 변화입니다.</p></div><div class="minute-controls"><button id="prev-minute" aria-label="이전 분">←</button><select id="minute-select" aria-label="분당 분석 시각"></select><button id="next-minute" aria-label="다음 분">→</button></div></div>
+ <div class="comparison-table"><div class="comparison-head"><span>채널</span><span>2049 · 변화</span><span>가구 · 변화</span><span>동시간대 장면</span></div><div id="minute-rows"></div></div>
+ <small>NAVER MI 장면을 Qwen 4로 한 줄 요약했습니다. 대표 장면은 해당 분과 가장 오래 겹치는 장면이며, SBS에는 기사 경계 초안의 제목을 함께 표시합니다.</small>
+</section>
+<section class="meaning-panel"><h2>어떤 장면에서 시청률이 움직였나?</h2><p>장면 단서가 많은 분에 SBS 시청률이 함께 올랐는지, 다음 분에도 이어졌는지 확인했습니다.</p><div id="meaning-cards"></div>
+ <details class="correlation-panel"><summary>계산 기준과 전체 수치</summary><p>NAVER MI 설명에 해당 단어가 있는 장면을 고르고, 각 분과 겹치는 시간 비중을 계산했습니다. 실제 화면 점유율과 차이가 있을 수 있습니다. 같은 분·다음 분의 SBS 시청률 변화와 각각 63쌍을 비교한 탐색적 상관관계입니다.</p><table><thead><tr><th>장면 단서</th><th>SBS 지표</th><th>같은 분 r</th><th>다음 분 r</th></tr></thead><tbody id="correlation-rows"></tbody></table></details>
+</section>
+<details class="overview"><summary>전체 회차 해석 · Qwen 4 Max</summary><div id="overall"></div></details>
+<p class="muted">수도권 · 2026.12.09 19:45~20:48. 한 회차의 집계 자료이며, 개인별 채널 이동과 장면의 인과 효과는 확인할 수 없습니다. MBC·tvN 시작 약 1.4초·4.5초에는 영상이 비어 있습니다.</p>
+</div></main><script src="./broadcast.js?v=overlay1"></script></body></html>
