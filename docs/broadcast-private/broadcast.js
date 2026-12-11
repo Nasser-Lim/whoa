@@ -381,32 +381,34 @@ function validateSession(manifest){
  if(!manifest || typeof manifest!=='object' || Array.isArray(manifest) ||
     !manifest.channels || !['sync','board','analysis','expiresAt'].every(k=>typeof manifest[k]==='string') ||
     !sessionChannels.every(c=>typeof manifest.channels[c]==='string')){
-   throw Error('방송 분석용 접속 정보가 없는 파일입니다. 담당자에게 받은 private-session.json을 선택하세요.');
+   throw Error('분석 접속 정보가 올바르지 않습니다 관리자에게 문의해 주세요');
  }
  for(const address of [manifest.sync,manifest.board,manifest.analysis,...sessionChannels.map(c=>manifest.channels[c])]){
    let url;
-   try{url=new URL(address)}catch{throw Error('접속 파일의 영상·데이터 주소가 올바르지 않습니다. 새 접속 파일을 발급받으세요.')}
-   if(url.protocol!=='https:' || url.username || url.password)throw Error('접속 파일에는 HTTPS 영상·데이터 주소가 필요합니다.');
+   try{url=new URL(address)}catch{throw Error('접속 정보의 영상·데이터 주소가 올바르지 않습니다. 관리자에게 접속 정보 갱신을 요청해 주세요')}
+   if(url.protocol!=='https:' || url.username || url.password)throw Error('접속 정보에는 HTTPS 영상·데이터 주소가 필요합니다.');
  }
  const expiry=Date.parse(manifest.expiresAt);
- if(!Number.isFinite(expiry))throw Error('접속 파일에 유효한 만료 시각이 없습니다. 새 파일을 발급받으세요.');
- if(expiry<=Date.now())throw Error('이 접속 파일은 '+new Date(expiry).toLocaleString('ko-KR')+'에 만료됐습니다. 새 접속 파일을 발급받으세요.');
+ if(!Number.isFinite(expiry))throw Error('접속 정보에 유효한 만료 시각이 없습니다. 관리자에게 접속 정보 갱신을 요청해 주세요');
+ if(expiry<=Date.now())throw Error('이 접속 정보는 '+new Date(expiry).toLocaleString('ko-KR')+'에 만료됐습니다. 관리자에게 접속 정보 갱신을 요청해 주세요');
 }
 async function loadSessionData(address,label){
  let response;
- try{response=await fetch(address,{cache:'no-store'})}catch{
-   throw Error(label+' 연결에 실패했습니다. 인터넷 연결과 사내 네트워크의 NAVER Object Storage 접속을 확인한 뒤 파일을 다시 선택하세요.');
- }
- if(response.status===403)throw Error(label+'의 임시 접근 권한이 거부됐습니다. 새 접속 파일을 발급받으세요.');
- if(!response.ok)throw Error(label+'를 불러오지 못했습니다. 잠시 후 접속 파일을 다시 선택하세요.');
- try{return await response.json()}catch{throw Error(label+' 응답 형식이 올바르지 않습니다. 담당자에게 접속 파일을 확인해 주세요.')}
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),30000);
+ try{response=await fetch(address,{cache:'no-store',signal:controller.signal})}catch{
+   throw Error(label+' 연결에 실패했습니다. 인터넷 연결과 사내 네트워크의 NAVER Object Storage 접속을 확인한 뒤 다시 로그인해 주세요.');
+ }finally{clearTimeout(timer)}
+ if(response.status===403)throw Error(label+'의 임시 접근 권한이 거부됐습니다. 관리자에게 접속 정보 갱신을 요청해 주세요');
+ if(!response.ok)throw Error(label+'를 불러오지 못했습니다. 잠시 후 다시 로그인해 주세요.');
+ try{return await response.json()}catch{throw Error(label+' 응답 형식이 올바르지 않습니다. 관리자에게 접속 정보를 확인해 주세요.')}
 }
 async function connectMedia(manifest){
  validateSession(manifest);
  const [board,analysis]=await Promise.all([loadSessionData(manifest.board,'시청률 데이터'),loadSessionData(manifest.analysis,'분석 결과')]);
  if(!Array.isArray(board.times) || !Array.isArray(board.channels) ||
     !Array.isArray(board.minutes) || !board.ratings || !analysis.overall){
-   throw Error('접속 파일에 연결된 방송 분석 데이터가 올바르지 않습니다. 새 파일을 발급받으세요.');
+   throw Error('접속 정보에 연결된 방송 분석 데이터가 올바르지 않습니다. 관리자에게 접속 정보 갱신을 요청해 주세요');
  }
  stop();origin=0;media=manifest;wall.src=media.sync;wall.load();
  init(board,analysis);el('access').classList.add('connected');
@@ -414,23 +416,13 @@ async function connectMedia(manifest){
  el('access-status').textContent='연결 완료 · 2026.12.09 실제 분석 · 만료 '+new Date(manifest.expiresAt).toLocaleString('ko-KR');
  el('access-status').dataset.state='success';
 }
-const input=document.createElement('input');
-input.type='file';input.accept='.json,application/json';input.setAttribute('aria-label','방송 분석 접속 파일 private-session.json 선택');
-input.onchange=async()=>{
- const file=input.files[0];
- if(!file)return;
- const status=el('access-status');
- input.disabled=true;status.dataset.state='loading';status.textContent='「'+file.name+'」 확인 중…';
- try{
-   let manifest;
-   try{manifest=JSON.parse((await file.text()).replace(/^\uFEFF/,''))}catch{
-     throw Error('JSON 파일을 읽을 수 없습니다. 담당자에게 받은 private-session.json 원본을 선택하세요.');
-   }
-   await connectMedia(manifest);
- }catch(error){
-   status.dataset.state='error';
-   status.textContent='「'+file.name+'」 · '+error.message;
- }finally{input.disabled=false;input.value=''}
-};
-el('file-slot').append(input);
 
+function disconnectMedia(){
+ stop();wall.removeAttribute('src');wall.load();audio.removeAttribute('src');audio.load();
+ data=undefined;media=undefined;origin=0;shownMinute=-1;nodes.length=0;visibleChannels.clear();
+ el('workspace').hidden=true;
+ for(const id of ['grid','primary-video','competitor-grid','legend','rating-chart','minute-rows','event-summary','mobile-event-labels','meaning-cards','correlation-rows','overall','minute-select'])el(id).replaceChildren();
+ el('sound').replaceChildren(new Option('음소거',''));el('rating-readout').open=false;
+ el('tc').textContent='19:45:00';el('seek').value=0;el('status').textContent='';
+ for(const id of ['selected-time','selected-young','selected-house'])el(id).textContent='—';
+}
